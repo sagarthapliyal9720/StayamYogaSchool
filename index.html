@@ -17,33 +17,32 @@
 
 <main>
 
-<!-- ========== 1. HERO (H1) ========== -->
-<section id="hero">
-  <div class="container">
-    <div class="row align-items-center g-5">
-      <div class="col-lg-6">
-        <span class="tagline">Residential yoga training in the Himalayan foothills</span>
-        <h1>Satyam Yoga School: Train, Heal and Teach in the Heart of Rishikesh</h1>
-        <p class="lead-text">Spend your mornings on the banks of the Ganga, your days with dedicated teachers, and your evenings in stillness. Our small batches and structured syllabus take you from a curious student to a confident instructor.</p>
-        <div class="d-flex flex-wrap gap-3 mb-4">
+<!-- ========== 1. HERO BACKGROUND VIDEO (H1) ========== -->
+<section id="hero" class="hero-video-section">
+  <video class="hero-bg-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1400&q=80">
+    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+  </video>
+  <div class="hero-video-overlay"></div>
+
+  <div class="container hero-video-content">
+    <div class="row align-items-end g-4">
+      <div class="col-lg-8">
+        <span class="hero-kicker">Satyam Yoga School • Tapovan, Rishikesh</span>
+        <h1>Train, Heal and Teach in the Yoga Capital of Rishikesh</h1>
+        <p class="hero-sub">Residential yoga teacher training, sound healing, aerial yoga and retreats set beside the Ganga and Himalayan foothills—with small batches, sattvic meals and calm rooms.</p>
+        <div class="d-flex flex-wrap gap-3">
           <button class="btn btn-theme btn-lg" data-bs-toggle="modal" data-bs-target="#enquiryModal">Reserve Your Seat</button>
-          <a href="#courses" class="btn btn-outline-theme btn-lg">Explore Courses</a>
-        </div>
-        <div class="row g-3 stats">
-          <div class="col-3"><strong class="counter" data-target="5000" data-suffix="+">0</strong><small>Students</small></div>
-          <div class="col-3"><strong class="counter" data-target="12" data-suffix="+">0</strong><small>Years</small></div>
-          <div class="col-3"><strong class="counter" data-target="45" data-suffix="+">0</strong><small>Countries</small></div>
-          <div class="col-3"><strong class="counter" data-target="4.9" data-suffix="">0</strong><small>Rating</small></div>
+          <a href="#courses" class="btn btn-hero-ghost btn-lg">Explore Courses</a>
+          <button class="btn btn-hero-ghost btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#videoModal">▶ Campus Tour</button>
         </div>
       </div>
-      <div class="col-lg-6">
-        <div class="hero-visual">
-          <img class="arch" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=80" alt="Student meditating at sunrise in Rishikesh">
-          <button class="tour-btn" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Watch the campus tour video">
-            <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=400&q=80" alt="">
-            <span class="play"><i>&#9654;</i>Campus Tour</span>
-          </button>
-          <div class="float-note"><strong>New batch every month</strong><span>Seats are limited to keep classes personal</span></div>
+
+      <div class="col-lg-4">
+        <div class="hero-metrics">
+          <div><strong class="counter" data-target="5000" data-suffix="+">0</strong><span>Students Trained</span></div>
+          <div><strong class="counter" data-target="12" data-suffix="+">0</strong><span>Years in Rishikesh</span></div>
+          <div><strong class="counter" data-target="45" data-suffix="+">0</strong><span>Countries Joined</span></div>
+          <div><strong class="counter" data-target="4.9" data-suffix="">0</strong><span>Student Rating</span></div>
         </div>
       </div>
     </div>
