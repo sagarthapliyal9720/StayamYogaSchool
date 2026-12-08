@@ -2,20 +2,11 @@
 
 /* ===== 1. UNIQUE SANCTUARY HERO ===== */
 #about-hero {
-  padding: 2.2rem 0 4.5rem;
+  padding: 2.6rem 0 4.5rem;
   background: radial-gradient(circle at 86% 14%, var(--blush) 0, transparent 45%),
               radial-gradient(circle at 14% 86%, var(--blush) 0, transparent 42%),
               var(--paper);
   overflow: hidden;
-}
-.breadcrumb {
-  font-size: .9rem;
-  margin-bottom: 1.5rem;
-}
-.breadcrumb a {
-  color: var(--theme);
-  text-decoration: none;
-  font-weight: 600;
 }
 .sanctuary-tag {
   display: inline-block;
@@ -166,6 +157,7 @@
   height: 100%;
   background: #fff;
   border: 1px solid var(--line);
+  border-top: 4px solid var(--theme);
   border-radius: 22px;
   padding: 1.8rem;
 }
@@ -222,7 +214,7 @@
   height: 100%;
   background: var(--blush);
   border: 1px solid var(--line);
-  border-top: 4px solid var(--theme);
+  border-left: 5px solid var(--theme);
   border-radius: 22px;
   padding: 1.8rem;
 }
@@ -246,7 +238,7 @@
 
 .reason-card {
   height: 100%;
-  background: #fff;
+  background: var(--blush);
   border: 1px solid var(--line);
   border-radius: 20px;
   padding: 1.5rem;
@@ -263,7 +255,7 @@
   top: .7rem;
   font-family: var(--font);
   font-size: 2rem;
-  color: var(--line);
+  color: rgba(182, 72, 61, .22);
 }
 .reason-card h3 {
   font-size: 1.2rem;
@@ -280,7 +272,7 @@
   height: 100%;
   background: #fff;
   border: 1px solid var(--line);
-  border-left: 4px solid var(--theme);
+  border-bottom: 4px solid var(--theme);
   border-radius: 18px;
   padding: 1.45rem;
   transition: transform .3s;
@@ -297,39 +289,35 @@
   font-size: .94rem;
 }
 
-/* ===== 5. FACILITIES & AMENITIES ===== */
-.facility-trio {
+/* ===== 5. REUSABLE FOOD & ACCOMMODATION BLOCK ===== */
+.food-stay-block {
+  margin-top: 1rem;
+}
+.split {
+  margin-bottom: 4rem;
+}
+.split:last-child {
+  margin-bottom: 0;
+}
+.split h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+.photo-trio {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: .8rem;
 }
-.facility-trio img {
+.photo-trio img {
   width: 100%;
-  height: 200px;
+  height: 210px;
   object-fit: cover;
   border-radius: 18px;
 }
-.facility-trio img:first-child {
+.photo-trio img:first-child {
   grid-column: 1 / 3;
-  height: 250px;
+  height: 260px;
   border-radius: 120px 18px 18px 18px;
-}
-.amenity-pill {
-  height: 100%;
-  background: var(--blush);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 1rem 1.1rem;
-}
-.amenity-pill strong {
-  display: block;
-  font-family: var(--font);
-  color: var(--theme);
-  font-size: 1.05rem;
-}
-.amenity-pill span {
-  font-size: .88rem;
-  color: var(--text);
 }
 
 /* ===== 6. REVIEWS & FAQ ===== */
@@ -457,10 +445,13 @@
     max-width: 210px;
     padding: .7rem .95rem;
   }
-  .facility-trio img {
+  .photo-trio img {
     height: 150px;
   }
-  .facility-trio img:first-child {
-    height: 195px;
+  .photo-trio img:first-child {
+    height: 200px;
+  }
+  .split h3 {
+    font-size: 1.35rem;
   }
 }

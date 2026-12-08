@@ -17,37 +17,65 @@
 
 <main>
 
-<!-- ========== 1. UNIQUE AERIAL HERO (H1) ========== -->
+<!-- ========== 1. UNIQUE IMMERSIVE AERIAL HERO ========== -->
 <section id="aerial-hero">
-  <div class="container">
-  
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container position-relative">
+    <nav aria-label="breadcrumb" class="aerial-breadcrumb">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item">Short Courses</li>
+        <li class="breadcrumb-item active" aria-current="page">Aerial Yoga Teacher Training</li>
+      </ol>
+    </nav>
 
-    <div class="row align-items-center g-5">
-      <div class="col-lg-6">
-        <span class="sky-badge">7 Days Residential • Silk Hammock, Inversions & Teaching</span>
-        <h1>Aerial Yoga Teacher Training in Rishikesh: Lift, Lengthen and Teach</h1>
-        <p class="lead-text">Discover weightless balance and gentle spinal release supported by a suspended yoga hammock. Train in Tapovan, Rishikesh with step-by-step safety, alignment cues and practical teaching rounds.</p>
-        <div class="d-flex flex-wrap gap-3 mb-4">
-          <button class="btn btn-theme btn-lg" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-course="Aerial Yoga Teacher Training">Reserve Your Seat</button>
-          <button class="btn btn-outline-theme btn-lg" data-bs-toggle="modal" data-bs-target="#videoModal">▶ Watch Tour</button>
-        </div>
-        <div class="flight-metrics">
-          <div><strong>7 Days</strong><span>Intensive training</span></div>
-          <div><strong>Safe Rigging</strong><span>Checklists & spotting</span></div>
-          <div><strong>Stay & Meals</strong><span>Sattvic included</span></div>
+    <div class="row align-items-center g-4 g-xl-5">
+      <div class="col-lg-6 order-2 order-lg-1">
+        <div class="hero-copy">
+          <span class="sky-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            7-Day Residential · Silk Hammock · Teaching Certificate
+          </span>
+
+          <h1>Aerial Yoga Teacher Training in Rishikesh</h1>
+          <p class="hero-tagline">Lift. Lengthen. Teach with confidence.</p>
+          <p class="lead-text">Train in the soft support of a silk hammock beside the Ganga. Master safe rigging, fluid sequencing, gentle inversions and clear teaching cues — then leave ready to guide your own aerial classes with calm and skill.</p>
+
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <button class="btn btn-theme btn-lg" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-course="Aerial Yoga Teacher Training">Reserve Your Seat</button>
+            <button class="btn btn-outline-theme btn-lg" data-bs-toggle="modal" data-bs-target="#videoModal">▶ Campus Tour</button>
+          </div>
+
+          <ul class="hero-pills" aria-label="Course highlights">
+            <li><strong>7 Days</strong> Intensive</li>
+            <li><strong>Safe Rigging</strong> & Spotting</li>
+            <li><strong>Stay + Meals</strong> Included</li>
+            <li><strong>Certificate</strong> on completion</li>
+          </ul>
         </div>
       </div>
 
-      <div class="col-lg-6">
+      <div class="col-lg-6 order-1 order-lg-2">
         <div class="canopy-stage">
-          <img class="hero-shot" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80" alt="Fluid yoga movement and balance practice in Rishikesh">
-          <div class="canopy-badge top-badge">
-            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=400&q=80" alt="Group practice in a bright studio">
-            <div><strong>Hammock Flow</strong><span>Support, stretch & float</span></div>
+          <div class="silk-arc" aria-hidden="true"></div>
+          <img class="hero-shot" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80" alt="Fluid aerial-inspired yoga movement and balance practice in Rishikesh">
+
+          <div class="float-card top-card">
+            <span class="float-icon" aria-hidden="true">◈</span>
+            <div>
+              <strong>Hammock Flow</strong>
+              <span>Support, stretch & float</span>
+            </div>
           </div>
-          <div class="canopy-badge bottom-badge">
-            <strong>Teaching & Certificate</strong>
-            <span>Sequencing, assists & aerial Savasana</span>
+
+          <div class="float-card bottom-card">
+            <strong>Teaching Ready</strong>
+            <span>Sequencing · Assists · Aerial Savasana</span>
+          </div>
+
+          <div class="seal-days" aria-hidden="true">
+            <b>7</b>
+            <span>Days</span>
           </div>
         </div>
       </div>
@@ -161,7 +189,7 @@
   </div>
 </section>
 
-<!-- ========== 4. DAILY LIFE, STAY, FOOD & EXCURSIONS (H2 #3) ========== -->
+<!-- ========== 4. DAILY LIFE + STANDARD FOOD & ACCOMMODATION (H2 #3) ========== -->
 <section id="aerial-life" class="section section-soft">
   <div class="container">
     <div class="section-head">
@@ -176,28 +204,51 @@
       <div class="col-6 col-lg-3"><div class="routine-card"><time>4:30 PM</time><h3>Flow, Sound & Rest</h3><p>Aerial practice, meditation, dinner and rest.</p></div></div>
     </div>
 
-    <div class="row g-5 align-items-center mb-5">
-      <div class="col-lg-6">
-        <div class="aerial-panel">
-          <h3>Rooms and Sattvic Kitchen</h3>
-          <p>Recover well between sessions in clean rooms with attached bathrooms and mountain or garden views, paired with three freshly cooked vegetarian meals a day.</p>
+    <!-- ===== REUSABLE FOOD & ACCOMMODATION BLOCK (same across pages) ===== -->
+    <div id="food-accommodation" class="food-stay-block">
+      <div class="split row g-5 align-items-center" id="food">
+        <div class="col-lg-6">
+          <h3>Food That Supports Your Practice</h3>
+          <p>What you eat shapes how you feel on the mat. Our kitchen prepares simple, freshly cooked vegetarian meals in the Sattvic tradition, designed to keep the body light, the mind calm and the energy steady through long training days.</p>
           <ul class="tick">
-            <li>Private, twin and shared rooms with Wi-Fi and hot/cold water.</li>
-            <li>Three sattvic meals daily plus herbal tea and filtered water.</li>
-            <li>Walking distance to Tapovan lanes and the Ganga riverfront.</li>
+            <li><b>Cooked fresh daily:</b> three meals a day made with seasonal, local produce.</li>
+            <li><b>Herbal teas and fresh juices:</b> served through the day at no extra cost.</li>
+            <li><b>Balanced plates:</b> grains, lentils and vegetables for complete nutrition.</li>
+            <li><b>Home-style flavour:</b> mild spices and traditional recipes, easy to digest.</li>
           </ul>
         </div>
+        <div class="col-lg-6">
+          <div class="photo-trio">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Freshly prepared vegetarian meal">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Healthy yogic food bowl">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80" alt="Nutritious plated meal">
+          </div>
+        </div>
       </div>
-      <div class="col-lg-6">
-        <div class="gallery-three">
-          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80" alt="Comfortable residential room">
-          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Fresh sattvic meal plate">
-          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Wholesome vegetarian food bowl">
+
+      <div class="split row g-5 align-items-center flex-lg-row-reverse" id="stay">
+        <div class="col-lg-6">
+          <h3>Rooms Made for Rest and Reflection</h3>
+          <p>Good learning needs good sleep. Our rooms are clean, quiet and simply furnished, so you can recover well each night and return to class refreshed. During your stay you are our guest, and our team is always nearby to help.</p>
+          <ul class="tick">
+            <li><b>Restful beds:</b> fresh linen, soft pillows and warm blankets.</li>
+            <li><b>Mountain air:</b> bright windows with views of the green hills.</li>
+            <li><b>Your choice of room:</b> private or shared, each with an attached bathroom.</li>
+            <li><b>Caring support:</b> help with travel, laundry and local questions.</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="photo-trio">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80" alt="Comfortable guest room">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=600&q=80" alt="Bright bedroom with soft bedding">
+            <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=600&q=80" alt="Peaceful room interior">
+          </div>
         </div>
       </div>
     </div>
+    <!-- ===== END REUSABLE FOOD & ACCOMMODATION BLOCK ===== -->
 
-    <h3 class="mid-heading">Around Rishikesh</h3>
+    <h3 class="mid-heading mt-5">Around Rishikesh</h3>
     <div class="row g-4">
       <div class="col-sm-6 col-lg-3"><div class="spot-card"><b>I</b><h3>Ganga Aarti</h3><p>Evening river ceremony of lamps, chants and stillness.</p></div></div>
       <div class="col-sm-6 col-lg-3"><div class="spot-card"><b>II</b><h3>Kunjapuri Temple</h3><p>Early morning hill views across the Himalayan range.</p></div></div>

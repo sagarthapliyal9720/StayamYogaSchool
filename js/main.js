@@ -28,7 +28,49 @@ function fixLinks(html) {
     return 'href="' + pageLink(file) + (hash || "") + '"';
   });
 }
+/* Home page slider & reveal helpers — ready to merge into js/main.js */
+(function () {
+  document.addEventListener("DOMContentLoaded", function () {
+    var carouselEl = document.getElementById("teachersCarousel");
+    if (carouselEl && window.bootstrap && bootstrap.Carousel) {
+      bootstrap.Carousel.getOrCreateInstance(carouselEl, {
+        interval: 5500,
+        ride: "carousel",
+        pause: "hover"
+      });
+    }
 
+    var homeCards = document.querySelectorAll(
+      ".course-card, .mini-card, .teacher-slide-card, .yt-card, .g-review-card, .google-summary-bar"
+    );
+    homeCards.forEach(function (item) {
+      if (!item.classList.contains("reveal")) {
+        item.classList.add("reveal");
+      }
+    });
+
+    if ("IntersectionObserver" in window && homeCards.length) {
+      var observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      homeCards.forEach(function (item) {
+        observer.observe(item);
+      });
+    } else {
+      homeCards.forEach(function (item) {
+        item.classList.add("show");
+      });
+    }
+  });
+})();
 /* ===== 2. SHARED HTML: HEADER, FOOTER, POPUPS ===== */
 var LOTUS = '<svg viewBox="0 0 32 32" width="24" height="24" fill="#fff" aria-hidden="true"><path d="M16 4c2.600 3.200 4 6.300 4 9.300 0 3-1.600 5.600-4 7.700-2.400-2.100-4-4.700-4-7.700C12 10.300 13.400 7.200 16 4zM5 12c3.200.4 5.800 1.700 7.600 3.800-.6 2.800-2.400 5-5.200 6.400C4.700 20.900 3.600 17.200 5 12zm22 0c1.400 5.200.3 8.900-2.400 10.200-2.800-1.400-4.600-3.600-5.200-6.400 1.800-2.100 4.400-3.400 7.600-3.800zM16 23c3 0 6 .9 8.600 2.600-2.400 1.800-5.300 2.600-8.600 2.600s-6.200-.8-8.600-2.600C10 23.900 13 23 16 23z"/></svg>';
 
