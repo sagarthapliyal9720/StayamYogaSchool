@@ -1,0 +1,466 @@
+/* ===== ABOUT SCHOOL PAGE STYLES (header, footer, popups live in common.css) ===== */
+
+/* ===== 1. UNIQUE SANCTUARY HERO ===== */
+#about-hero {
+  padding: 2.2rem 0 4.5rem;
+  background: radial-gradient(circle at 86% 14%, var(--blush) 0, transparent 45%),
+              radial-gradient(circle at 14% 86%, var(--blush) 0, transparent 42%),
+              var(--paper);
+  overflow: hidden;
+}
+.breadcrumb {
+  font-size: .9rem;
+  margin-bottom: 1.5rem;
+}
+.breadcrumb a {
+  color: var(--theme);
+  text-decoration: none;
+  font-weight: 600;
+}
+.sanctuary-tag {
+  display: inline-block;
+  background: var(--blush);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .35rem 1.05rem;
+  font-size: .88rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.lead-text {
+  font-size: 1.06rem;
+  max-width: 35rem;
+  margin: 1rem 0 1.6rem;
+}
+.sanctuary-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .8rem;
+  margin-top: 1.2rem;
+}
+.sanctuary-stats > div {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--theme);
+  border-radius: 14px;
+  padding: .75rem .9rem;
+}
+.sanctuary-stats strong {
+  display: block;
+  font-family: var(--font);
+  font-size: 1.15rem;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.sanctuary-stats span {
+  font-size: .84rem;
+  color: var(--text);
+}
+
+.sanctuary-visual {
+  position: relative;
+  max-width: 470px;
+  margin: auto;
+  padding: 0 2rem 2.2rem 0;
+}
+.sanctuary-visual .sanctuary-img {
+  width: 100%;
+  height: 490px;
+  object-fit: cover;
+  border-radius: 210px 210px 28px 28px;
+  border: 6px solid #fff;
+  box-shadow: 0 22px 48px rgba(182, 72, 61, .22);
+}
+.sanctuary-note {
+  position: absolute;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 14px 32px rgba(42, 26, 23, .12);
+}
+.top-note {
+  right: 0;
+  top: 28px;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .55rem .9rem .55rem .55rem;
+  max-width: 245px;
+}
+.top-note img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.top-note strong,
+.top-note span {
+  display: block;
+  line-height: 1.25;
+}
+.top-note strong {
+  font-family: var(--font);
+  color: var(--theme);
+  font-size: .95rem;
+}
+.top-note span {
+  font-size: .8rem;
+  color: var(--text);
+}
+.bottom-note {
+  left: -4px;
+  bottom: 0;
+  background: var(--theme);
+  color: #fff;
+  border-color: var(--theme);
+  padding: .9rem 1.2rem;
+  max-width: 250px;
+}
+.bottom-note strong,
+.bottom-note span {
+  display: block;
+  line-height: 1.3;
+}
+.bottom-note strong {
+  font-family: var(--font);
+  font-size: 1.05rem;
+}
+.bottom-note span {
+  font-size: .84rem;
+  opacity: .95;
+}
+
+/* ===== 2. SHARED SECTION & HEADING STYLES ===== */
+.section {
+  padding: 5rem 0;
+}
+.section-soft {
+  background: var(--blush);
+}
+.section-head {
+  max-width: 40rem;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+.section-head h2 {
+  margin-bottom: .8rem;
+}
+.section-head h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--theme);
+  margin: .8rem auto 0;
+}
+.sub-heading {
+  text-align: center;
+  margin: 0 0 1.6rem;
+  font-size: 1.5rem;
+}
+
+.story-card {
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 1.8rem;
+}
+.story-card h3 {
+  margin-bottom: .9rem;
+}
+.story-card p:last-child {
+  margin-bottom: 0;
+}
+.tick {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+.tick li {
+  position: relative;
+  padding: .35rem 0 .35rem 2.1rem;
+  font-size: .95rem;
+}
+.tick li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: .42rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: var(--theme);
+  color: #fff;
+  font-size: .8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== 3. STORY PHOTOS, MISSION/VISION & REASONS ===== */
+.story-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.story-photos img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 120px 120px 20px 20px;
+}
+.story-photos img:last-child {
+  margin-top: 2rem;
+  border-radius: 20px 20px 120px 120px;
+}
+
+.mv-box {
+  height: 100%;
+  background: var(--blush);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--theme);
+  border-radius: 22px;
+  padding: 1.8rem;
+}
+.mv-label {
+  display: inline-block;
+  background: var(--theme);
+  color: #fff;
+  border-radius: 50px;
+  padding: .2rem .9rem;
+  font-size: .82rem;
+  font-weight: 700;
+  margin-bottom: .75rem;
+}
+.mv-box h3 {
+  margin-bottom: .65rem;
+}
+.mv-box p {
+  margin: 0;
+  font-size: .96rem;
+}
+
+.reason-card {
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.5rem;
+  position: relative;
+  transition: transform .3s, box-shadow .3s;
+}
+.reason-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(182, 72, 61, .14);
+}
+.reason-card b {
+  position: absolute;
+  right: 1.1rem;
+  top: .7rem;
+  font-family: var(--font);
+  font-size: 2rem;
+  color: var(--line);
+}
+.reason-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: .45rem;
+  padding-right: 2.2rem;
+}
+.reason-card p {
+  margin: 0;
+  font-size: .94rem;
+}
+
+/* ===== 4. CODE OF ETHICS ===== */
+.ethic-card {
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--theme);
+  border-radius: 18px;
+  padding: 1.45rem;
+  transition: transform .3s;
+}
+.ethic-card:hover {
+  transform: translateY(-4px);
+}
+.ethic-card h3 {
+  font-size: 1.18rem;
+  margin-bottom: .45rem;
+}
+.ethic-card p {
+  margin: 0;
+  font-size: .94rem;
+}
+
+/* ===== 5. FACILITIES & AMENITIES ===== */
+.facility-trio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .8rem;
+}
+.facility-trio img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+.facility-trio img:first-child {
+  grid-column: 1 / 3;
+  height: 250px;
+  border-radius: 120px 18px 18px 18px;
+}
+.amenity-pill {
+  height: 100%;
+  background: var(--blush);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+}
+.amenity-pill strong {
+  display: block;
+  font-family: var(--font);
+  color: var(--theme);
+  font-size: 1.05rem;
+}
+.amenity-pill span {
+  font-size: .88rem;
+  color: var(--text);
+}
+
+/* ===== 6. REVIEWS & FAQ ===== */
+.quote-card {
+  height: 100%;
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.6rem;
+  position: relative;
+}
+.quote-card::before {
+  content: "\201C";
+  position: absolute;
+  top: -.2rem;
+  left: 1rem;
+  font-family: var(--font);
+  font-size: 4.5rem;
+  color: var(--theme);
+  line-height: 1;
+}
+.quote-card p {
+  padding-top: 1.4rem;
+  color: var(--ink);
+}
+.quote-card cite {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--theme);
+}
+
+.accordion-item {
+  border: 1px solid var(--line);
+  border-radius: 14px !important;
+  margin-bottom: .8rem;
+  overflow: hidden;
+}
+.accordion-header {
+  font-size: 1rem;
+}
+.accordion-button {
+  font-family: var(--font);
+  font-weight: 700;
+  color: var(--theme);
+  font-size: 1.08rem;
+  background: #fff;
+}
+.accordion-button:not(.collapsed) {
+  background: var(--blush);
+  color: var(--theme);
+  box-shadow: none;
+}
+.accordion-button:focus {
+  box-shadow: 0 0 0 .2rem rgba(182, 72, 61, .25);
+}
+
+/* ===== 7. CALL TO ACTION ===== */
+#cta {
+  padding: 0 0 4.5rem;
+}
+.cta-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--blush);
+  border: 2px dashed var(--theme);
+  border-radius: 28px;
+  padding: 2.5rem;
+}
+.cta-box h3 {
+  font-size: 1.8rem;
+}
+.cta-box p {
+  margin: 0;
+}
+
+/* ===== 8. RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .section {
+    padding: 3.5rem 0;
+  }
+  .sanctuary-visual .sanctuary-img {
+    height: 410px;
+  }
+  .story-photos img {
+    height: 260px;
+  }
+}
+@media (max-width: 767px) {
+  #about-hero {
+    text-align: center;
+  }
+  #about-hero .d-flex {
+    justify-content: center;
+  }
+  .lead-text {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .sanctuary-stats {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .cta-box {
+    padding: 1.6rem;
+    text-align: center;
+    justify-content: center;
+  }
+}
+@media (max-width: 575px) {
+  .sanctuary-visual {
+    padding-right: .5rem;
+  }
+  .sanctuary-visual .sanctuary-img {
+    height: 340px;
+  }
+  .top-note {
+    top: 12px;
+    max-width: 205px;
+  }
+  .bottom-note {
+    max-width: 210px;
+    padding: .7rem .95rem;
+  }
+  .facility-trio img {
+    height: 150px;
+  }
+  .facility-trio img:first-child {
+    height: 195px;
+  }
+}
