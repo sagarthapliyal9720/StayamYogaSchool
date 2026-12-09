@@ -178,13 +178,13 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 /* ===== 7. GOOGLE REVIEWS, STUDENT VIDEO REVIEWS, RULES/REFUND & LOCATION ===== */
 .google-summary-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;background:var(--blush);border:1px solid var(--line);border-radius:20px;padding:1rem 1.4rem}
 .google-brand-pill{display:flex;align-items:center;gap:.8rem;background:#fff;border:1px solid var(--line);border-radius:50px;padding:.45rem 1.1rem .45rem .55rem}
-.google-g-badge{width:42px;height:42px;border-radius:50%;background:#fff;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.google-g-badge{display:grid !important;place-items:center;width:42px;height:42px;min-width:42px;border-radius:50%;background:#fff;border:1px solid var(--line);line-height:1;padding:0 !important;text-indent:0 !important;overflow:hidden;flex-shrink:0}
 .g-label{display:block;font-size:.75rem;color:var(--text);line-height:1.1}
 .g-score-row{display:flex;align-items:center;gap:.45rem;margin-top:.15rem}
 .g-score-row strong{font-family:var(--font);font-size:1.2rem;color:var(--ink);line-height:1}
 .g-stars{color:#f4a118;font-size:.95rem;letter-spacing:.06rem;line-height:1.2}
 .g-avatar-group{display:flex;align-items:center}
-.g-av{width:34px;height:34px;border-radius:50%;color:#fff;font-weight:700;font-size:.82rem;display:inline-flex;align-items:center;justify-content:center;border:2px solid #fff;margin-left:-8px}
+.g-av{display:grid !important;place-items:center;width:34px;height:34px;min-width:34px;border-radius:50%;color:#fff;font-family:var(--font);font-weight:700;font-size:.82rem;line-height:1;padding:0 !important;text-indent:0 !important;overflow:hidden;border:2px solid #fff;margin-left:-8px;flex-shrink:0}
 .g-av:first-child{margin-left:0}
 .av1{background:var(--theme)}.av2{background:#2f6f5e}.av3{background:#7b4b8a}.av4{background:#345c8a}
 .g-total-pill{margin-left:.5rem;background:#fff;border:1px solid var(--line);color:var(--theme);font-size:.82rem;font-weight:700;border-radius:50px;padding:.22rem .75rem}
@@ -193,10 +193,10 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .google-review-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(182,72,61,.14)}
 .g-card-top{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:.7rem}
 .g-author{display:flex;align-items:center;gap:.7rem}
-.g-initial{width:38px;height:38px;border-radius:50%;color:#fff;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.g-initial{display:grid !important;place-items:center;width:38px;height:38px;min-width:38px;border-radius:50%;color:#fff;font-family:var(--font);font-weight:700;font-size:.95rem;line-height:1;padding:0 !important;margin:0;text-indent:0 !important;overflow:hidden;flex-shrink:0}
 .g-author strong{display:block;font-size:.95rem;color:var(--ink);line-height:1.2}
 .g-author span{display:block;font-size:.76rem;color:var(--text);margin-top:.1rem}
-.google-g-sm{width:30px;height:30px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.google-g-sm{display:grid !important;place-items:center;width:30px;height:30px;min-width:30px;border-radius:50%;background:var(--paper);border:1px solid var(--line);line-height:1;padding:0 !important;text-indent:0 !important;overflow:hidden;flex-shrink:0}
 .google-review-card .g-stars{margin-bottom:.6rem}
 .google-review-card p{margin:0;font-size:.94rem;color:var(--text)}
 

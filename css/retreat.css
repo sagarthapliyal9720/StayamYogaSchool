@@ -1,0 +1,480 @@
+/* ===== RETREAT PAGE STYLES (header, footer, popups live in common.css) ===== */
+
+/* ===== 1. EDITORIAL SPLIT HERO WITH DURATION PICKER ===== */
+#retreat-hero {
+  padding: 1.6rem 0 4.2rem;
+  background: linear-gradient(180deg, var(--blush) 0%, var(--paper) 65%);
+}
+.retreat-crumb {
+  margin-bottom: 1.2rem;
+}
+.retreat-crumb a {
+  color: var(--theme);
+  text-decoration: none;
+  font-weight: 600;
+}
+.retreat-hero-shell {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 22px 54px rgba(42, 26, 23, .08);
+}
+.retreat-hero-left {
+  padding: 2.5rem 2.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+.retreat-kicker {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--blush);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .28rem .95rem;
+  font-size: .84rem;
+  font-weight: 700;
+  margin-bottom: .9rem;
+}
+#retreat-hero h1 {
+  margin-bottom: .85rem;
+}
+.retreat-lead {
+  font-size: 1.04rem;
+  max-width: 36rem;
+  margin: 0 0 1.5rem;
+}
+.retreat-picks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .75rem;
+}
+.retreat-pick {
+  text-decoration: none;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: .8rem .9rem;
+  color: var(--ink);
+  transition: transform .25s, border-color .25s, background .25s;
+}
+.retreat-pick:hover {
+  transform: translateY(-3px);
+  border-color: var(--theme);
+  background: var(--blush);
+}
+.retreat-pick span {
+  display: block;
+  font-size: .74rem;
+  font-weight: 700;
+  color: var(--theme);
+  letter-spacing: .06em;
+}
+.retreat-pick strong {
+  display: block;
+  font-family: var(--font);
+  font-size: 1.15rem;
+  color: var(--ink);
+  line-height: 1.2;
+  margin: .15rem 0;
+}
+.retreat-pick small {
+  display: block;
+  font-size: .8rem;
+  color: var(--text);
+}
+.retreat-pick.is-featured {
+  background: var(--blush);
+  border-color: var(--theme);
+  box-shadow: inset 0 0 0 1px var(--theme);
+}
+.retreat-meta-note {
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.retreat-hero-right {
+  position: relative;
+  height: 100%;
+  min-height: 430px;
+  background: var(--blush);
+}
+.retreat-hero-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.retreat-caption-bar {
+  position: absolute;
+  left: 1.2rem;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  background: rgba(42, 26, 23, .86);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  border-radius: 16px;
+  padding: .85rem 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+}
+.retreat-caption-bar span {
+  font-size: .82rem;
+  color: var(--blush);
+}
+.retreat-caption-bar strong {
+  font-family: var(--font);
+  font-size: .96rem;
+  color: #fff;
+}
+
+/* ===== 2. SECTIONS & HEADINGS ===== */
+.section {
+  padding: 5rem 0;
+}
+.section-soft {
+  background: var(--blush);
+}
+.section-head {
+  max-width: 42rem;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+.section-head h2 {
+  margin-bottom: .75rem;
+}
+.section-head h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--theme);
+  margin: .8rem auto 0;
+}
+
+/* ===== 3. 5, 7, 10 DAY RETREAT CARDS ===== */
+.pkg-card {
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--theme);
+  border-radius: 24px;
+  padding: 1.8rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 12px 30px rgba(42, 26, 23, .06);
+  transition: transform .3s, box-shadow .3s;
+}
+.pkg-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 42px rgba(182, 72, 61, .16);
+}
+.pkg-card.featured {
+  border: 2px solid var(--theme);
+  border-top: 6px solid var(--theme);
+  background: linear-gradient(180deg, #fff8f6 0%, #ffffff 38%);
+  box-shadow: 0 20px 44px rgba(182, 72, 61, .2);
+}
+.pkg-card.featured .pkg-tag {
+  background: var(--theme);
+  color: #fff;
+}
+.pkg-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-bottom: 1rem;
+}
+.pkg-tag {
+  display: inline-block;
+  background: var(--blush);
+  color: var(--theme);
+  font-size: .78rem;
+  font-weight: 700;
+  border-radius: 50px;
+  padding: .25rem .85rem;
+}
+.pkg-price {
+  text-align: right;
+  line-height: 1.15;
+}
+.pkg-price strong {
+  display: block;
+  font-family: var(--font);
+  font-size: 1.55rem;
+  color: var(--theme);
+}
+.pkg-price span {
+  font-size: .78rem;
+  color: var(--text);
+}
+.pkg-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: .5rem;
+}
+.pkg-desc {
+  font-size: .95rem;
+  margin-bottom: 1.1rem;
+}
+.pkg-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.4rem;
+}
+.pkg-list li {
+  position: relative;
+  padding: .45rem 0 .45rem 1.55rem;
+  border-top: 1px dashed var(--line);
+  font-size: .93rem;
+}
+.pkg-list li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: .48rem;
+  color: var(--theme);
+  font-weight: 700;
+}
+.pkg-foot {
+  margin-top: auto;
+}
+.pkg-best {
+  display: block;
+  background: var(--blush);
+  color: var(--ink);
+  border-radius: 12px;
+  padding: .55rem .8rem;
+  font-size: .84rem;
+  font-weight: 600;
+  margin-bottom: .9rem;
+}
+
+/* ===== 4. DURATION JOURNEY TABS ===== */
+.retreat-pills .nav-link {
+  background: #fff;
+  color: var(--theme);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .55rem 1.4rem;
+  font-weight: 700;
+}
+.retreat-pills .nav-link:hover {
+  background: #fff;
+  border-color: var(--theme);
+}
+.retreat-pills .nav-link.active,
+.retreat-pills .nav-link.active:hover,
+.retreat-pills .nav-link.active:focus {
+  background: var(--theme);
+  border-color: var(--theme);
+  color: #fff;
+}
+.retreat-arc-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 1.8rem;
+  box-shadow: 0 14px 34px rgba(42, 26, 23, .06);
+}
+.arc-stage {
+  height: 100%;
+  background: var(--blush);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.4rem;
+}
+.arc-stage span {
+  display: inline-block;
+  background: var(--theme);
+  color: #fff;
+  font-size: .78rem;
+  font-weight: 700;
+  border-radius: 50px;
+  padding: .18rem .75rem;
+  margin-bottom: .65rem;
+}
+.arc-stage h3 {
+  font-size: 1.2rem;
+  margin-bottom: .45rem;
+}
+.arc-stage p {
+  margin: 0;
+  font-size: .94rem;
+}
+
+/* ===== 5. DAILY RHYTHM ===== */
+.rhythm-card {
+  height: 100%;
+  background: linear-gradient(180deg, var(--blush) 0%, #fff 100%);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.45rem;
+}
+.rhythm-card time {
+  display: inline-block;
+  background: var(--theme);
+  color: #fff;
+  font-size: .82rem;
+  font-weight: 700;
+  border-radius: 50px;
+  padding: .18rem .8rem;
+  margin-bottom: .75rem;
+}
+.rhythm-card h3 {
+  margin-bottom: .45rem;
+}
+.rhythm-card p {
+  margin: 0;
+  font-size: .94rem;
+}
+
+/* ===== 6. INCLUDED & OPTIONAL EXTRAS ===== */
+.inc-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--theme);
+  border-radius: 22px;
+  padding: 1.8rem 1.6rem;
+  box-shadow: 0 12px 28px rgba(42, 26, 23, .05);
+}
+.inc-panel h3 {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+.inc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.inc-list li {
+  position: relative;
+  padding: .5rem 0 .5rem 2rem;
+  border-bottom: 1px dashed var(--line);
+  font-size: .95rem;
+}
+.inc-list li:last-child {
+  border-bottom: 0;
+}
+.inc-list li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: .55rem;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 50%;
+  background: var(--theme);
+  color: #fff;
+  font-size: .78rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card-link {
+  color: var(--theme);
+  font-weight: 700;
+  text-decoration: none;
+}
+.card-link:hover {
+  color: var(--theme-dark);
+}
+.card-link::after {
+  content: "  \2192";
+}
+
+/* ===== 7. FAQ & CTA ===== */
+.accordion-item {
+  border: 1px solid var(--line);
+  border-radius: 14px !important;
+  margin-bottom: .8rem;
+  overflow: hidden;
+}
+.accordion-header {
+  font-size: 1rem;
+}
+.accordion-button {
+  font-family: var(--font);
+  font-weight: 700;
+  color: var(--theme);
+  font-size: 1.08rem;
+  background: #fff;
+}
+.accordion-button:not(.collapsed) {
+  background: var(--blush);
+  color: var(--theme);
+  box-shadow: none;
+}
+.accordion-button:focus {
+  box-shadow: 0 0 0 .2rem rgba(182, 72, 61, .25);
+}
+#cta {
+  padding: 0 0 4.5rem;
+}
+.cta-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--blush);
+  border: 2px dashed var(--theme);
+  border-radius: 28px;
+  padding: 2.5rem;
+}
+.cta-box h3 {
+  font-size: 1.8rem;
+  margin-bottom: .3rem;
+}
+.cta-box p {
+  margin: 0;
+}
+
+/* ===== 8. RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .section {
+    padding: 3.5rem 0;
+  }
+}
+@media (max-width: 767px) {
+  .retreat-hero-left {
+    padding: 1.75rem 1.35rem;
+    text-align: center;
+  }
+  .retreat-kicker {
+    align-self: center;
+  }
+  .retreat-picks {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .retreat-hero-left .d-flex {
+    justify-content: center;
+  }
+  .retreat-hero-right {
+    min-height: 300px;
+  }
+  .retreat-caption-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .2rem;
+  }
+  .retreat-arc-box {
+    padding: 1.2rem;
+  }
+  .cta-box {
+    padding: 1.6rem;
+    text-align: center;
+    justify-content: center;
+  }
+}
+@media (max-width: 575px) {
+  .cta-box h3 {
+    font-size: 1.45rem;
+  }
+}
