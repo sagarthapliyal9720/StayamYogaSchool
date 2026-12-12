@@ -4,20 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Course Fees & Payment Details | Satyam Yoga School Rishikesh</title>
-<meta name="description" content="Reserve your seat at Satyam Yoga School in Rishikesh. View transparent course fees, advance deposit steps, bank transfer, UPI, international payment options and refund policy.">
+<meta name="description" content="Reserve your seat at Satyam Yoga School in Rishikesh. View transparent course fees, advance deposit steps, INR UPI QR code, PayPal for international USD payments, and refund policy.">
 <meta name="theme-color" content="#b6483d">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
 <link href="css/common.css" rel="stylesheet">
 <link href="css/payment.css" rel="stylesheet">
 </head>
 <body>
+<!--
+  Satyam Yoga School — Payment / Fees page
+  Header & footer injected by js/main.js.
+  Styles: css/common.css + css/payment.css
+  NOTE: Replace bank XXXX placeholders and assets/upi-qr.png before go-live.
+-->
+
 
 <!-- ========== HEADER (injected by js/main.js) ========== -->
 <div id="site-header"></div>
 
 <main>
 
-<!-- ========== 1. PAGE BANNER (H1) ========== -->
+<!-- ========== 1. PAYMENT BANNER + BANK DETAILS ========== -->
 <section id="banner">
   <div class="container">
     <nav aria-label="breadcrumb">
@@ -31,153 +38,211 @@
       <div class="col-lg-7">
         <span class="tagline"><span class="live-dot" aria-hidden="true"></span>Transparent Fees • No Hidden Charges</span>
         <h1>Course Fees & Seat Reservation Payment</h1>
-        <p class="lead-text">Every residential fee covers tuition, accommodation, three daily Sattvic meals, study material and your certificate. Reserve your seat with a simple advance deposit and pay the balance on arrival.</p>
+        <p class="lead-text">Every residential fee covers tuition, accommodation, three daily Sattvic meals, study material and your certificate. Confirm your seat with an advance payment first, and pay the remaining balance upon arrival.</p>
 
         <div class="d-flex flex-wrap gap-3 mb-4">
-          <a href="#calculator" class="btn btn-theme btn-lg">Calculate Fee & Reserve</a>
-          <a href="#methods" class="btn btn-outline-theme btn-lg">Payment Methods</a>
+          <a href="#bank-details" class="btn btn-theme btn-lg">View Bank Details</a>
+          <a href="#methods" class="btn btn-outline-theme btn-lg">INR QR & Foreign PayPal</a>
         </div>
 
         <ul class="trust-pills">
-          <li>✓ $200 USD Seat Deposit</li>
+          <li>✓ $200 USD Advance Deposit</li>
+          <li>✓ UPI QR for Indian (INR)</li>
+          <li>✓ PayPal (USD) for Foreign Guests</li>
+          <li>✓ Bank Wire Transfer (USD)</li>
           <li>✓ Balance Paid on Arrival</li>
-          <li>✓ Free Date Transfer (14 Days Notice)</li>
-          <li>✓ Instant WhatsApp Receipt</li>
         </ul>
       </div>
 
-      <!-- Interactive Fee & Deposit Calculator -->
-      <div class="col-lg-5" id="calculator">
-        <div class="calc-card">
-          <div class="calc-head">
-            <span class="card-kicker">Seat Reservation Summary</span>
-            <h3>Estimate Your Course Fee</h3>
+      <!-- International Bank Transfer Details (USD) -->
+      <!-- IMPORTANT: replace every XXXX / [Add ...] value below with the school's real bank details before publishing -->
+      <div class="col-lg-5" id="bank-details">
+        <div class="bank-card">
+          <div class="bank-head">
+            <span class="card-kicker">International Bank Transfer</span>
+            <h3>Pay by Bank Transfer (USD)</h3>
+            <p>Send your advance or full fee from any country by SWIFT wire. The amount is credited to our Indian bank account.</p>
           </div>
 
-          <div class="mb-3">
-            <label for="payCourse" class="form-label">Select Programme</label>
-            <select id="payCourse" class="form-select">
-              <option value="549" data-name="100 Hour Yoga Teacher Training (10 Days)">100 Hour Teacher Training — $549</option>
-              <option value="999" data-name="200 Hour Yoga Teacher Training (24 Days)" selected>200 Hour Teacher Training — $999</option>
-              <option value="1249" data-name="300 Hour Yoga Teacher Training (28 Days)">300 Hour Teacher Training — $1,249</option>
-              <option value="2099" data-name="500 Hour Yoga Teacher Training (52 Days)">500 Hour Teacher Training — $2,099</option>
-              <option value="449" data-name="Sound Healing Course">Sound Healing Course — $449</option>
-              <option value="449" data-name="Aerial Yoga Teacher Training">Aerial Yoga Teacher Training — $449</option>
-              <option value="499" data-name="5, 7 and 10 Day Yoga Retreat">5, 7 & 10 Day Retreat — $499</option>
-            </select>
-          </div>
+          <dl class="bank-list">
+            <div class="bank-row"><dt>Beneficiary Name</dt><dd>Satyam Yoga School</dd></div>
+            <div class="bank-row"><dt>Bank Name</dt><dd>[Add Bank Name]</dd></div>
+            <div class="bank-row"><dt>Branch</dt><dd>Tapovan, Rishikesh, India</dd></div>
+            <div class="bank-row"><dt>Account Number</dt><dd><span class="bank-num">XXXX XXXX XXXX</span><button type="button" class="copy-btn" aria-label="Copy account number">Copy</button></dd></div>
+            <div class="bank-row"><dt>IFSC Code</dt><dd><span class="bank-num">XXXX0XXXXXX</span><button type="button" class="copy-btn" aria-label="Copy IFSC code">Copy</button></dd></div>
+            <div class="bank-row"><dt>SWIFT / BIC Code</dt><dd><span class="bank-num">XXXXINBBXXX</span><button type="button" class="copy-btn" aria-label="Copy SWIFT code">Copy</button></dd></div>
+            <div class="bank-row"><dt>Account Type</dt><dd>Current Account</dd></div>
+            <div class="bank-row"><dt>Currency</dt><dd>US Dollar (USD)</dd></div>
+            <div class="bank-row highlight-row"><dt>Advance to Reserve Seat</dt><dd><strong>$200 USD</strong></dd></div>
+          </dl>
 
-          <div class="mb-3">
-            <label for="payRoom" class="form-label">Accommodation Preference</label>
-            <select id="payRoom" class="form-select">
-              <option value="0" data-room="Twin / Double Shared Room" selected>Twin / Double Shared Room (Included)</option>
-              <option value="150" data-room="Private Single Room">Private Single Room (+$150)</option>
-            </select>
-          </div>
-
-          <div class="calc-breakdown">
-            <div><span>Total Residential Fee</span><strong id="calcTotal">$999 USD</strong></div>
-            <div class="highlight-row"><span>Advance Deposit to Reserve Seat</span><strong id="calcDeposit">$200 USD</strong></div>
-            <div><span>Remaining Balance (Due on Arrival)</span><strong id="calcBalance">$799 USD</strong></div>
-          </div>
+          <ol class="bank-steps">
+            <li>Add our details as a beneficiary in your bank app or branch.</li>
+            <li>Send the amount in USD and choose the <b>OUR</b> charges option so the full amount reaches us.</li>
+            <li>Write your full name and course in the payment remarks.</li>
+            <li>Send us the transfer receipt on WhatsApp.</li>
+          </ol>
 
           <div class="d-grid gap-2 mt-3">
-            <button type="button" id="payWaBtn" class="btn btn-theme btn-lg">➤ Request Payment Link on WhatsApp</button>
+            <a class="btn btn-theme btn-lg" href="https://wa.me/919720544184?text=Hello%20Satyam%20Yoga%20School%2C%20I%20have%20sent%20my%20payment%20by%20bank%20transfer.%20Name%3A%20%0ACourse%3A%20%0AAmount%20(USD)%3A%20" target="_blank" rel="noopener">&#10148; Share Transfer Receipt on WhatsApp</a>
             <button type="button" class="btn btn-outline-theme" data-bs-toggle="modal" data-bs-target="#enquiryModal">Open Enrollment Form</button>
           </div>
-          <p class="calc-note">We confirm seat availability first and share your official invoice & payment link.</p>
+          <p class="calc-note">Sending-bank charges are paid by the sender. We confirm your seat after we receive your receipt.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
-
-<!-- ========== 2. HOW SEAT RESERVATION WORKS (H2 #1) ========== -->
-<section class="section">
+<!-- ========== 2. HOW SEAT RESERVATION WORKS ========== -->
+<section id="how-it-works" class="section">
   <div class="container">
     <div class="section-head">
-      <h2>How Payment & Booking Works</h2>
-      <p>A straightforward three-step process designed for international and Indian students.</p>
+      <h2>How Advance Payment & Booking Works</h2>
+      <p>A clear three-step process for Indian (INR) and international (USD) students.</p>
     </div>
 
     <div class="row g-4">
       <div class="col-md-4">
         <article class="pay-step reveal-item">
           <b>1</b>
-          <h3>Confirm Dates & Room</h3>
-          <p>Submit your course, preferred month and room choice via WhatsApp or the enrollment form. Our admissions desk confirms seat availability within 24 hours.</p>
+          <h3>Submit Form & Confirm Seat</h3>
+          <p>Share your chosen course, preferred dates and room choice via the enrollment form or WhatsApp. Once availability is confirmed, we share your seat reservation instructions.</p>
         </article>
       </div>
       <div class="col-md-4">
         <article class="pay-step reveal-item">
           <b>2</b>
-          <h3>Pay $200 Advance Deposit</h3>
-          <p>Complete the advance booking deposit via International Card/Wise, Bank Transfer or UPI. You immediately receive your official receipt and visa/arrival confirmation letter.</p>
+          <h3>Pay Advance Deposit ($200 USD / INR)</h3>
+          <p>Indian students can scan the <strong>UPI QR code</strong> in INR, and international students can pay in <strong>USD via PayPal</strong> (or bank/card). After payment, send your screenshot for your confirmation email/receipt.</p>
         </article>
       </div>
       <div class="col-md-4">
         <article class="pay-step reveal-item">
           <b>3</b>
           <h3>Pay Balance on Arrival</h3>
-          <p>Settle the remaining course fee after arriving at Satyam Yoga School in Rishikesh via cash (USD, EUR, GBP, INR), card or bank transfer.</p>
+          <p>Pay the remaining balance on arrival on the day the course starts—by cash (USD, EUR, AUD or INR) or online/card (any applicable bank, PayPal or card/tax charges are borne by the payer).</p>
         </article>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ========== 3. ACCEPTED PAYMENT METHODS (H2 #2) ========== -->
+<!-- ========== 3. INR QR, PAYPAL & PAYMENT METHODS ========== -->
 <section id="methods" class="section section-soft">
   <div class="container">
     <div class="section-head">
-      <h2>Accepted Payment Methods</h2>
-      <p>Choose whichever option is easiest and lowest-fee from your country.</p>
+      <h2>Indian (INR) QR & Foreign (USD) PayPal</h2>
+      <p>Use the INR QR code for domestic UPI payments or PayPal in USD for international seat reservations.</p>
     </div>
 
+    <!-- Dedicated Indian QR + Foreign PayPal Split -->
+    <div class="row g-4 mb-5">
+      <!-- Indian (INR) UPI & QR -->
+      <div class="col-lg-6">
+        <div class="channel-box reveal-item">
+          <div class="channel-top">
+            <span class="method-tag">Indian Students • INR</span>
+            <h3>UPI QR Code Payment (Indian Rupees)</h3>
+            <p>Scan with GPay, PhonePe, Paytm, BHIM or any Indian banking UPI app to pay your advance deposit or INR balance.</p>
+          </div>
+
+          <div class="qr-layout">
+            <!-- Replace the src below with your local QR image (e.g. assets/upi-qr.png) once downloaded -->
+            <div class="qr-frame">
+              <img src="assets/upi-qr.png" alt="Satyam Yoga School UPI QR code for INR payment" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="qr-fallback" style="display:none;">
+                <strong>UPI QR Code</strong>
+                <span>Save QR as <code>assets/upi-qr.png</code></span>
+              </div>
+            </div>
+
+            <div class="qr-meta">
+              <ul class="tick">
+                <li><strong>Beneficiary:</strong> Satyam Yoga School</li>
+                <li><strong>Currency:</strong> Indian Rupees (INR)</li>
+                <li><strong>Best For:</strong> Advance booking &amp; arrival balance</li>
+                <li><strong>After Paying:</strong> Share UTR / screenshot on WhatsApp</li>
+              </ul>
+              <a class="btn btn-outline-theme btn-sm mt-3" href="https://wa.me/919720544184?text=Hello%20Satyam%20Yoga%20School%2C%20I%20would%20like%20to%20confirm%20the%20UPI%20ID%20and%20INR%20amount%20for%20my%20advance%20deposit." target="_blank" rel="noopener">Confirm INR Amount on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Foreign Students • PayPal (USD) -->
+      <div class="col-lg-6">
+        <div class="channel-box featured-channel reveal-item">
+          <div class="channel-top">
+            <span class="method-tag">Foreign Students • USD</span>
+            <h3>PayPal International Payment (US Dollars)</h3>
+            <p>Designed for international applicants paying the <strong>$200 USD</strong> seat reservation deposit from outside India.</p>
+          </div>
+
+          <div class="paypal-box">
+            <div class="paypal-badge-row">
+              <span class="paypal-mark">PayPal</span>
+              <span class="paypal-curr">USD ($) • International</span>
+            </div>
+            <p class="paypal-desc">Once you submit your registration or enquiry, we send your official PayPal / deposit link or invoice details so your seat is locked in.</p>
+            <ul class="tick">
+              <li><strong>Advance Deposit:</strong> $200 USD to reserve your spot</li>
+              <li><strong>Remaining Balance:</strong> Paid on arrival (USD, EUR, AUD, INR)</li>
+              <li><strong>Transaction Fees:</strong> Any PayPal, SWIFT/IBAN or card fees apply as charged</li>
+            </ul>
+            <div class="d-flex flex-wrap gap-2 mt-3">
+              <button type="button" class="btn btn-theme" data-bs-toggle="modal" data-bs-target="#enquiryModal">Request PayPal Deposit Link</button>
+              <a class="btn btn-outline-theme" href="https://wa.me/919720544184?text=Hello%20Satyam%20Yoga%20School%2C%20please%20share%20the%20PayPal%20details%20for%20the%20%24200%20USD%20advance%20deposit." target="_blank" rel="noopener">Ask on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- All Accepted Payment Options Row -->
     <div class="row g-4">
       <div class="col-md-6 col-lg-3">
         <article class="method-card reveal-item">
-          <span class="method-tag">International</span>
-          <h3>Wise / International Transfer</h3>
-          <p>Fast, low-fee multi-currency transfers in USD, EUR, GBP, AUD or CAD directly to our school account.</p>
+          <span class="method-tag">India • QR / UPI</span>
+          <h3>UPI QR (INR)</h3>
+          <p>Quick INR payments via UPI QR for advance seat booking and local course settlements.</p>
           <ul class="tick">
-            <li>Best exchange rates</li>
-            <li>Instant transfer receipt</li>
+            <li>Instant app scan</li>
+            <li>Easy receipt sharing</li>
           </ul>
         </article>
       </div>
 
       <div class="col-md-6 col-lg-3">
         <article class="method-card reveal-item">
-          <span class="method-tag">Online Link</span>
-          <h3>Debit / Credit Card</h3>
-          <p>Secure online payment link supporting Visa, Mastercard and international cards for your advance deposit.</p>
+          <span class="method-tag">Foreign • USD</span>
+          <h3>PayPal (USD)</h3>
+          <p>Convenient international payment option in USD for overseas students reserving a batch seat.</p>
           <ul class="tick">
-            <li>3D-Secure checkout</li>
-            <li>Email & WhatsApp receipt</li>
+            <li>Global buyer familiarity</li>
+            <li>Applicable PayPal fees may apply</li>
           </ul>
         </article>
       </div>
 
       <div class="col-md-6 col-lg-3">
         <article class="method-card reveal-item">
-          <span class="method-tag">India</span>
-          <h3>Indian Bank / UPI</h3>
-          <p>Direct NEFT / IMPS bank transfer or instant UPI payment in Indian Rupees (INR) for domestic students.</p>
+          <span class="method-tag">Bank / Card</span>
+          <h3>Bank Transfer &amp; Cards</h3>
+          <p>NEFT/IMPS, international wire/card options; online/card transactions may carry bank/tax charges.</p>
           <ul class="tick">
-            <li>Zero processing fee</li>
-            <li>Immediate confirmation</li>
+            <li>Official invoice shared</li>
+            <li>Payer covers bank/tax fees</li>
           </ul>
         </article>
       </div>
 
       <div class="col-md-6 col-lg-3">
         <article class="method-card reveal-item">
-          <span class="method-tag">On Campus</span>
-          <h3>Cash on Arrival</h3>
-          <p>Pay your remaining balance upon arrival in Rishikesh in clean, undamaged USD, EUR, GBP or INR notes.</p>
+          <span class="method-tag">On Arrival</span>
+          <h3>Cash on Commencement</h3>
+          <p>Pay the remaining course balance on arrival day in clean USD, EUR, AUD or INR notes.</p>
           <ul class="tick">
-            <li>No card surcharge</li>
+            <li>Settled on arrival day</li>
             <li>Printed school receipt</li>
           </ul>
         </article>
@@ -187,9 +252,9 @@
     <!-- Bank / Payment Verification Band -->
     <div class="verify-band mt-5 reveal-item">
       <div>
-        <span class="card-kicker">Security & Verification</span>
-        <h3>Always Request Official Account Details Before Transferring</h3>
-        <p>To protect students from outdated details, we share our verified beneficiary details along with your personalized booking invoice directly from <strong>stayam@gmail.com</strong> or <strong>+91 97205 44184</strong>.</p>
+        <span class="card-kicker">Security &amp; Verification</span>
+        <h3>Always Verify Official Payment Details Before Paying</h3>
+        <p>For your safety, confirm your invoice and official UPI / PayPal / bank details directly with our team at <strong>stayam@gmail.com</strong> or <strong>+91 97205 44184</strong> before sending funds.</p>
       </div>
       <div class="verify-actions">
         <a class="btn btn-theme" href="https://wa.me/919720544184?text=Hello%20Satyam%20Yoga%20School%2C%20please%20share%20verified%20payment%20details%20for%20my%20booking." target="_blank" rel="noopener">Get Verified Details</a>
@@ -199,40 +264,35 @@
   </div>
 </section>
 
-<!-- ========== 4. WHAT IS INCLUDED & REFUND POLICY (H2 #3) ========== -->
+<!-- ========== 4. PAYMENT POLICY & TERMS ========== -->
 <section id="policy" class="section">
   <div class="container">
     <div class="section-head">
-      <h2>Fee Inclusions & Booking Policy</h2>
-      <p>Clear terms so you can plan your journey with complete peace of mind.</p>
+      <h2>Payment Policy &amp; Booking Terms</h2>
+      <p>Clear guidelines for advance deposits, arrival balances, transfers and school conduct.</p>
     </div>
 
-    <div class="row g-4">
-      <div class="col-lg-6">
-        <div class="panel reveal-item">
-          <h3>What Your Course Fee Includes</h3>
-          <ul class="tick">
-            <li>All daily yoga, pranayama, meditation, philosophy and anatomy classes</li>
-            <li>Private or shared accommodation for the full duration of your course</li>
-            <li>Three freshly cooked Sattvic vegetarian meals daily plus herbal teas</li>
-            <li>Printed study manual, course materials and Satyam Yoga School certificate</li>
-            <li>Use of yoga mats, blocks, bolsters, hammocks and sound bowls in class</li>
-          </ul>
-        </div>
+    <!-- ===== REUSABLE PAYMENT POLICY BLOCK (copy this block onto other pages) ===== -->
+    <div id="reusable-payment-policy" class="reusable-policy-block">
+      <div class="policy-card reveal-item">
+        <h3>Payment Policy</h3>
+        <p>We appreciate your decision to train with Satyam Yoga School in Rishikesh. To keep every booking smooth and transparent, please review our payment guidelines before sending funds. We accept advance and course payments via <strong>UPI QR (INR)</strong>, <strong>PayPal (USD for international students)</strong>, <strong>Bank Transfer</strong>, and <strong>Credit/Debit Cards</strong>. For any payment-related questions, contact our team at <strong>+91 97205 44184</strong> or <strong>stayam@gmail.com</strong>. An <strong>advance payment</strong> is required to confirm your seat; the remaining balance is paid on arrival in cash (USD, Euros, AUD or INR). If you choose to pay the balance online or by card, any applicable bank, PayPal, transfer or tax charges are paid by you.</p>
       </div>
 
-      <div class="col-lg-6">
-        <div class="panel reveal-item">
-          <h3>Deposit, Rescheduling & Refund Policy</h3>
-          <ul class="tick">
-            <li><strong>Advance Deposit:</strong> The $200 USD reservation deposit secures your spot and room preference in your chosen batch.</li>
-            <li><strong>Free Date Rescheduling:</strong> Notify us at least 14 days prior to your start date to move your booking to any batch within 12 months at zero fee.</li>
-            <li><strong>Cancellations:</strong> The advance reservation deposit is non-refundable, as batch sizes are strictly limited to 15 students, but remains transferable as credit.</li>
-            <li><strong>Balance Payment:</strong> Remaining tuition is payable on arrival day; fees are non-refundable once the programme begins.</li>
-          </ul>
-        </div>
+      <div class="policy-card reveal-item">
+        <h3>Terms, Conditions and Refund Policy</h3>
+        <ul class="policy-list">
+          <li>After receiving your registration or enquiry, we share your seat reservation instructions and deposit link/details to secure your spot in the yoga course.</li>
+          <li>A <strong>$200 USD</strong> advance deposit (or equivalent in INR) is required to reserve your seat. Once received, your spot is confirmed and we send your confirmation message/email.</li>
+          <li>The remaining balance of the course fee is payable on arrival on the day the course commences, and can be made in <strong>INR, USD, EUR or AUD</strong>.</li>
+          <li>Payments made via internet banking, PayPal, card, or SWIFT/IBAN wire transfers may include transaction or currency fees borne by the sender.</li>
+          <li>The seat reservation deposit is <strong>non-refundable</strong> once paid because batch seats are limited, but it remains <strong>transferable</strong> to another upcoming course or batch (valid for 6–12 months upon advance notice).</li>
+          <li>Remaining course fees are non-refundable once the training commences, and the school reserves the right to ask any student to leave if rules or safety standards are violated.</li>
+          <li>Smoking, alcohol and intoxicants are strictly not permitted on campus or during the training.</li>
+        </ul>
       </div>
     </div>
+    <!-- ===== END REUSABLE PAYMENT POLICY BLOCK ===== -->
   </div>
 </section>
 
@@ -242,7 +302,7 @@
     <div class="cta-box">
       <div>
         <h3>Ready to confirm your seat in Rishikesh?</h3>
-        <p>Message our team with your preferred course and arrival date—we will send your invoice right away.</p>
+        <p>Message our team with your preferred course and arrival date—we will send your reservation details right away.</p>
       </div>
       <div class="d-flex flex-wrap gap-2">
         <button class="btn btn-theme btn-lg" data-bs-toggle="modal" data-bs-target="#enquiryModal">Reserve Seat Now</button>
@@ -257,52 +317,33 @@
 <!-- ========== FOOTER (injected by js/main.js) ========== -->
 <div id="site-footer"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
 <script src="js/main.js"></script>
 <script>
-/* Live fee calculator & WhatsApp reservation helper for payment.html */
+/* Payment page: copy bank detail values next to each Copy button */
 document.addEventListener("DOMContentLoaded", function () {
-  var courseSel = document.getElementById("payCourse");
-  var roomSel = document.getElementById("payRoom");
-  var totalEl = document.getElementById("calcTotal");
-  var depEl = document.getElementById("calcDeposit");
-  var balEl = document.getElementById("calcBalance");
-  var waBtn = document.getElementById("payWaBtn");
-
-  function updateCalc() {
-    if (!courseSel || !roomSel) return;
-    var base = parseInt(courseSel.value, 10) || 0;
-    var extra = parseInt(roomSel.value, 10) || 0;
-    var total = base + extra;
-    var deposit = 200;
-    var balance = Math.max(total - deposit, 0);
-
-    totalEl.textContent = "$" + total.toLocaleString() + " USD";
-    depEl.textContent = "$" + deposit + " USD";
-    balEl.textContent = "$" + balance.toLocaleString() + " USD";
-  }
-
-  if (courseSel && roomSel) {
-    courseSel.addEventListener("change", updateCalc);
-    roomSel.addEventListener("change", updateCalc);
-    updateCalc();
-  }
-
-  if (waBtn) {
-    waBtn.addEventListener("click", function () {
-      var cOpt = courseSel.options[courseSel.selectedIndex];
-      var rOpt = roomSel.options[roomSel.selectedIndex];
-      var text =
-        "Hello Satyam Yoga School,\n" +
-        "I would like to reserve my seat and request payment details:\n" +
-        "Course: " + (cOpt.dataset.name || cOpt.text) + "\n" +
-        "Room: " + (rOpt.dataset.room || rOpt.text) + "\n" +
-        "Estimated Total: " + totalEl.textContent + "\n" +
-        "Advance Deposit: " + depEl.textContent + "\n" +
-        "Balance on Arrival: " + balEl.textContent;
-      window.open("https://wa.me/919720544184?text=" + encodeURIComponent(text), "_blank", "noopener");
+  document.querySelectorAll(".copy-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var value = (btn.previousElementSibling ? btn.previousElementSibling.textContent : "").replace(/\s+/g, "");
+      function done() {
+        var old = btn.textContent;
+        btn.textContent = "Copied";
+        setTimeout(function () { btn.textContent = old; }, 1500);
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(value).then(done);
+      } else {
+        var t = document.createElement("textarea");
+        t.value = value;
+        t.style.position = "fixed";
+        t.style.opacity = "0";
+        document.body.appendChild(t);
+        t.select();
+        try { document.execCommand("copy"); done(); } catch (e) {}
+        document.body.removeChild(t);
+      }
     });
-  }
+  });
 });
 </script>
 </body>

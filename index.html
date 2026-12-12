@@ -4,23 +4,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Satyam Yoga School in Rishikesh | Yoga Teacher Training, Retreats and Short Courses</title>
-<meta name="description" content="Satyam Yoga School in Rishikesh offers 100, 200, 300 and 500 hour yoga teacher training, sound healing, aerial yoga and yoga retreats.">
+<meta name="description" content="Satyam Yoga School in Rishikesh offers 100, 200 and 300 hour yoga teacher training, sound healing, aerial yoga and yoga retreats.">
 <meta name="theme-color" content="#b6483d">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
 <link href="css/common.css" rel="stylesheet">
 <link href="css/home.css" rel="stylesheet">
 </head>
 <body>
+
+<!--
+  Satyam Yoga School — Home page (index.html)
+  Header & footer are injected by js/main.js into #site-header / #site-footer.
+  Sections below are numbered in page order.
+-->
 
 <!-- ========== HEADER (injected by js/main.js) ========== -->
 <div id="site-header"></div>
 
 <main>
 
-<!-- ========== 1. FULL-SCREEN VIDEO HERO (H1) ========== -->
+<!-- ========== 1. FULL-SCREEN VIDEO HERO ========== -->
 <section id="hero" class="hero-fullscreen">
-  <video class="hero-video-bg" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1600&q=80">
-    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+  <video class="hero-video-bg" autoplay muted loop playsinline poster="assets/AR3.avif">
+    <source src="assest\flower.mp4" type="video/mp4">
   </video>
   <div class="hero-scrim"></div>
 
@@ -49,7 +55,7 @@
   </div>
 </section>
 
-<!-- ========== 2. SUB-HERO SECTION (previous hero layout, H2 #1) ========== -->
+<!-- ========== 2. SUB-HERO ========== -->
 <section id="sub-hero">
   <div class="container">
     <div class="row align-items-center g-5">
@@ -70,9 +76,9 @@
       </div>
       <div class="col-lg-6">
         <div class="hero-visual">
-          <img class="arch" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=80" alt="Student meditating at sunrise in Rishikesh">
+          <img class="arch" src="assest\AR3.avif" alt="Student meditating at sunrise in Rishikesh">
           <button class="tour-btn" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Watch the campus tour video">
-            <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=400&q=80" alt="">
+            <img src="assest\h2.avif" alt="">
             <span class="play"><i>▶</i>Campus Tour</span>
           </button>
           <div class="float-note"><strong>New batch every month</strong><span>Seats are limited to keep classes personal</span></div>
@@ -82,109 +88,126 @@
   </div>
 </section>
 
-<!-- ========== 3. OUR YOGA COURSES WITH USD PRICING (H2 #2) ========== -->
+<!-- ========== 3. YOGA TEACHER TRAINING COURSES (100 / 200 / 300 HOUR) ========== -->
 <section id="courses" class="section">
   <div class="container">
     <div class="section-head">
       <h2>Our Yoga Courses</h2>
-      <p>Choose the path that matches your goal. Every programme is residential, with sattvic meals and stay included.</p>
     </div>
 
     <div class="row g-4">
-      <div class="col-md-6 col-lg-3">
+      <div class="col-md-6 col-lg-4">
         <article class="course-card">
-          <div class="course-top">
-            <span class="badge-level">Beginner</span>
-            <span class="course-price">From <strong>$549</strong></span>
+          <div class="course-thumb">
+            <img src="assest\h3.avif" alt="100 Hour Teacher Training">
           </div>
-          <h3>100 Hour Teacher Training</h3>
-          <p>A gentle, complete introduction to postures, breathing and meditation.</p>
-          <ul>
-            <li>Duration: 10 Days</li>
-            <li>Hatha & Vinyasa</li>
-            <li>Stay & 3 Sattvic Meals</li>
-          </ul>
-          <a href="100-hour-yoga-teacher-training.html" class="card-link">View course</a>
+          <div class="course-card-body">
+            <h3>100 Hour Teacher Training</h3>
+            <div class="room-price-box">
+              <div class="room-price-row"><span>Shared Accommodation</span><strong>$549</strong></div>
+              <div class="room-price-row"><span>Private Accommodation</span><strong>$749</strong></div>
+            </div>
+            <a href="100-hour-yoga-teacher-training.html" class="btn btn-lighted-course w-100">View More</a>
+          </div>
         </article>
       </div>
 
-      <div class="col-md-6 col-lg-3">
+      <div class="col-md-6 col-lg-4">
         <article class="course-card featured">
-          <div class="course-top">
-            <span class="badge-level">Most Chosen</span>
-            <span class="course-price">From <strong>$999</strong></span>
+          <div class="course-thumb">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" alt="200 Hour Teacher Training">
           </div>
-          <h3>200 Hour Teacher Training</h3>
-          <p>The foundation certificate for anyone who wants to teach with confidence.</p>
-          <ul>
-            <li>Duration: 24 Days</li>
-            <li>Hatha, Ashtanga & Yin</li>
-            <li>Stay & 3 Sattvic Meals</li>
-          </ul>
-          <a href="200-hour-yoga-teacher-training.html" class="card-link">View course</a>
+          <div class="course-card-body">
+            <h3>200 Hour Teacher Training</h3>
+            <div class="room-price-box">
+              <div class="room-price-row"><span>Shared Accommodation</span><strong>$999</strong></div>
+              <div class="room-price-row"><span>Private Accommodation</span><strong>$1,299</strong></div>
+            </div>
+            <a href="200-hour-yoga-teacher-training.html" class="btn btn-lighted-course w-100">View More</a>
+          </div>
         </article>
       </div>
 
-      <div class="col-md-6 col-lg-3">
+      <div class="col-md-6 col-lg-4">
         <article class="course-card">
-          <div class="course-top">
-            <span class="badge-level">Advanced</span>
-            <span class="course-price">From <strong>$1,249</strong></span>
+          <div class="course-thumb">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="300 Hour Teacher Training">
           </div>
-          <h3>300 Hour Teacher Training</h3>
-          <p>Refine your teaching with deeper philosophy, anatomy and sequencing.</p>
-          <ul>
-            <li>Duration: 28 Days</li>
-            <li>Advanced Methodology</li>
-            <li>Stay & 3 Sattvic Meals</li>
-          </ul>
-          <a href="300-hour-yoga-teacher-training.html" class="card-link">View course</a>
-        </article>
-      </div>
-
-      <div class="col-md-6 col-lg-3">
-        <article class="course-card">
-          <div class="course-top">
-            <span class="badge-level">Master Level</span>
-            <span class="course-price">From <strong>$2,099</strong></span>
+          <div class="course-card-body">
+            <h3>300 Hour Teacher Training</h3>
+            <div class="room-price-box">
+              <div class="room-price-row"><span>Shared Accommodation</span><strong>$1,249</strong></div>
+              <div class="room-price-row"><span>Private Accommodation</span><strong>$1,599</strong></div>
+            </div>
+            <a href="300-hour-yoga-teacher-training.html" class="btn btn-lighted-course w-100">View More</a>
           </div>
-          <h3>500 Hour Teacher Training</h3>
-          <p>One continuous journey that joins the 200 and 300 hour syllabi.</p>
-          <ul>
-            <li>Duration: 52 Days</li>
-            <li>Complete Teacher Path</li>
-            <li>Stay & 3 Sattvic Meals</li>
-          </ul>
-          <a href="500-hour-yoga-teacher-training.html" class="card-link">View course</a>
         </article>
-      </div>
-    </div>
-
-    <div class="row g-4 mt-2">
-      <div class="col-md-4">
-        <a class="mini-card" href="sound-healing-course.html">
-          <div class="mini-top"><h3>Sound Healing Course</h3><span class="mini-price">From <strong>$449</strong></span></div>
-          <p>Singing bowls, gongs and mantra for deep rest.</p>
-        </a>
-      </div>
-      <div class="col-md-4">
-        <a class="mini-card" href="aerial-yoga-teacher-training.html">
-          <div class="mini-top"><h3>Aerial Yoga Teacher Training</h3><span class="mini-price">From <strong>$449</strong></span></div>
-          <p>Learn to guide hammock yoga safely and creatively.</p>
-        </a>
-      </div>
-      <div class="col-md-4">
-        <a class="mini-card" href="retreat.html">
-          <div class="mini-top"><h3>5, 7 and 10 Day Retreat</h3><span class="mini-price">From <strong>$499</strong></span></div>
-          <p>A short reset of movement, silence and nourishing food.</p>
-        </a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ========== 4. WHY CHOOSE US (H2 #3) ========== -->
-<section id="why" class="section section-soft">
+<!-- ========== 4. SHORT COURSES & RETREAT (AERIAL / SOUND / RETREAT) ========== -->
+<section id="special-courses" class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>Aerial Yoga, Sound Healing & Retreat</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <article class="course-card">
+          <div class="course-thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="Aerial Yoga Teacher Training">
+          </div>
+          <div class="course-card-body">
+            <h3>Aerial Yoga Teacher Training</h3>
+            <div class="room-price-box">
+              <div class="room-price-row"><span>Shared Accommodation</span><strong>$449</strong></div>
+              <div class="room-price-row"><span>Private Accommodation</span><strong>$599</strong></div>
+            </div>
+            <a href="aerial-yoga-teacher-training.html" class="btn btn-lighted-course w-100">View More</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <article class="course-card">
+          <div class="course-thumb">
+            <img src="https://images.unsplash.com/photo-1528319725582-ddc096101511?auto=format&fit=crop&w=800&q=80" alt="Sound Healing Course">
+          </div>
+          <div class="course-card-body">
+            <h3>Sound Healing Course</h3>
+            <div class="room-price-box">
+              <div class="room-price-row"><span>Shared Accommodation</span><strong>$449</strong></div>
+              <div class="room-price-row"><span>Private Accommodation</span><strong>$599</strong></div>
+            </div>
+            <a href="sound-healing-course.html" class="btn btn-lighted-course w-100">View More</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <article class="course-card">
+          <div class="course-thumb">
+            <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?auto=format&fit=crop&w=800&q=80" alt="5, 7 and 10 Day Retreat">
+          </div>
+          <div class="course-card-body">
+            <h3>5, 7 and 10 Day Retreat</h3>
+            <div class="room-price-box">
+              <div class="room-price-row"><span>Shared Accommodation</span><strong>$499</strong></div>
+              <div class="room-price-row"><span>Private Accommodation</span><strong>$699</strong></div>
+            </div>
+            <a href="retreat.html" class="btn btn-lighted-course w-100">View More</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 5. WHY CHOOSE US ========== -->
+<section id="why" class="section">
   <div class="container">
     <div class="section-head">
       <h2>Why Choose Satyam Yoga School</h2>
@@ -193,7 +216,7 @@
     <div class="row g-4 align-items-center">
       <div class="col-lg-5">
         <div class="img-stack">
-          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="Yoga student in a balancing pose">
+          <img src="assest\h3.avif" alt="Yoga student in a balancing pose">
           <div class="stamp">Rishikesh<br>Yoga Capital</div>
         </div>
       </div>
@@ -212,7 +235,7 @@
   </div>
 </section>
 
-<!-- ========== 5. FOUNDER MESSAGE ========== -->
+<!-- ========== 6. FOUNDER MESSAGE ========== -->
 <section id="founder">
   <div class="container">
     <div class="row g-5 align-items-center">
@@ -225,7 +248,7 @@
       </div>
       <div class="col-lg-5">
         <div class="founder-photo">
-          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=700&q=80" alt="Acharya Satyam Rawat, founder of Satyam Yoga School">
+          <img src="assest\h4.avif" alt="Acharya Satyam Rawat, founder of Satyam Yoga School">
           <div class="founder-tag"><strong>Acharya Satyam Rawat</strong><span>20 years of practice</span></div>
         </div>
       </div>
@@ -233,7 +256,7 @@
   </div>
 </section>
 
-<!-- ========== 6. LIFE, FOOD & ACCOMMODATION (H2 #4) ========== -->
+<!-- ========== 7. LIFE, FOOD & ACCOMMODATION ========== -->
 <section id="life" class="section section-soft">
   <div class="container">
     <div class="section-head">
@@ -262,9 +285,9 @@
         </div>
         <div class="col-lg-6">
           <div class="photo-trio">
-            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Freshly prepared vegetarian meal">
-            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Healthy yogic food bowl">
-            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80" alt="Nutritious plated meal">
+            <img src="assest\h5 food1.avif" alt="Freshly prepared vegetarian meal">
+            <img src="assest\h6 food 2.avif" alt="Healthy yogic food bowl">
+            <img src="assest\h7 food 3.avif" alt="Nutritious plated meal">
           </div>
         </div>
       </div>
@@ -282,9 +305,9 @@
         </div>
         <div class="col-lg-6">
           <div class="photo-trio">
-            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80" alt="Comfortable guest room">
-            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=600&q=80" alt="Bright bedroom with soft bedding">
-            <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=600&q=80" alt="Peaceful room interior">
+            <img src="assest\h8 a1.avif" alt="Comfortable guest room">
+            <img src="assest\h9 a2.avif" alt="Bright bedroom with soft bedding">
+            <img src="assest\h10 a3.avif" alt="Peaceful room interior">
           </div>
         </div>
       </div>
@@ -293,44 +316,174 @@
   </div>
 </section>
 
-<!-- ========== 7. MEET OUR TEACHERS SLIDER ========== -->
+<!-- ========== 8. MEET OUR TEACHERS (SLIDER) ========== -->
 <section id="teachers" class="section">
   <div class="container">
     <div class="section-head">
-      <h3 class="section-title">Meet Our Teachers</h3>
-      <p>Guides who teach from daily practice and genuine care for every student.</p>
+      <h3 class="section-title teachers-centered-title">Meet Our Teachers</h3>
     </div>
 
-    <div id="teachersCarousel" class="carousel slide teacher-slider" data-bs-ride="carousel">
-      <div class="carousel-inner">
-        <div class="carousel-item active">
-          <div class="row g-4 justify-content-center">
-            <div class="col-md-6"><article class="teacher-slide-card"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80" alt="Yoga teacher Anjali Sharma"><h3>Anjali Sharma</h3><span class="role-pill">Hatha & Pranayama • 10+ Years</span><p>Guides breath awareness, steady alignment and classical Hatha flow with warmth and clarity.</p></article></div>
-            <div class="col-md-6"><article class="teacher-slide-card"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80" alt="Yoga teacher Rohan Verma"><h3>Rohan Verma</h3><span class="role-pill">Ashtanga & Anatomy • 8+ Years</span><p>Connects functional anatomy with safe posture transitions and mindful body mechanics.</p></article></div>
+    <div class="teacher-carousel-shell">
+      <div class="teacher-viewport">
+        <div class="teacher-track" id="teacherTrack">
+          <div class="teacher-slide-col">
+            <article class="teacher-slide-card">
+              <img src="assest\h11 t1.avif" alt="Yoga teacher Anjali Sharma">
+              <h3>Anjali Sharma</h3>
+              <span class="role-pill">Hatha & Pranayama</span>
+            </article>
           </div>
-        </div>
-        <div class="carousel-item">
-          <div class="row g-4 justify-content-center">
-            <div class="col-md-6"><article class="teacher-slide-card"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=500&q=80" alt="Yoga teacher Meera Joshi"><h3>Meera Joshi</h3><span class="role-pill">Sound Healing & Yin • 9+ Years</span><p>Leads restorative Yin practice, singing-bowl resonance and deep nervous-system calm.</p></article></div>
-            <div class="col-md-6"><article class="teacher-slide-card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="Yoga teacher Swami Dev"><h3>Swami Dev</h3><span class="role-pill">Meditation & Philosophy • 15+ Years</span><p>Shares classical yogic philosophy, mantra and sitting meditation in plain, relatable language.</p></article></div>
+          <div class="teacher-slide-col">
+            <article class="teacher-slide-card">
+              <img src="assest\h12 t2.avif" alt="Yoga teacher Rohan Verma">
+              <h3>Rohan Verma</h3>
+              <span class="role-pill">Ashtanga & Anatomy</span>
+            </article>
+          </div>
+          <div class="teacher-slide-col">
+            <article class="teacher-slide-card">
+              <img src="assest\h10 a3.avif" alt="Yoga teacher Meera Joshi">
+              <h3>Meera Joshi</h3>
+              <span class="role-pill">Sound Healing & Yin</span>
+            </article>
+          </div>
+          <div class="teacher-slide-col">
+            <article class="teacher-slide-card">
+              <img src="assest\h12 t3.avif" alt="Yoga teacher Swami Dev">
+              <h3>Swami Dev</h3>
+              <span class="role-pill">Meditation & Philosophy</span>
+            </article>
+          </div>
+          <div class="teacher-slide-col">
+            <article class="teacher-slide-card">
+              <img src="assest\h13 t4.avif" alt="Yoga teacher Kavita Rawat">
+              <h3>Kavita Rawat</h3>
+              <span class="role-pill">Aerial & Vinyasa Flow</span>
+            </article>
+          </div>
+          <div class="teacher-slide-col">
+            <article class="teacher-slide-card">
+              <img src="assest\h10 a3.avif" alt="Yoga teacher Acharya Nikhil">
+              <h3>Acharya Nikhil</h3>
+              <span class="role-pill">Yoga Therapy & Alignment</span>
+            </article>
           </div>
         </div>
       </div>
 
       <div class="slider-controls">
-        <button class="btn btn-outline-theme btn-sm" type="button" data-bs-target="#teachersCarousel" data-bs-slide="prev">← Prev</button>
-        <div class="carousel-indicators slider-dots">
-          <button type="button" data-bs-target="#teachersCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Teachers Slide 1"></button>
-          <button type="button" data-bs-target="#teachersCarousel" data-bs-slide-to="1" aria-label="Teachers Slide 2"></button>
-        </div>
-        <button class="btn btn-outline-theme btn-sm" type="button" data-bs-target="#teachersCarousel" data-bs-slide-to="next">Next →</button>
+        <button class="btn btn-outline-theme btn-sm" type="button" id="teacherPrevBtn">← Prev</button>
+        <button class="btn btn-outline-theme btn-sm" type="button" id="teacherNextBtn">Next →</button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ========== 8. REVIEWS & TESTIMONIALS — WHAT OUR STUDENTS SAY ABOUT US (H2 #5) ========== -->
-<section id="reviews" class="section section-soft">
+<!-- ========== 9. CAMPUS GALLERY MARQUEE ========== -->
+<section id="home-gallery" class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>Campus & Practice Gallery</h2>
+    </div>
+
+    <div class="gallery-marquee-viewport" id="galleryMarqueeViewport">
+      <div class="gallery-marquee-track" id="galleryMarqueeTrack">
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 1"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 2"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 3"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 4"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 5"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1528319725582-ddc096101511?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 6"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 7"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 8"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 9"></div>
+        <div class="gallery-marquee-card"><img src="https://images.unsplash.com/photo-1600618528240-fb9fc964b853?auto=format&fit=crop&w=700&q=80" alt="Gallery Image 10"></div>
+      </div>
+    </div>
+
+    <div class="slider-controls">
+      <button class="btn btn-outline-theme btn-sm" type="button" id="galleryPrevBtn">← Prev</button>
+      <button class="btn btn-outline-theme btn-sm" type="button" id="galleryNextBtn">Next →</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========== 10. YOGA ALLIANCE USA CERTIFIED ========== -->
+<section id="yoga-alliance" class="section ya-section-bg">
+  <div class="container">
+    <div class="ya-hero-block text-center mb-5">
+      <!-- Pose icon strip matching the reference image -->
+      <div class="ya-pose-strip" aria-hidden="true">
+        <img src="assest/pose-icons.webp" alt="" class="ya-pose-strip-img" onerror="this.style.display='none'">
+        <div class="ya-pose-fallback">🧘 🧘‍♀️ 🧎 🧘‍♂️ 🕉️</div>
+      </div>
+      <h2 class="ya-main-title">Yoga Alliance USA Certified Yoga School In Rishikesh</h2>
+      <p class="ya-subhead">Yoga Alliance USA Registered</p>
+      <p class="ya-intro">Satyam Yoga School in Rishikesh is registered with Yoga Alliance USA, offering internationally recognised yoga instructor training in India to students from across the globe. Our training is led by experienced teachers deeply rooted in traditional methods, ensuring every student receives a foundation that is both authentic and practically valuable. Whether you are a beginner stepping onto the mat for the first time or an experienced practitioner ready to teach, our programmes are designed to meet you where you are and take you further than you ever expected.</p>
+
+      <!-- Yoga Alliance Badge Row from the image -->
+      <div class="ya-badges-row mb-5">
+        <div class="ya-badge-item ya-logo-main">
+          <img src="assest\alliance-logo.webp" alt="Yoga Alliance Registered" class="img-fluid">
+        </div>
+        <div class="ya-badge-item">
+          <img src="assest/200-logo.webp" alt="RYS 200" class="img-fluid">
+        </div>
+        <div class="ya-badge-item">
+          <img src="assest/300-logo.webp" alt="RYS 300" class="img-fluid">
+        </div>
+        <div class="ya-badge-item">
+          <img src="assest/500-logo.webp" alt="E-RYT 500" class="img-fluid">
+        </div>
+        <div class="ya-badge-item">
+          <img src="assest/ryps-logo.webp" alt="RPYS Registered Prenatal" class="img-fluid">
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 align-items-center ya-cert-row">
+      <div class="col-lg-5 col-md-12">
+        <div class="ya-photo-frame">
+          <img src="assest/home alice.webp" alt="Yoga graduates wearing flower garlands in Rishikesh" class="img-fluid">
+        </div>
+      </div>
+
+      <div class="col-lg-7 col-md-12">
+        <div class="ya-content-block">
+          <h3 class="ya-cert-title">Yoga Alliance Certification</h3>
+          <p>The minimum requirement to become a Yoga Alliance Certified instructor is completing a <strong>200 Hour Yoga TTC (Level-1)</strong>, which qualifies you to register with Yoga Alliance as an <strong>RYT 200</strong>.</p>
+          <p>You can extend your knowledge and qualification by attending a <strong>300 Hour Yoga TTC (Level-2)</strong> after completing a 200 Hour course. Once you finish both the 200 and 300 hour levels of training, you are eligible to register as an <strong>RYT 500</strong> with Yoga Alliance once you meet its teaching-hours requirement.</p>
+          <p>Alternatively, you can complete the comprehensive <strong>500 Hour Yoga TTC</strong> that combines both the 200 and 300 hours YTTC, and register as an <strong>RYT 500</strong> once you meet the same teaching-hours requirement.</p>
+
+          <!-- Review card matching image exactly -->
+          <div class="ya-rating-card-v2">
+            <div class="ya-rating-inner">
+              <div class="ya-rating-left">
+                <img src="assest\alliance-logo.webp" alt="Yoga Alliance" class="ya-card-logo">
+              </div>
+              <div class="ya-rating-middle">
+                <h4 class="ya-school-name">Satyam Yoga School Rishikesh</h4>
+                <p class="ya-rating-sub">Overall School Rating</p>
+                <div class="ya-stars-row">
+                  <span class="ya-score-num">4.9</span>
+                  <span class="ya-stars-gold">★★★★★</span>
+                  <span class="ya-review-count">(Based on 200+ reviews)</span>
+                </div>
+              </div>
+              <div class="ya-rating-right">
+                <a href="#reviews" class="btn btn-ya-review">VIEW YOGA ALLIANCE REVIEWS →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 11. REVIEWS & TESTIMONIALS ========== -->
+<section id="reviews" class="section">
   <div class="container">
     <div class="section-head">
       <h2>Reviews & Testimonials</h2>
@@ -338,112 +491,142 @@
       <p>Watch video reflections from graduates and read Google reviews from our Rishikesh community.</p>
     </div>
 
-    <!-- 6-Card YouTube Student Testimonials Grid -->
-    <div class="row g-4 mb-5">
-      <div class="col-md-6 col-lg-4">
-        <button class="yt-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Play student video testimonial from Aarav and Claire">
-          <div class="yt-card-inner">
-            <div class="yt-copy">
-              <span class="yt-brand-tag">Satyam Yoga School</span>
-              <strong class="yt-title">STUDENT<br>TESTIMONIAL</strong>
-              <span class="yt-sub">200 Hour TTC • Rishikesh</span>
-            </div>
-            <div class="yt-arch-photo">
-              <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=600&q=80" alt="Yoga graduate smiling with certificate">
-            </div>
-            <span class="yt-play-btn" aria-hidden="true">▶</span>
-          </div>
-        </button>
-      </div>
+    
+    <!-- YouTube student testimonials: replace REPLACE_WITH_REAL_VIDEO_ID with real embed IDs -->
+<div class="row g-4 mb-5">
 
-      <div class="col-md-6 col-lg-4">
-        <button class="yt-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Play student video testimonial from Elena">
-          <div class="yt-card-inner">
-            <div class="yt-copy">
-              <span class="yt-brand-tag">Satyam Yoga School</span>
-              <strong class="yt-title">STUDENT<br>TESTIMONIAL</strong>
-              <span class="yt-sub">Hatha & Pranayama • India</span>
-            </div>
-            <div class="yt-arch-photo">
-              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80" alt="Yoga student sharing her experience">
-            </div>
-            <span class="yt-play-btn" aria-hidden="true">▶</span>
-          </div>
-        </button>
+  <div class="col-md-6 col-lg-4">
+    <div class="yt-embed-card">
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.youtube.com/embed/fJ9rUzIMcZQ" 
+          title="Student Testimonial - 200 Hour TTC"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen
+          loading="lazy">
+        </iframe>
       </div>
-
-      <div class="col-md-6 col-lg-4">
-        <button class="yt-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Play student video testimonial from Mei">
-          <div class="yt-card-inner">
-            <div class="yt-copy">
-              <span class="yt-brand-tag">Satyam Yoga School</span>
-              <strong class="yt-title">STUDENT<br>TESTIMONIAL</strong>
-              <span class="yt-sub">Sound & Retreat • Tapovan</span>
-            </div>
-            <div class="yt-arch-photo">
-              <img src="https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?auto=format&fit=crop&w=600&q=80" alt="Mindful student during retreat reflection">
-            </div>
-            <span class="yt-play-btn" aria-hidden="true">▶</span>
-          </div>
-        </button>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <button class="yt-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Play student video testimonial from Priya">
-          <div class="yt-card-inner">
-            <div class="yt-copy">
-              <span class="yt-brand-tag">Satyam Yoga School</span>
-              <strong class="yt-title">STUDENT<br>TESTIMONIAL</strong>
-              <span class="yt-sub">300 Hour TTC • Yoga Hall</span>
-            </div>
-            <div class="yt-arch-photo">
-              <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=600&q=80" alt="Yoga practitioner in studio">
-            </div>
-            <span class="yt-play-btn" aria-hidden="true">▶</span>
-          </div>
-        </button>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <button class="yt-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Play student video testimonial from Sofia">
-          <div class="yt-card-inner">
-            <div class="yt-copy">
-              <span class="yt-brand-tag">Satyam Yoga School</span>
-              <strong class="yt-title">STUDENT<br>TESTIMONIAL</strong>
-              <span class="yt-sub">Aerial & Flow • Rishikesh</span>
-            </div>
-            <div class="yt-arch-photo">
-              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80" alt="Smiling student after morning yoga">
-            </div>
-            <span class="yt-play-btn" aria-hidden="true">▶</span>
-          </div>
-        </button>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <button class="yt-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Play student video testimonial from Hannah">
-          <div class="yt-card-inner">
-            <div class="yt-copy">
-              <span class="yt-brand-tag">Satyam Yoga School</span>
-              <strong class="yt-title">STUDENT<br>TESTIMONIAL</strong>
-              <span class="yt-sub">500 Hour TTC • Graduates</span>
-            </div>
-            <div class="yt-arch-photo">
-              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80" alt="Student meditating in peaceful light">
-            </div>
-            <span class="yt-play-btn" aria-hidden="true">▶</span>
-          </div>
-        </button>
+      <div class="yt-embed-info">
+        <span class="yt-brand-tag">Satyam Yoga School</span>
+        <strong>200 Hour TTC</strong>
+        <span>Rishikesh</span>
       </div>
     </div>
+  </div>
 
-    <!-- Google Reviews Strip & Cards -->
-   <!-- Google Reviews Widget Header + Carousel Cards -->
+  <div class="col-md-6 col-lg-4">
+    <div class="yt-embed-card">
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.youtube.com/embed/fJ9rUzIMcZQ" 
+          title="Student Testimonial - Hatha & Pranayama"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="yt-embed-info">
+        <span class="yt-brand-tag">Satyam Yoga School</span>
+        <strong>Hatha &amp; Pranayama</strong>
+        <span>India</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-lg-4">
+    <div class="yt-embed-card">
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.youtube.com/embed/fJ9rUzIMcZQ" 
+          title="Student Testimonial - Sound & Retreat"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="yt-embed-info">
+        <span class="yt-brand-tag">Satyam Yoga School</span>
+        <strong>Sound &amp; Retreat</strong>
+        <span>Tapovan</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-lg-4">
+    <div class="yt-embed-card">
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.youtube.com/embed/fJ9rUzIMcZQ" 
+          title="Student Testimonial - 300 Hour TTC"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="yt-embed-info">
+        <span class="yt-brand-tag">Satyam Yoga School</span>
+        <strong>300 Hour TTC</strong>
+        <span>Yoga Hall</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-lg-4">
+    <div class="yt-embed-card">
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.youtube.com/embed/fJ9rUzIMcZQ" 
+          title="Student Testimonial - Aerial & Flow"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="yt-embed-info">
+        <span class="yt-brand-tag">Satyam Yoga School</span>
+        <strong>Aerial &amp; Flow</strong>
+        <span>Rishikesh</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-lg-4">
+    <div class="yt-embed-card">
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.youtube.com/embed/fJ9rUzIMcZQ" 
+          title="Student Testimonial - 500 Hour TTC"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="yt-embed-info">
+        <span class="yt-brand-tag">Satyam Yoga School</span>
+        <strong>500 Hour TTC</strong>
+        <span>Graduates</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+
+
+    <!-- Google Reviews Widget Header + Carousel Cards (WITH ORIGINAL GOOGLE LOGO) -->
     <div class="g-widget-head mb-4">
       <div class="g-rating-box">
-        <span class="g-mark-lg" aria-hidden="true">G</span>
+        <span class="g-mark-lg" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+          </svg>
+        </span>
         <div>
-          <span class="g-rating-label">google rating</span>
+          <span class="g-rating-label">Google Rating</span>
           <div class="g-rating-score"><strong>4.9</strong><span class="g-stars">★★★★★</span></div>
         </div>
       </div>
@@ -471,7 +654,14 @@
                       <span>200 Hour TTC • Denmark</span>
                     </div>
                   </div>
-                  <span class="g-mark-sm" aria-hidden="true">G</span>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
                 </div>
                 <div class="g-stars">★★★★★</div>
                 <p>"I arrived with very little experience and left with real confidence. The teachers were patient and the sattvic food was wonderful."</p>
@@ -488,7 +678,14 @@
                       <span>200 Hour TTC • India</span>
                     </div>
                   </div>
-                  <span class="g-mark-sm" aria-hidden="true">G</span>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
                 </div>
                 <div class="g-stars">★★★★★</div>
                 <p>"Every day was thoughtfully planned. Early morning practice, clear alignment cues and quiet evenings in Tapovan made all the difference."</p>
@@ -505,7 +702,14 @@
                       <span>200 Hour TTC • Hungary</span>
                     </div>
                   </div>
-                  <span class="g-mark-sm" aria-hidden="true">G</span>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
                 </div>
                 <div class="g-stars">★★★★★</div>
                 <p>"Training here felt warm, grounded and personal. Clean rooms, caring teachers and a supportive group from around the world."</p>
@@ -526,7 +730,14 @@
                       <span>200 Hour TTC • Spain</span>
                     </div>
                   </div>
-                  <span class="g-mark-sm" aria-hidden="true">G</span>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
                 </div>
                 <div class="g-stars">★★★★★</div>
                 <p>"The syllabus was well organised and the teachers never rushed us. Practice teaching gave me genuine confidence to guide classes."</p>
@@ -543,7 +754,14 @@
                       <span>200 Hour TTC • India</span>
                     </div>
                   </div>
-                  <span class="g-mark-sm" aria-hidden="true">G</span>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
                 </div>
                 <div class="g-stars">★★★★★</div>
                 <p>"Clear philosophy classes, supportive hands-on adjustments and calm mornings near the river made this an unforgettable month."</p>
@@ -560,7 +778,14 @@
                       <span>200 Hour TTC • Australia</span>
                     </div>
                   </div>
-                  <span class="g-mark-sm" aria-hidden="true">G</span>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
                 </div>
                 <div class="g-stars">★★★★★</div>
                 <p>"Coming solo felt safe and welcoming from day one. Warm teachers, clean rooms and nourishing meals throughout the entire course."</p>
@@ -593,7 +818,114 @@
   </div>
 </section>
 
-<!-- ========== 9. CALL TO ACTION ========== -->
+<!-- ========== 12. SOCIAL PRESENCE ========== -->
+<section id="social-presence" class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>Our Strong Social Presence</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <a href="https://www.instagram.com/satyamyogaschool_rishikesh/" target="_blank" rel="noopener noreferrer" class="social-presence-card">
+          <span class="social-presence-icon sp-insta" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <div>
+            <strong>18.5K+</strong>
+            <span>Instagram Followers</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="https://www.youtube.com/@satyamyogaschoolrishikesh" target="_blank" rel="noopener noreferrer" class="social-presence-card">
+          <span class="social-presence-icon sp-yt" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+            </svg>
+          </span>
+          <div>
+            <strong>24.8K+</strong>
+            <span>YouTube Subscribers</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="https://www.facebook.com/satyamyogaschoolrishikesh/" target="_blank" rel="noopener noreferrer" class="social-presence-card">
+          <span class="social-presence-icon sp-fb" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+              <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V22h3.2z"/>
+            </svg>
+          </span>
+          <div>
+            <strong>12.2K+</strong>
+            <span>Facebook Followers</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ========== 13. HOW TO REACH US ========== -->
+<section id="how-to-reach" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="ya-pose-strip" aria-hidden="true">
+        <span>🧘</span><span>🧘‍♀️</span><span>🧎</span><span>🧘‍♂️</span><span>🕉️</span>
+      </div>
+      <h2>How To Reach Us</h2>
+      <p>You can reach Rishikesh by Airway, Railway, and Bus/Cabs.</p>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-7">
+        <div class="reach-stack">
+          <article class="reach-row-card">
+            <h3><span class="reach-inline-ico" aria-hidden="true">✈</span> By Airway</h3>
+            <p>The nearest domestic airport is Jolly Grant Airport (approximately 35 km away), while the nearest international airport is Indira Gandhi International Airport (about 250 km from Rishikesh). Both airports offer easy access to taxis and buses. If needed, you can also contact the school directly for a pickup.</p>
+          </article>
+
+          <article class="reach-row-card">
+            <h3><span class="reach-inline-ico" aria-hidden="true">🚆</span> By Railway</h3>
+            <p>You can travel to Rishikesh directly by train. The city has its own railway station called Yog Nagari Rishikesh (Code: YNRK). Tickets can be pre-booked directly through the IRCTC website. Upon arriving at the Rishikesh railway station, you can book a taxi to the school. However, if you do not find a suitable train to Rishikesh, you can take a train to Haridwar, which is just about an hour away. From Haridwar, cabs to Rishikesh are easily available.</p>
+          </article>
+
+          <article class="reach-row-card">
+            <h3><span class="reach-inline-ico" aria-hidden="true">🚌</span> By Bus/Cabs</h3>
+            <p>Rishikesh is well connected by road to major cities across India. Both private and government-operated buses are available from different locations. You can also pre-book a cab via Uber, Ola, or local taxi operators for a convenient and comfortable journey.</p>
+          </article>
+
+          <div class="reach-note-box">
+            <p><strong>Note:</strong> Whether you are arriving via airport, Rishikesh railway station, or Haridwar railway station, taxis to Satyam Yoga School are easily available. For added convenience, you can also contact the school in advance to have a taxi arranged for your pickup.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="reach-map-wrap">
+          <iframe
+            title="Satyam Yoga School Tapovan Rishikesh Map"
+            src="https://www.google.com/maps?q=Tapovan,+Rishikesh,+Uttarakhand+249192&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 14. CALL TO ACTION ========== -->
 <section id="cta" class="pt-5">
   <div class="container">
     <div class="cta-box">
@@ -608,9 +940,8 @@
 <!-- ========== FOOTER (injected by js/main.js) ========== -->
 <div id="site-footer"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
 <script src="js/main.js"></script>
-<!-- Temporary while testing; remove after merging into js/main.js -->
-<script src="js/home-page.js"></script>
+
 </body>
 </html>

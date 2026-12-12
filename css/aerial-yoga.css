@@ -1,6 +1,10 @@
-/* ===== AERIAL YOGA PAGE STYLES (header, footer, popups live in common.css) ===== */
+/* ==========================================================================
+   Satyam Yoga School — aerial-yoga.css
+   Styles for aerial-yoga-teacher-training.html only.
+   Shared tokens / header / footer live in common.css.
+   ========================================================================== */
 
-/* ===== 1. UNIQUE IMMERSIVE AERIAL HERO ===== */
+/* ===== 1. AERIAL HERO ===== */
 #aerial-hero {
   position: relative;
   padding: 1.8rem 0 5rem;
@@ -248,7 +252,7 @@
   color: var(--ink);
 }
 
-/* ===== 2. SHARED SECTION & HEADING RULES ===== */
+/* ===== 2. SHARED SECTION PIECES ===== */
 .section {
   padding: 5rem 0;
 }
@@ -438,7 +442,7 @@
   font-weight: 600;
 }
 
-/* ===== 5. DAILY LIFE + REUSABLE FOOD & ACCOMMODATION ===== */
+/* ===== 5. DAILY LIFE, FOOD & ACCOMMODATION ===== */
 .routine-card {
   height: 100%;
   background: #fff;
@@ -535,7 +539,7 @@
   font-size: .93rem;
 }
 
-/* ===== 6. BATCHES, FEES & REVIEWS ===== */
+/* ===== 6. BATCHES, FEES & TIERS ===== */
 .batch-row {
   display: flex;
   justify-content: space-between;
@@ -614,35 +618,6 @@
   padding: .12rem .85rem;
 }
 
-.quote-box {
-  height: 100%;
-  margin: 0;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 1.6rem;
-  position: relative;
-}
-.quote-box::before {
-  content: "\201C";
-  position: absolute;
-  top: -.2rem;
-  left: 1rem;
-  font-family: var(--font);
-  font-size: 4.5rem;
-  color: var(--theme);
-  line-height: 1;
-}
-.quote-box p {
-  padding-top: 1.4rem;
-  color: var(--ink);
-}
-.quote-box cite {
-  font-style: normal;
-  font-weight: 700;
-  color: var(--theme);
-}
-
 .accordion-item {
   border: 1px solid var(--line);
   border-radius: 14px !important;
@@ -667,6 +642,7 @@
 .accordion-button:focus {
   box-shadow: 0 0 0 .2rem rgba(182, 72, 61, .25);
 }
+/* ===== COURSE LOCATION ===== */
 .location-info-card{height:100%;background:#fff;border:1px solid var(--line);border-top:5px solid var(--theme);border-radius:24px;padding:1.9rem;box-shadow:0 12px 30px rgba(42,26,23,.07);display:flex;flex-direction:column}
 .location-info-card h3{font-size:1.5rem;margin-bottom:.75rem}
 .location-info-card > p{font-size:.95rem;margin-bottom:1.1rem}
@@ -685,7 +661,7 @@
 .map-overlay-pin a{font-size:.84rem;font-weight:700;color:var(--theme);text-decoration:none}
 .map-overlay-pin a:hover{text-decoration:underline}
 
-/* ===== 7. CALL TO ACTION ===== */
+/* ===== 8. CALL TO ACTION ===== */
 #cta {
   padding: 0 0 4.5rem;
 }
@@ -706,7 +682,7 @@
 .cta-box p {
   margin: 0;
 }
-/* ===== GOOGLE REVIEW STYLE FOR AERIAL YOGA ===== */
+/* ===== 7. GOOGLE REVIEWS ===== */
 .ay-google-top {
   display: flex;
   align-items: center;
@@ -923,11 +899,69 @@
   border-radius: 10px;
 }
 
+
 @media (max-width: 767px) {
   .ay-g-arrow.carousel-control-prev { left: 4px; }
   .ay-g-arrow.carousel-control-next { right: 4px; }
 }
-/* ===== 8. RESPONSIVE ===== */
+
+
+/* ===== PAYMENT POLICY ===== */
+.reusable-policy-block {
+  display: grid;
+  gap: 1.5rem;
+}
+.policy-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--theme);
+  border-radius: 22px;
+  padding: 1.8rem 2rem;
+  box-shadow: 0 10px 26px rgba(42, 26, 23, .05);
+}
+.policy-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: .75rem;
+  padding-bottom: .45rem;
+  border-bottom: 1px solid var(--line);
+}
+.policy-card p {
+  font-size: .95rem;
+  line-height: 1.72;
+  margin: 0;
+}
+.policy-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .55rem;
+}
+.policy-list li {
+  position: relative;
+  padding: .25rem 0 .25rem 1.75rem;
+  font-size: .94rem;
+  line-height: 1.65;
+}
+.policy-list li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: .34rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: var(--blush);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  font-size: .72rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== RESPONSIVE ===== */
 @media (max-width: 991px) {
   .section {
     padding: 3.5rem 0;

@@ -111,48 +111,6 @@
   margin-top: .15rem;
 }
 
-/* ===== 2. SHARED SECTION & AT A GLANCE ===== */
-.section { padding: 5rem 0; }
-.section-soft { background: var(--blush); }
-.section-head { max-width: 42rem; margin: 0 auto 3rem; text-align: center; }
-.section-head h2 { margin-bottom: .8rem; }
-.section-head h2::after {
-  content: "";
-  display: block;
-  width: 70px;
-  height: 4px;
-  border-radius: 4px;
-  background: var(--theme);
-  margin: .8rem auto 0;
-}
-
-.glance-card {
-  height: 100%;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  padding: 1.55rem;
-  box-shadow: 0 10px 26px rgba(42, 26, 23, .05);
-  transition: transform .25s, box-shadow .25s;
-}
-.glance-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 16px 34px rgba(182, 72, 61, .14);
-}
-.glance-ico {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: var(--blush);
-  color: var(--theme);
-  display: grid;
-  place-items: center;
-  font-weight: 700;
-  margin-bottom: .9rem;
-}
-.glance-card h3 { font-size: 1.18rem; margin-bottom: .45rem; }
-.glance-card p { margin: 0; font-size: .93rem; }
-
 /* ===== 3. SIDEBAR & CATEGORIZED ACCORDIONS ===== */
 .faq-sidebar {
   position: sticky;

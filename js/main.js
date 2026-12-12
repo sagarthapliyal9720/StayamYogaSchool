@@ -77,10 +77,60 @@ function fixLinks(html) {
 /* ===== 2. SHARED HTML: HEADER, FOOTER, POPUPS ===== */
 var LOTUS = '<svg viewBox="0 0 32 32" width="24" height="24" fill="#fff" aria-hidden="true"><path d="M16 4c2.600 3.200 4 6.300 4 9.300 0 3-1.600 5.600-4 7.700-2.400-2.100-4-4.700-4-7.700C12 10.300 13.400 7.200 16 4zM5 12c3.200.4 5.800 1.700 7.600 3.800-.6 2.800-2.400 5-5.200 6.400C4.700 20.900 3.600 17.200 5 12zm22 0c1.400 5.200.3 8.900-2.400 10.200-2.800-1.400-4.600-3.600-5.200-6.400 1.800-2.100 4.400-3.400 7.600-3.800zM16 23c3 0 6 .9 8.600 2.600-2.400 1.800-5.300 2.600-8.600 2.600s-6.200-.8-8.600-2.600C10 23.900 13 23 16 23z"/></svg>';
 
+/* ===== 2a. ICONS AND SOCIAL LINKS (used by the top bar and the footer) ===== */
+/* Replace these three links with the real social media pages (same links as the home page social section) */
+var SOCIAL = {
+  facebook: "https://www.facebook.com/satyamyogaschoolrishikesh/",
+  instagram: "https://www.instagram.com/satyamyogaschool_rishikesh/",
+  youtube: "https://www.youtube.com/@satyamyogaschoolrishikesh"
+};
+
+/* Line icons (24x24, drawn with currentColor so CSS controls the colour) */
+var ICONS = {
+  home: '<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+  info: '<circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>',
+  user: '<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+  coffee: '<path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/>',
+  image: '<rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>',
+  sun: '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>',
+  chat: '<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>',
+  leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+  book: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+  layers: '<polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>',
+  award: '<circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>',
+  music: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+  wind: '<path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/>',
+  help: '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/>',
+  card: '<rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/>',
+  shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+  phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>',
+  mail: '<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>',
+  pin: '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+  clock: '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>'
+};
+function ic(name, size) {
+  size = size || 16;
+  return '<svg class="ic" viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || "") + '</svg>';
+}
+
+/* Brand logos (same shapes as the home page social section) */
+var SOCIAL_ICONS = {
+  facebook: '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V22h3.2z"/></svg>',
+  instagram: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+  youtube: '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>'
+};
+function socialLinks() {
+  var names = { facebook: "Facebook", instagram: "Instagram", youtube: "YouTube" }, out = "";
+  Object.keys(names).forEach(function (k) {
+    out += '<a href="' + SOCIAL[k] + '" target="_blank" rel="noopener noreferrer" aria-label="' + names[k] + '" title="' + names[k] + '">' + SOCIAL_ICONS[k] + '</a>';
+  });
+  return out;
+}
+
 var HEADER_HTML =
 '<div class="topbar d-none d-md-block"><div class="container d-flex justify-content-between flex-wrap">' +
   '<span>New batch starts every month. Admissions open.</span>' +
-  '<span><a href="tel:+' + SITE.phoneLink + '">' + SITE.phone + '</a><span class="sep">|</span><a href="mailto:' + SITE.email + '">' + SITE.email + '</a></span>' +
+  '<span class="top-right"><a href="tel:+' + SITE.phoneLink + '">' + ic('phone', 14) + SITE.phone + '</a><span class="sep">|</span><a href="mailto:' + SITE.email + '">' + ic('mail', 14) + SITE.email + '</a><span class="sep">|</span><span class="top-social" aria-label="Follow us on social media">' + socialLinks() + '</span></span>' +
 '</div></div>' +
 '<header id="header"><nav class="navbar navbar-expand-lg"><div class="container">' +
   '<a class="navbar-brand logo" href="index.html"><span class="logo-mark">' + LOTUS + '</span><span><span class="name">Satyam</span><small>YOGA SCHOOL</small></span></a>' +
@@ -127,20 +177,21 @@ var FOOTER_HTML =
   /* Footer part 3: link columns */
   '<div class="row g-4">' +
     '<div class="col-lg-3"><a class="logo mb-3" href="index.html"><span class="logo-mark">' + LOTUS + '</span><span><span class="name">Satyam</span><small>YOGA SCHOOL</small></span></a>' +
-      '<p>A calm, welcoming school where tradition meets modern teaching. Learn, heal and grow beside the Ganga.</p></div>' +
-    '<div class="col-6 col-lg-2"><h3>Explore</h3><ul class="f-links"><li><a href="index.html">Home</a></li><li><a href="about-school.html">About School</a></li><li><a href="teachers.html">Our Teachers</a></li><li><a href="food-accommodation.html">Food and Stay</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="retreat.html">Retreat</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>' +
-    '<div class="col-6 col-lg-3"><h3>Our Courses</h3><ul class="f-links"><li><a href="100-hour-yoga-teacher-training.html">100 Hour Teacher Training</a></li><li><a href="200-hour-yoga-teacher-training.html">200 Hour Teacher Training</a></li><li><a href="300-hour-yoga-teacher-training.html">300 Hour Teacher Training</a></li><li><a href="500-hour-yoga-teacher-training.html">500 Hour Teacher Training</a></li><li><a href="sound-healing-course.html">Sound Healing Course</a></li><li><a href="aerial-yoga-teacher-training.html">Aerial Yoga Training</a></li></ul></div>' +
+      '<p>A calm, welcoming school where tradition meets modern teaching. Learn, heal and grow beside the Ganga.</p>' +
+      '<div class="f-social"><span class="f-follow">Follow us</span>' + socialLinks() + '</div></div>' +
+    '<div class="col-6 col-lg-2"><h3>Explore</h3><ul class="f-links"><li><a href="index.html">' + ic('home') + 'Home</a></li><li><a href="about-school.html">' + ic('info') + 'About School</a></li><li><a href="teachers.html">' + ic('user') + 'Our Teachers</a></li><li><a href="food-accommodation.html">' + ic('coffee') + 'Food and Stay</a></li><li><a href="gallery.html">' + ic('image') + 'Gallery</a></li><li><a href="retreat.html">' + ic('sun') + 'Retreat</a></li><li><a href="payment-policy.html">' + ic('shield') + 'Payment Policy</a></li><li><a href="contact.html">' + ic('chat') + 'Contact Us</a></li></ul></div>' +
+    '<div class="col-6 col-lg-3"><h3>Our Courses</h3><ul class="f-links"><li><a href="100-hour-yoga-teacher-training.html">' + ic('leaf') + '100 Hour Teacher Training</a></li><li><a href="200-hour-yoga-teacher-training.html">' + ic('book') + '200 Hour Teacher Training</a></li><li><a href="300-hour-yoga-teacher-training.html">' + ic('layers') + '300 Hour Teacher Training</a></li><li><a href="500-hour-yoga-teacher-training.html">' + ic('award') + '500 Hour Teacher Training</a></li><li><a href="sound-healing-course.html">' + ic('music') + 'Sound Healing Course</a></li><li><a href="aerial-yoga-teacher-training.html">' + ic('wind') + 'Aerial Yoga Training</a></li></ul></div>' +
     '<div class="col-lg-4"><h3>Get in Touch</h3><ul class="f-links f-contact">' +
-      '<li><span class="f-ico">☎</span><a href="tel:+' + SITE.phoneLink + '">' + SITE.phone + '</a></li>' +
-      '<li><span class="f-ico">✉</span><a href="mailto:' + SITE.email + '">' + SITE.email + '</a></li>' +
-      '<li><span class="f-ico">⚲</span><span>' + SITE.address + '<br><a class="f-more" href="contact.html#map">View on map</a></span></li>' +
-      '<li><span class="f-ico">◷</span><span>Mon to Sat: 8 AM to 8 PM<br>Sunday: 10 AM to 6 PM (IST)</span></li></ul></div>' +
+      '<li><span class="f-ico">' + ic('phone', 16) + '</span><a href="tel:+' + SITE.phoneLink + '">' + SITE.phone + '</a></li>' +
+      '<li><span class="f-ico">' + ic('mail', 16) + '</span><a href="mailto:' + SITE.email + '">' + SITE.email + '</a></li>' +
+      '<li><span class="f-ico">' + ic('pin', 16) + '</span><span>' + SITE.address + '<br><a class="f-more" href="contact.html#map">View on map</a></span></li>' +
+      '<li><span class="f-ico">' + ic('clock', 16) + '</span><span>Mon to Sat: 8 AM to 8 PM<br>Sunday: 10 AM to 6 PM (IST)</span></li></ul></div>' +
   '</div></div>' +
 
   /* Footer part 4: bottom bar */
   '<div class="f-bottom"><div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">' +
     '<span>© 2026 Satyam Yoga School, Rishikesh. All rights reserved.</span>' +
-    '<span class="f-bottom-links"><a href="faq.html">FAQ</a><a href="payment.html">Payment</a><a href="contact.html">Contact</a><button type="button" id="toTop" aria-label="Back to top">Back to top ↑</button></span>' +
+    '<span class="f-bottom-links"><a href="faq.html">' + ic('help') + 'FAQ</a><a href="payment.html">' + ic('card') + 'Payment</a><a href="payment-policy.html">' + ic('shield') + 'Payment Policy</a><a href="contact.html">' + ic('chat') + 'Contact</a><button type="button" id="toTop" aria-label="Back to top">Back to top ↑</button></span>' +
   '</div></div></footer>';
 
 var EXTRAS_HTML =
@@ -307,8 +358,7 @@ document.addEventListener("DOMContentLoaded", function () {
     openStatus.classList.toggle("is-open", isOpen);
   }
 
-  /* Contact page: validate form, then send by WhatsApp or by email */
- /* Contact page: validate form, then send by WhatsApp or by email */
+  /* Contact page: validate all mandatory fields, then send by WhatsApp or by email */
   var cForm = document.getElementById("contactForm");
   if (cForm) {
     var cNote = document.getElementById("cNote");
@@ -325,33 +375,33 @@ document.addEventListener("DOMContentLoaded", function () {
         consent: document.getElementById("cConsent")
       };
       var ok = true;
-      [f.name, f.email, f.course, f.phone, f.msg, f.consent].forEach(function (el) {
+      [f.name, f.email, f.course, f.country, f.phone, f.whatsapp, f.msg, f.source, f.consent].forEach(function (el) {
         if (el) el.classList.remove("is-invalid");
       });
 
       if (!f.name || f.name.value.trim().length < 2) { if (f.name) f.name.classList.add("is-invalid"); ok = false; }
       if (!f.email || !/^\S+@\S+\.\S+$/.test(f.email.value.trim())) { if (f.email) f.email.classList.add("is-invalid"); ok = false; }
       if (!f.course || !f.course.value) { if (f.course) f.course.classList.add("is-invalid"); ok = false; }
+      if (!f.country || !f.country.value) { if (f.country) f.country.classList.add("is-invalid"); ok = false; }
       if (!f.phone || !/^[0-9+\-\s]{8,15}$/.test(f.phone.value.trim())) { if (f.phone) f.phone.classList.add("is-invalid"); ok = false; }
+      if (!f.whatsapp || !/^[0-9+\-\s]{8,15}$/.test(f.whatsapp.value.trim())) { if (f.whatsapp) f.whatsapp.classList.add("is-invalid"); ok = false; }
       if (!f.msg || f.msg.value.trim().length < 5) { if (f.msg) f.msg.classList.add("is-invalid"); ok = false; }
+      if (!f.source || !f.source.value) { if (f.source) f.source.classList.add("is-invalid"); ok = false; }
       if (!f.consent || !f.consent.checked) { if (f.consent) f.consent.classList.add("is-invalid"); ok = false; }
 
       if (!ok) {
-        if (cNote) cNote.textContent = "Please fill in all required fields and check the consent box.";
+        if (cNote) cNote.textContent = "Please fill in all mandatory fields and check the consent box.";
         return null;
       }
-
-      var phoneVal = f.phone.value.trim();
-      var waVal = (f.whatsapp && f.whatsapp.value.trim()) ? f.whatsapp.value.trim() : phoneVal;
 
       return "Hello Satyam Yoga School,\n" +
         "Name: " + f.name.value.trim() + "\n" +
         "Email: " + f.email.value.trim() + "\n" +
         "Course: " + f.course.value + "\n" +
-        "Country: " + (f.country && f.country.value.trim() ? f.country.value.trim() : "-") + "\n" +
-        "Mobile: " + phoneVal + "\n" +
-        "WhatsApp: " + waVal + "\n" +
-        "Heard via: " + (f.source && f.source.value ? f.source.value : "-") + "\n" +
+        "Country: " + f.country.value + "\n" +
+        "Mobile: " + f.phone.value.trim() + "\n" +
+        "WhatsApp: " + f.whatsapp.value.trim() + "\n" +
+        "Heard via: " + f.source.value + "\n" +
         "Message: " + f.msg.value.trim();
     }
 
@@ -395,6 +445,16 @@ document.addEventListener("DOMContentLoaded", function () {
     vm.addEventListener("hidden.bs.modal", function () { vid.pause(); vid.removeAttribute("src"); vid.load(); });
   }
 
+  /* Reviews & Testimonials: redirect to each card's real YouTube video link */
+  document.querySelectorAll(".yt-card[data-yt-url]").forEach(function (card) {
+    card.addEventListener("click", function () {
+      var url = card.getAttribute("data-yt-url");
+      if (url && url.trim() !== "" && url.indexOf("VIDEO_ID_") === -1) {
+        window.open(url.trim(), "_blank", "noopener,noreferrer");
+      }
+    });
+  });
+
   /* Enrollment form: validate, then open WhatsApp with the details */
   var form = document.getElementById("enquiryForm");
   if (form) {
@@ -434,3 +494,129 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+
+/* Home page slider & reveal helpers */
+(function () {
+  document.addEventListener("DOMContentLoaded", function () {
+    /* 1. Teachers 4-at-a-time slider (6 teachers, step by 1: 1-4 -> 2-5 -> 3-6) */
+    var teacherTrack = document.getElementById("teacherTrack");
+    var teacherPrevBtn = document.getElementById("teacherPrevBtn");
+    var teacherNextBtn = document.getElementById("teacherNextBtn");
+
+    if (teacherTrack && teacherPrevBtn && teacherNextBtn) {
+      var teacherSlides = Array.from(teacherTrack.children);
+      var teacherIndex = 0;
+
+      function getVisibleTeachers() {
+        if (window.innerWidth <= 575) return 1;
+        if (window.innerWidth <= 991) return 2;
+        return 4;
+      }
+
+      function renderTeacherSlider() {
+        var visible = getVisibleTeachers();
+        var maxIdx = Math.max(0, teacherSlides.length - visible);
+        if (teacherIndex > maxIdx) teacherIndex = maxIdx;
+        if (teacherIndex < 0) teacherIndex = 0;
+        var slideW = teacherSlides[0] ? teacherSlides[0].getBoundingClientRect().width : 0;
+        teacherTrack.style.transform = "translateX(-" + (teacherIndex * slideW) + "px)";
+      }
+
+      teacherNextBtn.addEventListener("click", function () {
+        var maxIdx = Math.max(0, teacherSlides.length - getVisibleTeachers());
+        teacherIndex = teacherIndex >= maxIdx ? 0 : teacherIndex + 1;
+        renderTeacherSlider();
+      });
+
+      teacherPrevBtn.addEventListener("click", function () {
+        var maxIdx = Math.max(0, teacherSlides.length - getVisibleTeachers());
+        teacherIndex = teacherIndex <= 0 ? maxIdx : teacherIndex - 1;
+        renderTeacherSlider();
+      });
+
+      window.addEventListener("resize", renderTeacherSlider);
+      renderTeacherSlider();
+    }
+
+    /* 2. Image Gallery Marquee (10 images, auto + Prev/Next controls, no zoom) */
+    var gViewport = document.getElementById("galleryMarqueeViewport");
+    var gTrack = document.getElementById("galleryMarqueeTrack");
+    var gPrev = document.getElementById("galleryPrevBtn");
+    var gNext = document.getElementById("galleryNextBtn");
+
+    if (gViewport && gTrack) {
+      var origCards = Array.from(gTrack.children);
+      origCards.forEach(function (card) {
+        var clone = card.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        gTrack.appendChild(clone);
+      });
+
+      var gOffset = 0;
+      var gPaused = false;
+      var gLastTs = null;
+
+      function getGallerySetWidth() {
+        var w = 0;
+        for (var i = 0; i < origCards.length; i++) {
+          w += origCards[i].getBoundingClientRect().width + 16;
+        }
+        return w || 1;
+      }
+
+      function moveGallery(delta) {
+        var setW = getGallerySetWidth();
+        gOffset += delta;
+        while (gOffset >= setW) gOffset -= setW;
+        while (gOffset < 0) gOffset += setW;
+        gTrack.style.transform = "translateX(-" + gOffset + "px)";
+      }
+
+      if (gNext) gNext.addEventListener("click", function () { moveGallery(266); });
+      if (gPrev) gPrev.addEventListener("click", function () { moveGallery(-266); });
+
+      gViewport.addEventListener("mouseenter", function () { gPaused = true; });
+      gViewport.addEventListener("mouseleave", function () { gPaused = false; gLastTs = null; });
+
+      function tickGallery(ts) {
+        if (gLastTs === null) gLastTs = ts;
+        var dt = (ts - gLastTs) / 1000;
+        gLastTs = ts;
+        if (!gPaused) moveGallery(40 * dt);
+        requestAnimationFrame(tickGallery);
+      }
+
+      requestAnimationFrame(tickGallery);
+    }
+
+    var homeCards = document.querySelectorAll(
+      ".course-card, .teacher-slide-card, .yt-card, .g-card-v2, .social-presence-card"
+    );
+    homeCards.forEach(function (item) {
+      if (!item.classList.contains("reveal")) {
+        item.classList.add("reveal");
+      }
+    });
+
+    if ("IntersectionObserver" in window && homeCards.length) {
+      var observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      homeCards.forEach(function (item) {
+        observer.observe(item);
+      });
+    } else {
+      homeCards.forEach(function (item) {
+        item.classList.add("show");
+      });
+    }
+  });
+})();

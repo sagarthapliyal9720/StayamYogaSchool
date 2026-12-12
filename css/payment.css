@@ -1,6 +1,10 @@
-/* ===== PAYMENT PAGE (header, footer, popups live in common.css) ===== */
+/* ==========================================================================
+   Satyam Yoga School — payment.css
+   Styles for payment.html only.
+   Shared tokens / header / footer live in common.css.
+   ========================================================================== */
 
-/* ===== 1. BANNER & CALCULATOR ===== */
+/* ===== 1. BANNER & BANK TRANSFER CARD ===== */
 #banner {
   padding: 2rem 0 4rem;
   background:
@@ -24,6 +28,103 @@
   font-weight: 600;
   margin-bottom: 1.1rem;
   box-shadow: 0 6px 16px rgba(182, 72, 61, .08);
+}
+/* Bank transfer details card */
+.bank-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--theme);
+  border-radius: 26px;
+  padding: 1.85rem;
+  box-shadow: 0 18px 42px rgba(42, 26, 23, .1);
+}
+.bank-head h3 { font-size: 1.45rem; margin-bottom: .4rem; }
+.bank-head p { font-size: .92rem; margin-bottom: 1.1rem; }
+
+.bank-list {
+  margin: 0 0 1rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.bank-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .8rem;
+  padding: .6rem 1rem;
+  border-bottom: 1px dashed var(--line);
+  font-size: .92rem;
+}
+.bank-row:last-child { border-bottom: 0; }
+.bank-row dt { flex: 0 0 auto; margin: 0; font-weight: 600; color: var(--text); }
+.bank-row dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  text-align: right;
+  font-weight: 600;
+  color: var(--ink);
+  word-break: break-word;
+}
+.bank-num { letter-spacing: .05em; font-variant-numeric: tabular-nums; }
+.bank-row.highlight-row { background: var(--blush); }
+.bank-row.highlight-row strong { font-family: var(--font); font-size: 1.15rem; color: var(--theme); }
+
+.copy-btn {
+  flex: 0 0 auto;
+  background: #fff;
+  color: var(--theme);
+  border: 1px solid var(--theme);
+  border-radius: 50px;
+  padding: .1rem .75rem;
+  font-size: .75rem;
+  font-weight: 700;
+  transition: background .2s, color .2s;
+}
+.copy-btn:hover { background: var(--theme); color: #fff; }
+
+.bank-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: bs;
+  display: grid;
+  gap: .45rem;
+}
+.bank-steps li {
+  position: relative;
+  counter-increment: bs;
+  padding-left: 2rem;
+  font-size: .88rem;
+  line-height: 1.55;
+}
+.bank-steps li::before {
+  content: counter(bs);
+  position: absolute;
+  left: 0;
+  top: .08rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: var(--theme);
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 767px) {
+  .bank-card { text-align: left; }
+}
+@media (max-width: 575px) {
+  .bank-card { padding: 1.3rem; }
+  .bank-row { flex-direction: column; align-items: flex-start; gap: .15rem; }
+  .bank-row dd { text-align: left; }
 }
 .live-dot {
   width: 9px;
@@ -59,77 +160,6 @@
   font-weight: 600;
 }
 
-.calc-card {
-  background: #fff;
-  border: 1px solid var(--line);
-  border-top: 5px solid var(--theme);
-  border-radius: 26px;
-  padding: 1.85rem;
-  box-shadow: 0 18px 42px rgba(42, 26, 23, .1);
-}
-.card-kicker {
-  display: inline-block;
-  background: var(--blush);
-  color: var(--theme);
-  font-size: .78rem;
-  font-weight: 700;
-  border-radius: 50px;
-  padding: .2rem .85rem;
-  margin-bottom: .5rem;
-}
-.calc-head h3 { font-size: 1.45rem; margin-bottom: 1.1rem; }
-
-.calc-card .form-label {
-  font-weight: 600;
-  font-size: .88rem;
-  color: var(--ink);
-  margin-bottom: .35rem;
-}
-.calc-card .form-select {
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: .65rem .9rem;
-  font-size: .95rem;
-  color: var(--ink);
-}
-.calc-card .form-select:focus {
-  border-color: var(--theme);
-  box-shadow: 0 0 0 .2rem rgba(182, 72, 61, .2);
-}
-
-.calc-breakdown {
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: .9rem 1.1rem;
-  display: grid;
-  gap: .55rem;
-}
-.calc-breakdown > div {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: .75rem;
-  font-size: .92rem;
-  color: var(--text);
-}
-.calc-breakdown strong {
-  font-family: var(--font);
-  font-size: 1.05rem;
-  color: var(--ink);
-}
-.calc-breakdown .highlight-row {
-  padding: .45rem .65rem;
-  border-radius: 10px;
-  background: var(--blush);
-  color: var(--ink);
-  font-weight: 600;
-}
-.calc-breakdown .highlight-row strong {
-  color: var(--theme);
-  font-size: 1.2rem;
-}
-
 .calc-note {
   margin: .75rem 0 0;
   text-align: center;
@@ -137,7 +167,7 @@
   color: var(--text);
 }
 
-/* ===== 2. SHARED SECTION & STEPS ===== */
+/* ===== 2. SHARED SECTIONS & STEPS ===== */
 .section { padding: 5rem 0; }
 .section-soft { background: var(--blush); }
 .section-head { max-width: 42rem; margin: 0 auto 3rem; text-align: center; }
@@ -181,7 +211,90 @@
 .pay-step h3 { font-size: 1.25rem; margin-bottom: .5rem; }
 .pay-step p { margin: 0; font-size: .94rem; }
 
-/* ===== 3. PAYMENT METHODS & VERIFICATION BAND ===== */
+/* ===== 3. INR QR & PAYPAL CHANNELS ===== */
+.channel-box {
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 1.8rem;
+  box-shadow: 0 12px 30px rgba(42, 26, 23, .06);
+}
+.channel-box.featured-channel {
+  border: 2px solid var(--theme);
+  box-shadow: 0 16px 36px rgba(182, 72, 61, .14);
+}
+.channel-top h3 { font-size: 1.35rem; margin-bottom: .4rem; }
+.channel-top p { font-size: .93rem; margin-bottom: 1.15rem; }
+
+.qr-layout {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+.qr-frame {
+  width: 170px;
+  height: 170px;
+  border: 2px dashed var(--line);
+  border-radius: 18px;
+  padding: .65rem;
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.qr-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.qr-fallback {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: .3rem;
+  font-size: .78rem;
+  color: var(--text);
+}
+.qr-fallback strong { color: var(--theme); font-size: .95rem; }
+.qr-fallback code { font-size: .72rem; color: var(--ink); }
+
+.paypal-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.25rem;
+}
+.paypal-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-bottom: .65rem;
+}
+.paypal-mark {
+  display: inline-block;
+  background: var(--theme);
+  color: #fff;
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: .25rem .85rem;
+  border-radius: 10px;
+}
+.paypal-curr {
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--theme);
+}
+.paypal-desc { font-size: .92rem; margin-bottom: .75rem; }
+
+/* ===== 4. METHOD CARDS & VERIFY BAND ===== */
 .method-card {
   height: 100%;
   background: #fff;
@@ -253,18 +366,62 @@
   gap: .75rem;
 }
 
-/* ===== 4. POLICY PANELS ===== */
-.panel {
-  height: 100%;
+/* ===== 5. PAYMENT POLICY ===== */
+.reusable-policy-block {
+  display: grid;
+  gap: 1.5rem;
+}
+.policy-card {
   background: #fff;
   border: 1px solid var(--line);
+  border-left: 5px solid var(--theme);
   border-radius: 22px;
-  padding: 1.8rem;
+  padding: 1.8rem 2rem;
   box-shadow: 0 10px 26px rgba(42, 26, 23, .05);
 }
-.panel h3 { font-size: 1.38rem; margin-bottom: .65rem; }
+.policy-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: .75rem;
+  padding-bottom: .45rem;
+  border-bottom: 1px solid var(--line);
+}
+.policy-card p {
+  font-size: .95rem;
+  line-height: 1.72;
+  margin: 0;
+}
+.policy-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .55rem;
+}
+.policy-list li {
+  position: relative;
+  padding: .25rem 0 .25rem 1.75rem;
+  font-size: .94rem;
+  line-height: 1.65;
+}
+.policy-list li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: .34rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: var(--blush);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  font-size: .72rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-/* ===== 5. RESPONSIVE ===== */
+/* ===== RESPONSIVE ===== */
 @media (max-width: 991px) {
   .section { padding: 3.5rem 0; }
 }
@@ -272,9 +429,183 @@
   #banner { text-align: center; }
   #banner .d-flex, .trust-pills { justify-content: center; }
   .lead-text { margin-left: auto; margin-right: auto; }
-  .calc-card { text-align: left; }
-  .verify-band { padding: 1.4rem; }
+  .channel-box, .policy-card { text-align: left; }
+  .qr-layout { grid-template-columns: 1fr; }
+  .qr-frame { margin: 0 auto; }
+  .verify-band, .policy-card { padding: 1.35rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .live-dot { animation: none; }
+}
+
+
+/* ===== BANNER LAYOUT (desktop bank grid) ===== */
+@media (min-width: 992px) {
+  #banner {
+    padding: 1.25rem 0 2.5rem;
+  }
+
+  #banner .container > .row {
+    align-items: stretch !important;
+    --bs-gutter-y: 0;
+  }
+
+  #banner .container > .row > .col-lg-7 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: .25rem;
+    padding-bottom: .75rem;
+  }
+
+  #banner .container > .row > .col-lg-5 {
+    display: flex;
+    align-items: stretch;
+  }
+
+  #banner .bank-card {
+    width: 100%;
+    height: 100%;
+    padding: 1.35rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #banner .bank-head p {
+    margin-bottom: .75rem;
+  }
+
+  #banner .bank-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: .75rem;
+  }
+
+  #banner .bank-row {
+    min-width: 0;
+    min-height: 3.35rem;
+    padding: .48rem .75rem;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: .12rem;
+    font-size: .82rem;
+    border-right: 1px dashed var(--line);
+  }
+
+  #banner .bank-row:nth-child(2n) {
+    border-right: 0;
+  }
+
+  #banner .bank-row:nth-last-child(2):not(:nth-child(2n)),
+  #banner .bank-row:last-child {
+    border-bottom: 0;
+  }
+
+  #banner .bank-row dt {
+    font-size: .76rem;
+  }
+
+  #banner .bank-row dd {
+    max-width: 100%;
+    flex-wrap: wrap;
+    gap: .35rem;
+    text-align: left;
+    font-size: .82rem;
+  }
+
+  #banner .bank-row.highlight-row {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px dashed var(--line);
+    border-right: 0;
+  }
+
+  #banner .bank-row.highlight-row dt {
+    font-size: .82rem;
+  }
+
+  #banner .bank-row.highlight-row strong {
+    font-size: 1.05rem;
+  }
+
+  #banner .bank-steps {
+    gap: .28rem;
+  }
+
+  #banner .bank-steps li {
+    font-size: .8rem;
+    line-height: 1.4;
+    padding-left: 1.75rem;
+  }
+
+  #banner .bank-steps li::before {
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: .7rem;
+  }
+
+  #banner .bank-card .d-grid {
+    margin-top: .75rem !important;
+  }
+
+  #banner .bank-card .calc-note {
+    margin-top: .55rem;
+    font-size: .74rem;
+  }
+
+  #banner .tagline {
+    align-self: flex-start;
+    margin-bottom: .85rem;
+  }
+
+  #banner h1 {
+    max-width: 46rem;
+    margin-bottom: .8rem;
+    line-height: 1.12;
+  }
+
+  #banner .lead-text {
+    margin: .5rem 0 1.25rem;
+    max-width: 36rem;
+    line-height: 1.65;
+  }
+
+  #banner .trust-pills {
+    gap: .5rem;
+  }
+
+  #banner .trust-pills li {
+    padding: .3rem .8rem;
+    font-size: .79rem;
+  }
+}
+
+/* Keep the bank details comfortable on tablet and mobile. */
+@media (max-width: 991px) {
+  #banner {
+    padding: 1.5rem 0 3rem;
+  }
+
+  #banner .bank-card {
+    height: auto;
+  }
+
+  #banner .bank-list {
+    display: block;
+  }
+
+  #banner .bank-row {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (max-width: 575px) {
+  #banner .bank-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }

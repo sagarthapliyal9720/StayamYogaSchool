@@ -1,7 +1,12 @@
-/* ===== 200 HOUR COURSE PAGE (header, footer, popups live in common.css) ===== */
+/* ==========================================================================
+   Satyam Yoga School — course-200.css
+   Styles for 200-hour-yoga-teacher-training.html only.
+   Shared tokens / header / footer / yt-embed-card live in common.css.
+   ========================================================================== */
+
 h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;line-height:1.3}
 
-/* ===== 1. BANNER ===== */
+/* ===== 1. PAGE BANNER ===== */
 #banner{padding:2rem 0 4rem;background:radial-gradient(circle at 92% 6%,var(--blush) 0,transparent 46%),radial-gradient(circle at 2% 100%,var(--blush) 0,transparent 40%),var(--paper);overflow:hidden}
 .breadcrumb{font-size:.9rem;margin-bottom:1.5rem}
 .breadcrumb a{color:var(--theme);text-decoration:none;font-weight:600}
@@ -68,7 +73,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .accordion-button:not(.collapsed){background:var(--blush);color:var(--theme);box-shadow:none}
 .accordion-button:focus{box-shadow:0 0 0 .2rem rgba(182,72,61,.25)}
 
-/* ===== 3. COURSE OVERVIEW, YOGA ALLIANCE, OUTCOMES & FACULTY MARQUEE ===== */
+/* ===== 3. OVERVIEW CARDS, OUTCOMES & FACULTY MARQUEE ===== */
 .info-feature-card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--theme);border-radius:22px;padding:1.85rem;box-shadow:0 12px 28px rgba(42,26,23,.05)}
 .info-feature-card.alliance-card{background:linear-gradient(180deg,#fff9f7 0%,#fff 100%);border-color:var(--theme)}
 .card-kicker{display:inline-block;background:var(--blush);color:var(--theme);font-size:.78rem;font-weight:700;border-radius:50px;padding:.22rem .85rem;margin-bottom:.75rem}
@@ -95,7 +100,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .marquee-card h4{margin:0 0 .25rem;font-size:1.12rem}
 .marquee-card p{margin:0;font-size:.9rem;color:var(--text)}
 
-/* ===== 4. SYLLABUS (Simple & Attractive UI, No Progress Bars) ===== */
+/* ===== 4. SYLLABUS (tabs, no progress bars) ===== */
 .c-a{--c:#b6483d}.c-b{--c:#e0907f}.c-c{--c:#8f352c}.c-d{--c:#efc3b9}.c-e{--c:#2a1a17}
 .syl-summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
 .syl-topic-pill{display:flex;flex-direction:column;gap:.2rem;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;box-shadow:0 8px 20px rgba(42,26,23,.04)}
@@ -122,7 +127,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .pane-box .tick{margin:.6rem 0 0}
 .step-box b{display:inline-flex;width:36px;height:36px;border-radius:50%;background:var(--theme);color:#fff;align-items:center;justify-content:center;margin-bottom:.6rem}
 
-/* ===== 5. DAILY LIFE & FOOD AND STAY ===== */
+/* ===== 5. DAILY LIFE, FOOD & STAY ===== */
 .day-chips{list-style:none;padding:0;margin:0 0 2.4rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
 .day-chips li{display:flex;align-items:center;gap:.65rem;background:#fff;border:1px solid var(--line);border-radius:50px;padding:.4rem 1.2rem .4rem .45rem;font-weight:600;color:var(--ink);font-size:.92rem}
 .day-chips b{width:32px;height:32px;border-radius:50%;background:var(--theme);color:#fff;display:grid;place-items:center;font-size:.85rem}
@@ -159,7 +164,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .trip b{display:inline-flex;width:42px;height:42px;border-radius:50%;background:var(--theme);color:#fff;align-items:center;justify-content:center;font-family:var(--font);margin-bottom:.8rem}
 .trip p{margin:0;font-size:.95rem}
 
-/* ===== 6. FEES ===== */
+/* ===== 6. FEES & BATCHES ===== */
 .batch{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);border-left:5px solid var(--theme);border-radius:14px;padding:1rem 1.3rem}
 .batch strong{display:block;color:var(--ink)}
 .status{display:inline-block;font-size:.8rem;font-weight:700;border-radius:50px;padding:.05rem .7rem;margin-top:.2rem}
@@ -175,7 +180,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .step b{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--theme);color:#fff;align-items:center;justify-content:center;margin-bottom:.7rem}
 .step p{margin:0;font-size:.95rem}
 
-/* ===== 7. GOOGLE REVIEWS, STUDENT VIDEO REVIEWS, RULES/REFUND & LOCATION ===== */
+/* ===== 7. GOOGLE REVIEWS ===== */
 .google-summary-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;background:var(--blush);border:1px solid var(--line);border-radius:20px;padding:1rem 1.4rem}
 .google-brand-pill{display:flex;align-items:center;gap:.8rem;background:#fff;border:1px solid var(--line);border-radius:50px;padding:.45rem 1.1rem .45rem .55rem}
 .google-g-badge{display:grid !important;place-items:center;width:42px;height:42px;min-width:42px;border-radius:50%;background:#fff;border:1px solid var(--line);line-height:1;padding:0 !important;text-indent:0 !important;overflow:hidden;flex-shrink:0}
@@ -200,26 +205,15 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .google-review-card .g-stars{margin-bottom:.6rem}
 .google-review-card p{margin:0;font-size:.94rem;color:var(--text)}
 
-/* Student Video Review Cards */
-.vid-review-card{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;text-align:left;border-radius:22px;overflow:hidden;box-shadow:0 12px 28px rgba(42,26,23,.08);transition:transform .3s,box-shadow .3s}
-.vid-review-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(182,72,61,.18)}
-.vid-thumb-box{position:relative;height:215px;overflow:hidden;background:#2a1a17}
-.vid-thumb-box img{width:100%;height:100%;object-fit:cover;filter:brightness(.82);transition:transform .35s}
-.vid-review-card:hover .vid-thumb-box img{transform:scale(1.04)}
-.vid-play-circle{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:var(--theme);color:#fff;border:4px solid #fff;display:flex;align-items:center;justify-content:center;font-size:1rem;box-shadow:0 10px 24px rgba(0,0,0,.3)}
-.vid-caption-bar{padding:1.1rem 1.25rem}
-.vid-badge{display:inline-block;background:var(--blush);color:var(--theme);font-size:.74rem;font-weight:700;border-radius:50px;padding:.15rem .7rem;margin-bottom:.4rem}
-.vid-caption-bar strong{display:block;font-family:var(--font);font-size:1.05rem;color:var(--ink);line-height:1.25}
-.vid-caption-bar small{display:block;color:var(--text);font-size:.82rem;margin-top:.25rem}
-
-/* Rules and Refund Policy Section */
+/* ===== 9. RULES & REFUND POLICY ===== */
 .policy-block{background:#fff;border:1px solid var(--line);border-left:5px solid var(--theme);border-radius:22px;padding:1.85rem;box-shadow:0 10px 26px rgba(42,26,23,.05)}
 .policy-block h3{font-size:1.45rem;margin-bottom:.75rem}
 .policy-block > p{font-size:.96rem;margin-bottom:1rem}
 .policy-bullets{list-style:disc;padding-left:1.3rem;margin:0}
 .policy-bullets li{padding:.35rem 0;font-size:.95rem;color:var(--ink)}
 
-/* Course Location Section (Before Footer) */
+
+/* ===== 10. COURSE LOCATION ===== */
 .location-info-card{height:100%;background:#fff;border:1px solid var(--line);border-top:5px solid var(--theme);border-radius:24px;padding:1.9rem;box-shadow:0 12px 30px rgba(42,26,23,.07);display:flex;flex-direction:column}
 .location-info-card h3{font-size:1.5rem;margin-bottom:.75rem}
 .location-info-card > p{font-size:.95rem;margin-bottom:1.1rem}
@@ -238,7 +232,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .map-overlay-pin a{font-size:.84rem;font-weight:700;color:var(--theme);text-decoration:none}
 .map-overlay-pin a:hover{text-decoration:underline}
 
-/* ===== 8. RESPONSIVE ===== */
+/* ===== RESPONSIVE ===== */
 @media(max-width:1199px){.facts{grid-template-columns:repeat(3,1fr)}.facts li{border-bottom:1px solid var(--line)}.facts li:nth-child(3n){border-right:0}}
 @media(max-width:991px){
   .section{padding:3.5rem 0}
@@ -281,4 +275,18 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 }
 @media(prefers-reduced-motion:reduce){
   .live-dot,.play-dot,.marquee-track{animation:none}
+}
+
+/* ===== 8. SOCIAL PRESENCE ===== */
+.social-presence-card{display:flex;align-items:center;gap:1rem;height:100%;background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.4rem 1.5rem;text-decoration:none;box-shadow:0 10px 26px rgba(182,72,61,.08);transition:transform .3s,box-shadow .3s,border-color .3s}
+.social-presence-card:hover{transform:translateY(-6px);border-color:var(--theme);box-shadow:0 18px 38px rgba(182,72,61,.2)}
+.social-presence-icon{flex:0 0 58px;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--theme);color:#fff;box-shadow:0 0 0 6px var(--blush)}
+.social-presence-card strong{display:block;font-family:var(--font);font-size:2rem;line-height:1.1;color:var(--ink)}
+.social-presence-card div span{display:block;font-size:.95rem;color:var(--text)}
+.social-presence-card::after{content:"\2192";margin-left:auto;color:var(--theme);font-weight:700;font-size:1.3rem;transition:transform .3s}
+.social-presence-card:hover::after{transform:translateX(5px)}
+@media(max-width:575px){
+  .yt-title{font-size:1.08rem}
+  .social-presence-card{padding:1.1rem 1.2rem}
+  .social-presence-card strong{font-size:1.7rem}
 }

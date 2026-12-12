@@ -1,7 +1,12 @@
-/* ===== CONTACT US PAGE (header, footer, popups live in common.css) ===== */
+/* ==========================================================================
+   Satyam Yoga School — contact.css
+   Styles for contact.html only.
+   Shared tokens / header / footer live in common.css.
+   ========================================================================== */
+
 h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;line-height:1.3}
 
-/* ===== 1. BANNER ===== */
+/* ===== 1. CONTACT BANNER ===== */
 #banner{padding:2rem 0 4rem;background:radial-gradient(circle at 90% 0,var(--blush) 0,transparent 50%),var(--paper);overflow:hidden}
 .breadcrumb{font-size:.9rem;margin-bottom:1.5rem}
 .breadcrumb a{color:var(--theme);text-decoration:none;font-weight:600}
@@ -21,7 +26,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .q-btn b{color:var(--ink);line-height:1.2}
 .q-btn small{color:var(--text)}
 
-/* ===== 2. SHARED PIECES ===== */
+/* ===== 2. SHARED SECTION PIECES ===== */
 .section{padding:5rem 0}
 .section-soft{background:var(--blush)}
 .section-head{max-width:40rem;margin:0 auto 3rem;text-align:center}
@@ -32,7 +37,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .tick li{position:relative;padding:.35rem 0 .35rem 2rem}
 .tick li::before{content:"\2713";position:absolute;left:0;top:.4rem;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--theme);color:#fff;font-size:.8rem;display:flex;align-items:center;justify-content:center}
 
-/* ===== 3. CONTACT CARDS ===== */
+/* ===== 3. CONTACT INFO CARDS ===== */
 .info{height:100%;text-align:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:2rem 1.2rem 1.6rem;transition:transform .3s,box-shadow .3s}
 .info:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(182,72,61,.15)}
 .info b{display:inline-flex;width:62px;height:62px;border-radius:50%;background:var(--theme);color:#fff;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1rem;box-shadow:0 0 0 6px var(--blush)}
@@ -44,7 +49,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .hours-band h3{font-size:1.4rem}
 .hours-band p,.cta-box p{margin:0}
 
-/* ===== 4. FORM ===== */
+/* ===== 4. CONTACT FORM ===== */
 .form-card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:2rem;box-shadow:0 16px 40px rgba(182,72,61,.1)}
 .form-label{font-weight:600;color:var(--ink);font-size:.93rem}
 .form-control,.form-select{border-radius:12px;border-color:var(--line);padding:.65rem .9rem}
@@ -57,7 +62,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .side{height:100%;background:#fff;border:1px solid var(--line);border-top:5px solid var(--theme);border-radius:22px;padding:1.8rem}
 .side-note{margin:1.2rem 0 0;background:var(--blush);border-radius:14px;padding:.9rem 1rem;font-size:.93rem}
 
-/* ===== 5. MAP ===== */
+/* ===== 5. MAP & HOW TO REACH ===== */
 .map-frame{position:relative;border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 20px 50px rgba(182,72,61,.2)}
 .map-frame iframe{display:block;width:100%;height:440px;border:0}
 .map-card{position:absolute;left:1.4rem;bottom:1.4rem;max-width:300px;background:#fff;border-radius:18px;padding:1.2rem 1.3rem;box-shadow:0 14px 34px rgba(0,0,0,.2)}
@@ -67,7 +72,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .trip b{display:inline-flex;width:42px;height:42px;border-radius:50%;background:var(--theme);color:#fff;align-items:center;justify-content:center;margin-bottom:.8rem}
 .trip p{margin:0;font-size:.95rem}
 
-/* ===== 6. STEPS AND STATS ===== */
+/* ===== 6. STEPS & STATS ===== */
 .step{height:100%;background:#fff;border-radius:20px;padding:1.5rem;border-top:4px solid var(--theme)}
 .step b{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--theme);color:#fff;align-items:center;justify-content:center;margin-bottom:.7rem}
 .step p{margin:0;font-size:.95rem}
@@ -75,7 +80,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .stat strong{display:block;font-family:var(--font);font-size:2.3rem;color:var(--theme);line-height:1.1}
 .stat span{font-size:.92rem}
 
-/* ===== 7. FAQ AND CTA ===== */
+/* ===== 7. FAQ & CTA ===== */
 .accordion-item{border:1px solid var(--line);border-radius:14px!important;margin-bottom:.8rem;overflow:hidden}
 .accordion-header{font-size:1rem}
 .accordion-button{font-family:var(--font);font-weight:700;color:var(--theme);font-size:1.08rem;background:#fff}
@@ -85,7 +90,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .cta-box{padding:2.5rem;border-radius:28px}
 .cta-box h3{font-size:1.8rem}
 
-/* ===== 8. RESPONSIVE ===== */
+/* ===== RESPONSIVE ===== */
 @media(max-width:991px){
   .section{padding:3.5rem 0}
   .map-frame iframe{height:380px}

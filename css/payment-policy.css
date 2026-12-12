@@ -1,0 +1,203 @@
+/* ===== PAYMENT POLICY PAGE (header, footer, popups live in common.css) ===== */
+
+/* ===== 1. BANNER ===== */
+#banner {
+  padding: 2rem 0 4rem;
+  background:
+    radial-gradient(circle at 92% 8%, var(--blush) 0, transparent 46%),
+    radial-gradient(circle at 2% 100%, var(--blush) 0, transparent 40%),
+    var(--paper);
+  overflow: hidden;
+}
+.breadcrumb { font-size: .9rem; margin-bottom: 1.5rem; }
+.breadcrumb a { color: var(--theme); text-decoration: none; font-weight: 600; }
+
+.tagline {
+  display: inline-flex;
+  align-items: center;
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .35rem 1.1rem;
+  font-size: .88rem;
+  font-weight: 600;
+  margin-bottom: 1.1rem;
+  box-shadow: 0 6px 16px rgba(182, 72, 61, .08);
+}
+.live-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #2e9e57;
+  margin-right: .55rem;
+  animation: live 2s infinite;
+}
+@keyframes live {
+  0% { box-shadow: 0 0 0 0 rgba(46, 158, 87, .6); }
+  70% { box-shadow: 0 0 0 9px rgba(46, 158, 87, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(46, 158, 87, 0); }
+}
+
+.lead-text { font-size: 1.08rem; max-width: 40rem; margin: 1rem 0 1.6rem; }
+
+.policy-pills {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+.policy-pills a {
+  display: inline-block;
+  padding: .38rem 1rem;
+  border-radius: 50px;
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: .86rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all .2s;
+}
+.policy-pills a:hover {
+  background: var(--theme);
+  border-color: var(--theme);
+  color: #fff;
+}
+
+.summary-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--theme);
+  border-radius: 24px;
+  padding: 1.65rem;
+  box-shadow: 0 16px 36px rgba(42, 26, 23, .08);
+}
+.card-kicker {
+  display: inline-block;
+  background: var(--blush);
+  color: var(--theme);
+  font-size: .78rem;
+  font-weight: 700;
+  border-radius: 50px;
+  padding: .2rem .85rem;
+  margin-bottom: .5rem;
+}
+.summary-box h3 { font-size: 1.3rem; margin-bottom: .85rem; }
+
+.mini-rules {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .65rem;
+}
+.mini-rules li {
+  font-size: .9rem;
+  line-height: 1.45;
+  padding-bottom: .55rem;
+  border-bottom: 1px solid var(--line);
+}
+.mini-rules li:last-child { padding-bottom: 0; border-bottom: 0; }
+.mini-rules strong { display: block; color: var(--ink); font-size: .86rem; }
+
+/* ===== 2. SHARED SECTION & PAYMENT POLICY SHEET ===== */
+.section { padding: 5rem 0; }
+.section-soft { background: var(--blush); }
+.section-head { max-width: 42rem; margin: 0 auto 3rem; text-align: center; }
+.section-head h2 { margin-bottom: .8rem; }
+.section-head h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--theme);
+  margin: .8rem auto 0;
+}
+
+.policy-sheet {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--theme);
+  border-radius: 24px;
+  padding: 2.25rem;
+  box-shadow: 0 14px 34px rgba(42, 26, 23, .06);
+}
+.policy-badge {
+  display: inline-block;
+  background: var(--blush);
+  color: var(--theme);
+  font-size: .8rem;
+  font-weight: 700;
+  border-radius: 50px;
+  padding: .22rem .9rem;
+  margin-bottom: .65rem;
+}
+.policy-sheet h2 { font-size: 1.85rem; margin-bottom: 1rem; }
+.policy-sheet p { font-size: 1rem; line-height: 1.75; margin-bottom: 1rem; }
+.policy-sheet p:last-child { margin-bottom: 0; }
+
+.highlight-callout {
+  margin-top: 1.25rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.1rem 1.3rem;
+  font-size: .95rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+/* ===== 3. TERMS & REFUND GRID ===== */
+.terms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+}
+.term-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 1.7rem;
+  box-shadow: 0 10px 26px rgba(42, 26, 23, .05);
+  transition: transform .25s, box-shadow .25s;
+}
+.term-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(182, 72, 61, .12);
+}
+.term-num {
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--blush);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  align-items: center;
+  justify-content: center;
+  font-size: .82rem;
+  font-weight: 700;
+  margin-bottom: .75rem;
+}
+.term-card h3 { font-size: 1.22rem; margin-bottom: .5rem; }
+.term-card p { font-size: .94rem; line-height: 1.68; margin: 0; }
+
+/* ===== 4. RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .section { padding: 3.5rem 0; }
+  .terms-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  #banner { text-align: center; }
+  .policy-pills { justify-content: center; }
+  .lead-text { margin-left: auto; margin-right: auto; }
+  .summary-box, .policy-sheet, .term-card { text-align: left; }
+  .policy-sheet { padding: 1.45rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .live-dot { animation: none; }
+}

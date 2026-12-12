@@ -1,0 +1,148 @@
+#banner {
+  padding: 2rem 0 4rem;
+  background:
+    radial-gradient(circle at 92% 8%, var(--blush) 0, transparent 46%),
+    radial-gradient(circle at 2% 100%, var(--blush) 0, transparent 40%),
+    var(--paper);
+  overflow: hidden;
+}
+.breadcrumb { font-size: .9rem; margin-bottom: 1.5rem; }
+.breadcrumb a { color: var(--theme); text-decoration: none; font-weight: 600; }
+
+.tagline {
+  display: inline-flex;
+  align-items: center;
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .35rem 1.1rem;
+  font-size: .88rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 16px rgba(182, 72, 61, .08);
+}
+.live-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #2e9e57;
+  margin-right: .55rem;
+  animation: live 2s infinite;
+}
+@keyframes live {
+  0% { box-shadow: 0 0 0 0 rgba(46, 158, 87, .6); }
+  70% { box-shadow: 0 0 0 9px rgba(46, 158, 87, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(46, 158, 87, 0); }
+}
+
+.gal-hero-frame {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 5px solid #fff;
+  box-shadow: 0 18px 40px rgba(182, 72, 61, .18);
+}
+.gal-hero-frame img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+}
+
+/* ===== 2. CAMPUS & BATCH SECTION ===== */
+.section { padding: 5rem 0; }
+.section-head { max-width: 42rem; margin: 0 auto 3rem; text-align: center; }
+.section-head h2 { margin-bottom: 0; }
+.section-head h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--theme);
+  margin: .8rem auto 0;
+}
+
+.gal-card {
+  margin: 0;
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(42, 26, 23, .05);
+  transition: transform .25s, box-shadow .25s;
+}
+.gal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 34px rgba(182, 72, 61, .14);
+}
+.gal-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+}
+
+/* ===== 3. IMAGE LIGHTBOX POPUP ===== */
+.lightbox-content {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 22px 50px rgba(42, 26, 23, .22);
+}
+.lightbox-header {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  padding: 1rem 1.35rem;
+  align-items: center;
+}
+.lightbox-header .modal-title {
+  font-family: var(--font);
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+.lightbox-body {
+  padding: 1.15rem;
+  background: var(--blush);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lightbox-body img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #fff;
+}
+.lightbox-footer {
+  background: #fff;
+  border-top: 1px solid var(--line);
+  padding: .85rem 1.35rem;
+  justify-content: space-between;
+}
+.lightbox-counter {
+  font-size: .88rem;
+  font-weight: 700;
+  color: var(--theme);
+}
+
+/* ===== 4. RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .section { padding: 3.5rem 0; }
+}
+@media (max-width: 767px) {
+  #banner { text-align: center; }
+  .gal-hero-frame img { height: 270px; }
+  .gal-card img { height: 190px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .live-dot { animation: none; }
+}

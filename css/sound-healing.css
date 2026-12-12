@@ -1,7 +1,12 @@
-/* ===== SOUND HEALING PAGE (header, footer, popups, tokens live in common.css) ===== */
+/* ==========================================================================
+   Satyam Yoga School — sound-healing.css
+   Styles for sound-healing-course.html only.
+   Shared tokens / header / footer live in common.css.
+   ========================================================================== */
+
 h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;line-height:1.3}
 
-/* ===== 1. RESONANCE HERO (centred, ripples + flowing waves) ===== */
+/* ===== 1. RESONANCE HERO ===== */
 #sound-hero{position:relative;overflow:hidden;padding:1.6rem 0 7.5rem;text-align:center;
   background:radial-gradient(circle at 50% 18%,#fff 0,var(--blush) 38%,var(--paper) 72%)}
 .breadcrumb{justify-content:flex-start;font-size:.9rem;margin-bottom:1rem;text-align:left}
@@ -47,7 +52,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .cross li::before{content:"\2715";position:absolute;left:0;top:.45rem;width:1.4rem;height:1.4rem;border-radius:50%;background:#fff;color:var(--theme);border:2px solid var(--theme);font-size:.7rem;display:flex;align-items:center;justify-content:center}
 .disclaimer{max-width:46rem;margin:2rem auto 0;text-align:center;font-size:.9rem;background:#fff;border:1px dashed var(--theme);border-radius:14px;padding:.8rem 1.2rem}
 
-/* ===== 3. HOW IT WORKS ===== */
+/* ===== 3. HOW SOUND HEALS ===== */
 .quote-band{margin:2.5rem 0 0;text-align:center;background:#fff;border-left:6px solid var(--theme);border-radius:0 24px 24px 0;padding:1.8rem 2rem}
 .quote-band p{font-family:var(--font);font-style:italic;font-size:1.3rem;color:var(--ink);margin-bottom:.5rem}
 .quote-band cite{font-style:normal;font-weight:700;color:var(--theme)}
@@ -63,7 +68,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .tools ul{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}
 .tools li{background:var(--blush);border:1px solid var(--line);color:var(--theme);border-radius:50px;padding:.3rem 1rem;font-weight:600;font-size:.9rem}
 
-/* ===== 4. CURRICULUM ===== */
+/* ===== 4. CURRICULUM (levels + day track) ===== */
 .daytrack{list-style:none;margin:0 0 3rem;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:.5rem}
 .daytrack li{position:relative;text-align:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem .3rem;font-size:.8rem;line-height:1.3}
 .daytrack li b{display:block;font-family:var(--font);color:var(--theme);font-size:1.1rem}
@@ -80,12 +85,15 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .level p{font-size:.95rem}
 .why{height:100%;background:var(--blush);border-radius:20px;padding:1.5rem;border-top:4px solid var(--theme)}
 .why p{margin:0;font-size:.95rem}
-.mini-teacher{display:flex;gap:1.2rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.2rem 1.4rem;height:100%}
-.mini-teacher img{flex:0 0 96px;width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid var(--blush);outline:2px solid var(--theme)}
-.mini-teacher h4{margin:0}
-.mini-teacher p{margin:.2rem 0 0;font-size:.92rem}
+.level-pricing{background:var(--blush);border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;margin:.6rem 0 1rem}
+.lp-row{display:flex;align-items:center;justify-content:space-between;font-size:.92rem;color:var(--ink);padding:.2rem 0}
+.lp-row + .lp-row{border-top:1px dashed var(--line);margin-top:.25rem;padding-top:.35rem}
+.lp-row strong{font-family:var(--font);font-size:1.1rem;color:var(--theme)}
+.level-pricing small{display:block;font-size:.78rem;color:var(--text);margin-top:.35rem}
+.price .amt small{font-size:1rem;font-weight:600;color:var(--text)}
 
-/* ===== 5. DAILY SCHEDULE ===== */
+
+/* ===== 5. DAILY SCHEDULE, FOOD & STAY ===== */
 .clock{list-style:none;margin:0 0 4rem;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .clock li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.1rem 1.2rem}
 .clock time{display:inline-block;background:var(--theme);color:#fff;border-radius:50px;padding:.1rem .8rem;font-size:.82rem;font-weight:700;margin-bottom:.5rem}
@@ -111,7 +119,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 }
 
 
-/* ===== 6. RISHIKESH REASONS, FEES ===== */
+/* ===== 6. FEES, BATCHES & REASONS ===== */
 .reason{height:100%;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.5rem;border-top:4px solid var(--theme)}
 .reason b{display:inline-flex;width:42px;height:42px;border-radius:50%;background:var(--theme);color:#fff;align-items:center;justify-content:center;font-family:var(--font);margin-bottom:.8rem}
 .reason p{margin:0;font-size:.95rem}
@@ -127,8 +135,8 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .price p{margin:0;font-size:.92rem}
 .ribbon{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--theme);color:#fff;font-size:.78rem;font-weight:700;border-radius:50px;padding:.1rem .9rem}
 
-/* ===== 7. REVIEWS, FAQ, CTA ===== */
-/* ===== GOOGLE REVIEW STYLE FOR SOUND HEALING ===== */
+/* ===== 7. GOOGLE REVIEWS ===== */
+/* Google review cards + carousel */
 .sh-google-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 .sh-google-rating{display:inline-flex;align-items:center;gap:.8rem;background:#fff;border:1px solid var(--line);border-radius:50px;padding:.45rem 1.2rem .45rem .55rem;box-shadow:0 8px 22px rgba(42,26,23,.06)}
 .sh-g-circle-lg{width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
@@ -187,6 +195,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
   .sh-g-arrow.carousel-control-prev{left:4px}
   .sh-g-arrow.carousel-control-next{right:4px}
 }
+/* ===== 8. COURSE LOCATION ===== */
 .location-info-card{height:100%;background:#fff;border:1px solid var(--line);border-top:5px solid var(--theme);border-radius:24px;padding:1.9rem;box-shadow:0 12px 30px rgba(42,26,23,.07);display:flex;flex-direction:column}
 .location-info-card h3{font-size:1.5rem;margin-bottom:.75rem}
 .location-info-card > p{font-size:.95rem;margin-bottom:1.1rem}
@@ -205,7 +214,64 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .map-overlay-pin a{font-size:.84rem;font-weight:700;color:var(--theme);text-decoration:none}
 .map-overlay-pin a:hover{text-decoration:underline}
 
-/* ===== 8. RESPONSIVE ===== */
+
+/* ===== 9. PAYMENT POLICY ===== */
+.reusable-policy-block {
+  display: grid;
+  gap: 1.5rem;
+}
+.policy-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--theme);
+  border-radius: 22px;
+  padding: 1.8rem 2rem;
+  box-shadow: 0 10px 26px rgba(42, 26, 23, .05);
+}
+.policy-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: .75rem;
+  padding-bottom: .45rem;
+  border-bottom: 1px solid var(--line);
+}
+.policy-card p {
+  font-size: .95rem;
+  line-height: 1.72;
+  margin: 0;
+}
+.policy-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .55rem;
+}
+.policy-list li {
+  position: relative;
+  padding: .25rem 0 .25rem 1.75rem;
+  font-size: .94rem;
+  line-height: 1.65;
+}
+.policy-list li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: .34rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: var(--blush);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  font-size: .72rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* ===== RESPONSIVE ===== */
 @media(max-width:991px){
   .section{padding:3.5rem 0}
   .dual-frames img{height:270px}
@@ -228,7 +294,6 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
   .clock{grid-template-columns:1fr}
   .daytrack{grid-template-columns:repeat(2,1fr)}
   .batch{flex-direction:column;align-items:flex-start}
-  .mini-teacher{flex-direction:column;text-align:center}
   .center-h{font-size:1.3rem}
 }
 @media(prefers-reduced-motion:reduce){
