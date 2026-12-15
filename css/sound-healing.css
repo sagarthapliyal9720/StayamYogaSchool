@@ -134,9 +134,103 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .price .amt{font-family:var(--font);font-size:2.3rem;font-weight:700;color:var(--ink);margin:.4rem 0}
 .price p{margin:0;font-size:.92rem}
 .ribbon{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--theme);color:#fff;font-size:.78rem;font-weight:700;border-radius:50px;padding:.1rem .9rem}
-
+/* ===== VERTICAL LEVEL-WISE FEE CARDS (USD & INR) ===== */
+.sh-v-fee-card {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 1.65rem 1.4rem;
+  box-shadow: 0 12px 28px rgba(42, 26, 23, .06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.sh-v-fee-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 36px rgba(182, 72, 61, .15);
+}
+.sh-v-fee-card.is-featured {
+  border: 2px solid var(--theme);
+  box-shadow: 0 16px 36px rgba(182, 72, 61, .16);
+}
+.sh-v-fee-top {
+  text-align: center;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.sh-v-fee-top h4 {
+  font-size: 1.25rem;
+  margin: .35rem 0 .25rem;
+}
+.sh-v-dur {
+  margin: 0;
+  font-size: .84rem;
+  color: var(--text);
+}
+.sh-v-rate-list {
+  display: grid;
+  gap: .65rem;
+  margin-bottom: auto;
+}
+.sh-v-rate-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .75rem .9rem;
+  border-radius: 14px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.sh-v-rate-row.is-popular {
+  background: var(--blush);
+  border-color: rgba(182, 72, 61, .35);
+}
+.sh-v-rate-row strong {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  font-size: .92rem;
+  color: var(--ink);
+}
+.sh-v-rate-row span {
+  display: block;
+  font-size: .74rem;
+  color: var(--text);
+  margin-top: .1rem;
+}
+.sh-mini-tag {
+  font-style: normal;
+  font-size: .68rem;
+  font-weight: 700;
+  background: var(--theme);
+  color: #fff;
+  padding: .1rem .45rem;
+  border-radius: 50px;
+}
+.sh-v-prices {
+  text-align: right;
+  flex-shrink: 0;
+}
+.sh-v-prices b {
+  display: block;
+  font-family: var(--font), Georgia, serif;
+  font-size: 1.15rem;
+  color: var(--ink);
+  line-height: 1.1;
+}
+.sh-v-prices small {
+  display: block;
+  font-size: .85rem;
+  font-weight: 700;
+  color: var(--theme);
+  margin-top: .15rem;
+}
 /* ===== 7. GOOGLE REVIEWS ===== */
-/* Google review cards + carousel */
+/* ===== 7. GOOGLE REVIEWS ===== */
 .sh-google-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 .sh-google-rating{display:inline-flex;align-items:center;gap:.8rem;background:#fff;border:1px solid var(--line);border-radius:50px;padding:.45rem 1.2rem .45rem .55rem;box-shadow:0 8px 22px rgba(42,26,23,.06)}
 .sh-g-circle-lg{width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
@@ -151,36 +245,55 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .sh-review-count{margin-left:.5rem;background:var(--blush);color:var(--theme);font-size:.8rem;font-weight:700;border-radius:50px;padding:.2rem .7rem}
 
 .sh-review-carousel{position:relative}
-.sh-g-card{height:100%;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.45rem 1.5rem;box-shadow:0 10px 26px rgba(42,26,23,.06);transition:transform .25s,box-shadow .25s}
+.sh-g-card{height:100%;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.45rem 1.5rem;box-shadow:0 10px 26px rgba(42,26,23,.06);transition:transform .25s,box-shadow .25s}
 .sh-g-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(182,72,61,.14)}
 .sh-g-card-top{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:.65rem}
 .sh-g-author{display:flex;align-items:center;gap:.75rem}
 .sh-g-avatar{
-  display: grid !important;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  min-width: 40px;
-  border-radius: 50%;
-  color: #fff;
-  font-family: var(--font);
-  font-weight: 700;
-  font-size: 1rem;
-  line-height: 1;
-  padding: 0;
-  overflow: hidden;
-  flex-shrink: 0;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  width:40px !important;
+  height:40px !important;
+  min-width:40px !important;
+  border-radius:50% !important;
+  color:#ffffff !important;
+  font-family:var(--font);
+  font-weight:700;
+  font-size:1rem;
+  line-height:1 !important;
+  padding:0 !important;
+  margin:0 !important;
+  text-indent:0 !important;
+  overflow:hidden;
+  flex-shrink:0;
 }
-.av-a{background:var(--theme)}
-.av-b{background:#2f6f5e}
-.av-c{background:#7b4b8a}
-.av-d{background:#345c8a}
+.av-a{background:var(--theme) !important}
+.av-b{background:#2f6f5e !important}
+.av-c{background:#7b4b8a !important}
+.av-d{background:#345c8a !important}
 .sh-g-author strong{display:block;font-size:.96rem;color:var(--ink);line-height:1.2}
 .sh-g-author span{display:block;font-size:.7rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--text);margin-top:.15rem}
 .sh-g-badge-sm{width:30px;height:30px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 .sh-g-card .sh-stars{margin-bottom:.65rem}
 .sh-g-quote{margin:0;font-size:.93rem;color:var(--text);line-height:1.62}
 .sh-quote-mark{font-family:var(--font);font-size:1.25rem;font-weight:700;color:var(--theme);margin-right:.2rem;line-height:1}
+.sh-review-extra{display:none}
+.sh-g-card.is-expanded .sh-review-extra{display:inline}
+.sh-read-more-btn{
+  align-self:flex-start;
+  margin-top:.65rem;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:var(--theme);
+  font-size:.84rem;
+  font-weight:700;
+  cursor:pointer;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.sh-read-more-btn:hover{color:var(--ink)}
 
 .sh-g-arrow{width:38px;height:38px;top:44%;transform:translateY(-50%);border-radius:50%;background:#fff;color:var(--theme);border:1px solid var(--line);opacity:1;font-size:1.45rem;line-height:1;box-shadow:0 6px 16px rgba(42,26,23,.12)}
 .sh-g-arrow:hover{background:var(--theme);color:#fff;border-color:var(--theme)}

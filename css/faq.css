@@ -142,6 +142,17 @@
   text-decoration: none;
   transition: all .2s;
 }
+#faq-all .section-head {
+  text-align: center;
+  max-width: 42rem;
+  margin: 0 auto 3.25rem;
+}
+#faq-all .section-head h2 {
+  margin-bottom: .75rem;
+}
+#faq-all .section-head p {
+  margin: 0 auto;
+}
 .faq-side-links a span {
   width: 26px;
   height: 26px;

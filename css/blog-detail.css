@@ -1,0 +1,262 @@
+/* ==========================================================================
+   Satyam Yoga School — blog-detail.css
+   Dedicated stylesheet for blog-detail.html (article view).
+   Uses shared theme tokens from common.css (--theme: #b6483d, --blush, --paper, --ink, --text, --line).
+   ========================================================================== */
+
+/* ===== 1. ARTICLE BANNER ===== */
+#article-banner {
+  padding: 2rem 0 3.25rem;
+  background:
+    radial-gradient(circle at 92% 10%, var(--blush) 0, transparent 46%),
+    radial-gradient(circle at 4% 100%, var(--blush) 0, transparent 42%),
+    var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.blog-crumb {
+  margin-bottom: 1.15rem;
+}
+
+.blog-crumb .breadcrumb {
+  font-size: .9rem;
+  margin-bottom: 0;
+}
+
+.blog-crumb a {
+  color: var(--theme);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.blog-cat-tag {
+  background: var(--blush);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .24rem .8rem;
+  font-size: .76rem;
+  font-weight: 700;
+}
+
+.article-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .85rem;
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* ===== 2. ARTICLE BODY ===== */
+.section {
+  padding: 4.25rem 0;
+}
+
+.article-body-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 12px 30px rgba(42, 26, 23, .06);
+}
+
+.article-cover-wrap {
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 1.65rem;
+  max-height: 390px;
+}
+
+.article-cover-wrap img {
+  width: 100%;
+  height: 100%;
+  max-height: 390px;
+  object-fit: cover;
+  display: block;
+}
+
+.article-intro {
+  font-size: 1.05rem;
+  line-height: 1.72;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.article-toc {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--theme);
+  border-radius: 16px;
+  padding: 1.15rem 1.35rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.article-toc strong {
+  display: block;
+  font-family: var(--font);
+  font-size: 1rem;
+  color: var(--ink);
+  margin-bottom: .5rem;
+}
+
+.article-toc ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.article-toc li {
+  margin: .3rem 0;
+  font-size: .92rem;
+}
+
+.article-toc a {
+  color: var(--theme);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.article-toc a:hover {
+  text-decoration: underline;
+}
+
+.article-body-card h2 {
+  font-size: 1.45rem;
+  margin: 2rem 0 .75rem;
+  color: var(--ink);
+}
+
+.article-body-card p {
+  font-size: .98rem;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.article-list,
+.article-steps {
+  padding-left: 1.25rem;
+  margin: .75rem 0 1.5rem;
+}
+
+.article-list li,
+.article-steps li {
+  margin-bottom: .6rem;
+  font-size: .96rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.article-callout {
+  background: var(--blush);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--theme);
+  border-radius: 16px;
+  padding: 1.15rem 1.35rem;
+  margin: 1.75rem 0;
+  font-size: .94rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.article-nav-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+/* ===== 3. SIDEBAR ===== */
+.blog-sidebar {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.sidebar-box,
+.sidebar-cta-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 26px rgba(42, 26, 23, .05);
+}
+
+.sidebar-cta-box {
+  background: var(--blush);
+  border-top: 4px solid var(--theme);
+}
+
+.sidebar-kicker {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--theme);
+  margin-bottom: .25rem;
+}
+
+.sidebar-box h3,
+.sidebar-cta-box h3 {
+  font-size: 1.22rem;
+  margin: 0 0 .85rem;
+}
+
+.sidebar-topic-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-topic-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .65rem 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: .9rem;
+}
+
+.sidebar-topic-list li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.sidebar-topic-list a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sidebar-topic-list a:hover {
+  color: var(--theme);
+}
+
+.sidebar-topic-list span {
+  font-size: .74rem;
+  font-weight: 700;
+  color: var(--theme);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .15rem .6rem;
+  white-space: nowrap;
+}
+
+.sidebar-cta-box p {
+  font-size: .92rem;
+  line-height: 1.58;
+  color: var(--text);
+  margin-bottom: 1.15rem;
+}
+
+@media (max-width: 767.98px) {
+  .article-body-card {
+    padding: 1.35rem;
+  }
+}

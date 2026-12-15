@@ -504,6 +504,32 @@
 .accordion-button:focus {
   box-shadow: 0 0 0 .2rem rgba(182, 72, 61, .25);
 }
+.ab-g-card {
+  display: flex;
+  flex-direction: column;
+}
+.ab-review-extra {
+  display: none;
+}
+.ab-g-card.is-expanded .ab-review-extra {
+  display: inline;
+}
+.ab-read-more-btn {
+  align-self: flex-start;
+  margin-top: .65rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--theme);
+  font-size: .84rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ab-read-more-btn:hover {
+  color: var(--ink);
+}
 
 /* ===== 7. CALL TO ACTION ===== */
 #cta {

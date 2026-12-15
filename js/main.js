@@ -30,6 +30,82 @@ function fixLinks(html) {
   });
 }
 
+/* Populates #eCountry and #cCountry with Popular + All Countries groups */
+function populateCountrySelect(selectEl, placeholderText) {
+  if (!selectEl || selectEl.tagName !== "SELECT") return;
+  if (selectEl.dataset.populated === "true") return;
+
+  var regionCodes = [
+    "AF","AX","AL","DZ","AS","AD","AO","AI","AQ","AG","AR","AM","AW","AU","AT","AZ",
+    "BS","BH","BD","BB","BY","BE","BZ","BJ","BM","BT","BO","BQ","BA","BW","BV","BR",
+    "IO","BN","BG","BF","BI","CV","KH","CM","CA","KY","CF","TD","CL","CN","CX","CC",
+    "CO","KM","CG","CD","CK","CR","CI","HR","CU","CW","CY","CZ","DK","DJ","DM","DO",
+    "EC","EG","SV","GQ","ER","EE","SZ","ET","FK","FO","FJ","FI","FR","GF","PF","TF",
+    "GA","GM","GE","DE","GH","GI","GR","GL","GD","GP","GU","GT","GG","GN","GW","GY",
+    "HT","HM","VA","HN","HK","HU","IS","IN","ID","IR","IQ","IE","IM","IL","IT","JM",
+    "JP","JE","JO","KZ","KE","KI","KP","KR","KW","KG","LA","LV","LB","LS","LR","LY",
+    "LI","LT","LU","MO","MG","MW","MY","MV","ML","MT","MH","MQ","MR","MU","YT","MX",
+    "FM","MD","MC","MN","ME","MS","MA","MZ","MM","NA","NR","NP","NL","NC","NZ","NI",
+    "NE","NG","NU","NF","MK","MP","NO","OM","PK","PW","PS","PA","PG","PY","PE","PH",
+    "PN","PL","PT","PR","QA","RE","RO","RU","RW","BL","SH","KN","LC","MF","PM","VC",
+    "WS","SM","ST","SA","SN","RS","SC","SL","SG","SX","SK","SI","SB","SO","ZA","GS",
+    "SS","ES","LK","SD","SR","SJ","SE","CH","SY","TW","TJ","TZ","TH","TL","TG","TK",
+    "TO","TT","TN","TR","TM","TC","TV","UG","UA","AE","GB","US","UM","UY","UZ","VU",
+    "VE","VN","VG","VI","WF","EH","YE","ZM","ZW"
+  ];
+
+  var featuredCodes = ["IN", "US", "GB", "CA", "AU", "DE", "FR", "ES", "NL"];
+  var displayNames = (typeof Intl !== "undefined" && Intl.DisplayNames)
+    ? new Intl.DisplayNames(["en"], { type: "region" })
+    : null;
+
+  var allCountries = regionCodes
+    .map(function (code) {
+      var name = displayNames ? displayNames.of(code) : code;
+      return { code: code, name: name || code };
+    })
+    .filter(function (item) {
+      return item.name && item.name !== item.code;
+    });
+
+  allCountries.sort(function (a, b) {
+    return a.name.localeCompare(b.name);
+  });
+
+  selectEl.innerHTML = "";
+
+  var defaultOpt = document.createElement("option");
+  defaultOpt.value = "";
+  defaultOpt.selected = true;
+  defaultOpt.disabled = true;
+  defaultOpt.textContent = placeholderText || "Select Country";
+  selectEl.appendChild(defaultOpt);
+
+  function appendOption(name, groupEl) {
+    var opt = document.createElement("option");
+    opt.value = name;
+    opt.textContent = name;
+    (groupEl || selectEl).appendChild(opt);
+  }
+
+  var popularGroup = document.createElement("optgroup");
+  popularGroup.label = "Popular";
+  featuredCodes.forEach(function (code) {
+    var match = allCountries.find(function (c) { return c.code === code; });
+    if (match) appendOption(match.name, popularGroup);
+  });
+  selectEl.appendChild(popularGroup);
+
+  var allGroup = document.createElement("optgroup");
+  allGroup.label = "All Countries";
+  allCountries.forEach(function (item) {
+    appendOption(item.name, allGroup);
+  });
+  selectEl.appendChild(allGroup);
+
+  selectEl.dataset.populated = "true";
+}
+
 /* Home page slider & reveal helpers */
 (function () {
   document.addEventListener("DOMContentLoaded", function () {
@@ -204,7 +280,7 @@ var EXTRAS_HTML =
       '<div class="col-md-6"><label for="eName" class="form-label"><span class="f-field-ico" aria-hidden="true">👤</span>Full Name</label><input type="text" class="form-control" id="eName" placeholder="Your Name" required></div>' +
       '<div class="col-md-6"><label for="eEmail" class="form-label"><span class="f-field-ico" aria-hidden="true">✉</span>Email</label><input type="email" class="form-control" id="eEmail" placeholder="Email Address" required></div>' +
       '<div class="col-md-6"><label for="eCourse" class="form-label"><span class="f-field-ico" aria-hidden="true">📚</span>Select Course</label><select class="form-select" id="eCourse"><option value="" selected disabled>Select Course</option><option>100 Hour Teacher Training</option><option>200 Hour Teacher Training</option><option>300 Hour Teacher Training</option><option>500 Hour Teacher Training</option><option>Sound Healing Course</option><option>Aerial Yoga Teacher Training</option><option>5, 7 and 10 Day Retreat</option></select></div>' +
-      '<div class="col-md-6"><label for="eCountry" class="form-label"><span class="f-field-ico" aria-hidden="true">🌏</span>Country</label><input type="text" class="form-control" id="eCountry" placeholder="Country Name"></div>' +
+      '<div class="col-md-6"><label for="eCountry" class="form-label"><span class="f-field-ico" aria-hidden="true">🌏</span>Country</label><select class="form-select" id="eCountry"><option value="" selected disabled>Select Country</option></select></div>' +
       '<div class="col-md-6"><label for="ePhone" class="form-label"><span class="f-field-ico" aria-hidden="true">☎</span>Mobile Number</label><input type="tel" class="form-control" id="ePhone" placeholder="Mobile Number" required></div>' +
       '<div class="col-md-6"><label for="eWhatsapp" class="form-label"><span class="f-field-ico" aria-hidden="true">💬</span>WhatsApp Number</label><input type="tel" class="form-control" id="eWhatsapp" placeholder="WhatsApp Number"></div>' +
       '<div class="col-12"><label for="eMsg" class="form-label"><span class="f-field-ico" aria-hidden="true">✎</span>Remark Message</label><textarea class="form-control" id="eMsg" rows="3" placeholder="Your Message"></textarea></div>' +
@@ -240,6 +316,9 @@ var EXTRAS_HTML =
 
 /* ===== 4. PAGE BEHAVIOUR ===== */
 document.addEventListener("DOMContentLoaded", function () {
+  /* Populate all countries into popup & contact country dropdowns */
+  populateCountrySelect(document.getElementById("eCountry"), "Select Country");
+  populateCountrySelect(document.getElementById("cCountry"), "Select Country *");
 
   /* Header shadow on scroll */
   var header = document.getElementById("header");
@@ -493,6 +572,17 @@ document.addEventListener("DOMContentLoaded", function () {
       form.reset();
     });
   }
+});
+
+/* Read more / Read less toggle across review cards */
+document.addEventListener("click", function (e) {
+  var btn = e.target.closest(".g-read-more-btn, .ay-read-more-btn, .ab-read-more-btn, .rt-read-more-btn");
+  if (!btn) return;
+  var card = btn.closest(".g-card-v2, .ay-g-card, .ab-g-card, .rt-g-card");
+  if (!card) return;
+  var expanded = card.classList.toggle("is-expanded");
+  btn.setAttribute("aria-expanded", expanded ? "true" : "false");
+  btn.textContent = expanded ? "Read less" : "Read more";
 });
 
 /* Home page slider & reveal helpers */
