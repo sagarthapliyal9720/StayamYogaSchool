@@ -195,131 +195,225 @@
 </section>
 
 <!-- ========== 6. STUDENT REFLECTIONS & FAQs (H2 #5) ========== -->
-<section id="about-faq" class="section section-soft">
+<!-- ========== GOOGLE REVIEWS SECTION (REUSABLE ACROSS PAGES) ========== -->
+<section id="reviews" class="section">
   <div class="container">
-    <div class="section-head">
-      <h2>Student Reflections and FAQs</h2>
-      <p>Words from past students and answers to common questions about our school.</p>
-    </div>
-
-    <div class="ab-google-top mb-4">
-      <div class="ab-google-rating">
-        <span class="ab-g-circle-lg" aria-label="Google">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-            <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+    <!-- Google Reviews Widget Header + Carousel Cards (WITH ORIGINAL GOOGLE LOGO) -->
+    <div class="g-widget-head mb-4">
+      <div class="g-rating-box">
+        <span class="g-mark-lg" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
           </svg>
         </span>
         <div>
-          <span class="ab-google-label">google rating</span>
-          <div class="ab-google-score-line">
-            <strong>4.9</strong>
-            <span class="ab-stars" aria-label="4.9 out of 5 stars">★★★★★</span>
+          <span class="g-rating-label">google rating</span>
+          <div class="g-rating-score"><strong>4.9</strong><span class="g-stars">★★★★★</span></div>
+        </div>
+      </div>
+
+      <div class="g-verified-pill">
+        <span class="g-verified-dot" aria-hidden="true">✓</span>
+        <span>Verified Student Reviews · <strong>Tapovan, Rishikesh</strong></span>
+      </div>
+    </div>
+
+    <div id="googleReviewsCarousel" class="carousel slide" data-bs-ride="false">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-1">L</span>
+                    <div>
+                      <strong>Louise Sorensen</strong>
+                      <span>200 Hour TTC • Denmark</span>
+                    </div>
+                  </div>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"I arrived with very little experience and left with real confidence. The teachers were patient and the sattvic food was wonderful."<span class="g-review-extra"> Every morning started with pranayama and chanting that helped me settle into a calm rhythm in Tapovan.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
+              </article>
+            </div>
+
+            <div class="col-md-4">
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-2">N</span>
+                    <div>
+                      <strong>Nupur Sharma</strong>
+                      <span>200 Hour TTC • India</span>
+                    </div>
+                  </div>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"Every day was thoughtfully planned. Early morning practice, clear alignment cues and quiet evenings in Tapovan made all the difference."<span class="g-review-extra"> Philosophy and anatomy classes were easy to follow and directly useful when we started our teaching practice.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
+              </article>
+            </div>
+
+            <div class="col-md-4">
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-3">A</span>
+                    <div>
+                      <strong>Anett Kovacs</strong>
+                      <span>200 Hour TTC • Hungary</span>
+                    </div>
+                  </div>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"Training here felt warm, grounded and personal. Clean rooms, caring teachers and a supportive group from around the world."<span class="g-review-extra"> I felt looked after from arrival to graduation and made lifelong friends along the way.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-4">S</span>
+                    <div>
+                      <strong>Sofia Martinez</strong>
+                      <span>200 Hour TTC • Spain</span>
+                    </div>
+                  </div>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"The syllabus was well organised and the teachers never rushed us. Practice teaching gave me genuine confidence to guide classes."<span class="g-review-extra"> Every feedback session was encouraging, constructive and focused on safe alignment.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
+              </article>
+            </div>
+
+            <div class="col-md-4">
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-1">K</span>
+                    <div>
+                      <strong>Karan Mehta</strong>
+                      <span>200 Hour TTC • India</span>
+                    </div>
+                  </div>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"Clear philosophy classes, supportive hands-on adjustments and calm mornings near the river made this an unforgettable month."<span class="g-review-extra"> The teachers treat every student with respect and explain traditional concepts without dogma.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
+              </article>
+            </div>
+
+            <div class="col-md-4">
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-2">E</span>
+                    <div>
+                      <strong>Emily Clarke</strong>
+                      <span>200 Hour TTC • Australia</span>
+                    </div>
+                  </div>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"Coming solo felt safe and welcoming from day one. Warm teachers, clean rooms and nourishing meals throughout the entire course."<span class="g-review-extra"> Evening meditation and chanting helped me unwind completely from busy city life back home.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
+              </article>
+            </div>
           </div>
         </div>
       </div>
 
-      <a class="btn btn-theme" href="https://www.google.com/maps/search/?api=1&query=Satyam+Yoga+School+Tapovan+Rishikesh" target="_blank" rel="noopener">More Google Reviews</a>
-    </div>
+      <button class="carousel-control-prev g-nav-btn" type="button" data-bs-target="#googleReviewsCarousel" data-bs-slide="prev" aria-label="Previous Google reviews">‹</button>
+      <button class="carousel-control-next g-nav-btn" type="button" data-bs-target="#googleReviewsCarousel" data-bs-slide="next" aria-label="Next Google reviews">›</button>
 
-    <div class="row g-4 mb-5">
-      <div class="col-md-4">
-        <article class="ab-g-card">
-          <div class="ab-g-card-top">
-            <div class="ab-g-author">
-              <span class="ab-g-avatar av-a">M</span>
-              <div>
-                <strong>Maya</strong>
-                <span>STUDENT REFLECTION · NETHERLANDS</span>
-              </div>
-            </div>
-            <span class="ab-g-badge-sm" aria-label="Google Review">
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
-              </svg>
-            </span>
-          </div>
-          <div class="ab-stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="ab-g-quote">
-            <span class="ab-quote-mark" aria-hidden="true">“</span>
-            The atmosphere felt warm and genuine from day one. Teachers took time to answer every question patiently.<span class="ab-review-extra"> Even between classes, the calm courtyard and supportive group made Tapovan feel like a second home.</span>
-          </p>
-          <button type="button" class="ab-read-more-btn" aria-expanded="false">Read more</button>
-        </article>
-      </div>
-
-      <div class="col-md-4">
-        <article class="ab-g-card">
-          <div class="ab-g-card-top">
-            <div class="ab-g-author">
-              <span class="ab-g-avatar av-b">A</span>
-              <div>
-                <strong>Arjun</strong>
-                <span>STUDENT REFLECTION · INDIA</span>
-              </div>
-            </div>
-            <span class="ab-g-badge-sm" aria-label="Google Review">
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
-              </svg>
-            </span>
-          </div>
-          <div class="ab-stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="ab-g-quote">
-            <span class="ab-quote-mark" aria-hidden="true">“</span>
-            Simple sattvic food, clean rooms and steady morning routines made it easy to focus on my practice.<span class="ab-review-extra"> Nothing felt rushed, and the balance between physical asana, breathwork and quiet rest was spot on.</span>
-          </p>
-          <button type="button" class="ab-read-more-btn" aria-expanded="false">Read more</button>
-        </article>
-      </div>
-
-      <div class="col-md-4">
-        <article class="ab-g-card">
-          <div class="ab-g-card-top">
-            <div class="ab-g-author">
-              <span class="ab-g-avatar av-c">T</span>
-              <div>
-                <strong>Tessa</strong>
-                <span>STUDENT REFLECTION · UNITED STATES</span>
-              </div>
-            </div>
-            <span class="ab-g-badge-sm" aria-label="Google Review">
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
-              </svg>
-            </span>
-          </div>
-          <div class="ab-stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="ab-g-quote">
-            <span class="ab-quote-mark" aria-hidden="true">“</span>
-            A calm, grounded school in Rishikesh where you are encouraged to learn honestly at your own pace.<span class="ab-review-extra"> I came hoping to reset my mind and left with practical habits I still use every morning at home.</span>
-          </p>
-          <button type="button" class="ab-read-more-btn" aria-expanded="false">Read more</button>
-        </article>
+      <div class="carousel-indicators g-dots">
+        <button type="button" data-bs-target="#googleReviewsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Google reviews page 1"></button>
+        <button type="button" data-bs-target="#googleReviewsCarousel" data-bs-slide-to="1" aria-label="Google reviews page 2"></button>
       </div>
     </div>
 
-    <div class="accordion" id="aboutAccordion">
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ab1">Where is Satyam Yoga School located in Rishikesh?</button></h3><div id="ab1" class="accordion-collapse collapse show" data-bs-parent="#aboutAccordion"><div class="accordion-body">We are located in Tapovan near Laxman Jhula in Rishikesh, Uttarakhand, in a quieter green area near the Ganga.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ab2">Do I need prior experience before joining a course or retreat?</button></h3><div id="ab2" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion"><div class="accordion-body">No. We welcome complete beginners as well as regular practitioners and teachers, guiding each student according to their level.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ab3">What kind of food is served at the school?</button></h3><div id="ab3" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion"><div class="accordion-body">We serve fresh, mildly spiced sattvic vegetarian meals three times a day along with herbal tea and filtered water.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ab4">How can I reach out with questions or book a seat?</button></h3><div id="ab4" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion"><div class="accordion-body">Click Plan Your Stay or Send Enquiry anywhere on the page to message our team directly with your dates and questions.</div></div></div>
+    <div class="text-center mt-3">
+      <a class="btn btn-theme" href="https://www.google.com/maps/search/?api=1&query=Satyam+Yoga+School+Tapovan+Rishikesh" target="_blank" rel="noopener">See All Google Reviews</a>
     </div>
   </div>
 </section>
 
-<!-- ========== 7. CALL TO ACTION ========== -->
+<!-- ========== SEPARATED FAQ SECTION ========== -->
+<section id="faq" class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+      <p>Quick answers about our location in Tapovan, course selection, inclusions, and seat booking.</p>
+    </div>
+
+    <div class="accordion" id="faq">
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1">Where is Satyam Yoga School located?</button></h3><div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">We are in Tapovan, Rishikesh, close to Laxman Jhula, in a calm green area near the Ganga.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">Which course should a beginner choose?</button></h3><div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Start with the 100 hour course. If your goal is to teach, the 200 hour course is the best first step.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">What is included in the course fee?</button></h3><div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Tuition, accommodation, three vegetarian meals a day, study material and your certificate.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4">How can I reserve my seat?</button></h3><div id="f4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Press Enquiry Now and share your details. We will reply on WhatsApp or email with the next steps.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5">Is there an age limit?</button></h3><div id="f5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Students must be 18 or older. There is no upper limit, and all fitness levels are welcome.</div></div></div>
+    </div>
+  </div>
+</section><!-- ========== 7. CALL TO ACTION ========== -->
 <section id="cta" class="pt-5">
   <div class="container">
     <div class="cta-box">

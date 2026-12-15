@@ -11,241 +11,301 @@
 <link href="css/blog.css" rel="stylesheet">
 </head>
 <body>
+<!--
+  Satyam Yoga School — Blog Listing Page
+  Header, footer, and shared modals (#enquiryModal) are injected/handled by js/main.js.
+  Stylesheets: vendor/bootstrap/bootstrap.min.css, css/common.css, css/blog.css.
+-->
 
 <!-- ========== HEADER (injected by js/main.js) ========== -->
 <div id="site-header"></div>
 
 <main>
 
-<!-- ========== 1. BLOG BANNER ========== -->
-<section id="blog-banner">
-  <div class="container">
-    <nav aria-label="breadcrumb" class="blog-crumb">
-      <ol class="breadcrumb mb-0">
-        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-        <li class="breadcrumb-item active" aria-current="page">Blog</li>
-      </ol>
-    </nav>
+  <!-- ========== 1. BANNER & BREADCRUMB ========== -->
+  <section id="blog-banner">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="blog-crumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Blogs</li>
+        </ol>
+      </nav>
 
-    <div class="row align-items-center g-4">
-      <div class="col-lg-8">
-        <span class="tagline"><span class="live-dot" aria-hidden="true"></span>Tapovan, Rishikesh &bull; Reflections &amp; Guides</span>
-        <h1>Yoga, Meditation &amp; Sound Healing Journal</h1>
-        <p class="blog-lead">Practical articles on classical Hatha and Ashtanga yoga, breathwork, singing bowl sound healing, sattvic living, and preparing for your stay in Rishikesh.</p>
+      <div class="blog-hero-copy">
+        <h1>Latest Blogs</h1>
+        <p class="blog-lead">Explore expert insights, wellness tips, sound healing guides, meditation knowledge and holistic living articles from Satyam Yoga School in Rishikesh.</p>
       </div>
-      <div class="col-lg-4">
-        <div class="blog-banner-card">
-          <span class="blog-card-kicker">Satyam Journal</span>
-          <strong>6 Complete Guides</strong>
-          <p>Click &ldquo;Read Full Guide&rdquo; on any article to open its own full-length reading page.</p>
+    </div>
+  </section>
+
+  <!-- ========== 2. 3-COLUMN BLOG GRID & PAGINATION ========== -->
+  <section id="blog-listing" class="section">
+    <div class="container">
+      <div class="row g-4" id="blogGrid">
+
+        <!-- Blog 1 -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sound healing singing bowl session in Rishikesh">
+              <span class="blog-cat-tag">Sound Healing</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Beginner Guide</span>
+                <span>&bull;</span>
+                <span>6 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=what-is-sound-healing">What Is Sound Healing? A Beginner&rsquo;s Complete Guide</a></h2>
+              <p>Sound healing is one of the oldest holistic wellness practices, using singing bowls, gongs, chimes, and mindful listening to support calm relaxation.</p>
+              <a href="blog-detail.html?post=what-is-sound-healing" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 2 -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Himalayan singing bowl vibration and resonance">
+              <span class="blog-cat-tag">Sound Healing</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Science &amp; Sound</span>
+                <span>&bull;</span>
+                <span>5 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=how-sound-healing-works">How Does Sound Healing Work? Science, Frequencies &amp; Calm</a></h2>
+              <p>Explore how steady acoustic rhythm and overtone resonance help the breath slow down and guide the nervous system toward rest.</p>
+              <a href="blog-detail.html?post=how-sound-healing-works" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 3 -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Peaceful yoga and sound relaxation practice">
+              <span class="blog-cat-tag">Sound Healing</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Wellness</span>
+                <span>&bull;</span>
+                <span>5 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=benefits-of-sound-healing">15 Benefits of Sound Healing for Mind and Body</a></h2>
+              <p>See how sound baths and gentle resonance pair with daily yoga to ease mental clutter, support better sleep, and create quiet space.</p>
+              <a href="blog-detail.html?post=benefits-of-sound-healing" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 4 -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Handcrafted singing bowls for sound meditation">
+              <span class="blog-cat-tag">Sound Healing</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Instruments</span>
+                <span>&bull;</span>
+                <span>5 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=tibetan-vs-crystal-bowls">Tibetan vs. Crystal Singing Bowls: Key Differences</a></h2>
+              <p>Understand overtone-rich metal bowls versus clear, sustained quartz crystal bowls and when each suits a meditation session.</p>
+              <a href="blog-detail.html?post=tibetan-vs-crystal-bowls" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 5 -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Calm sound bath meditation room">
+              <span class="blog-cat-tag">Meditation &amp; Mind</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Sound Bath</span>
+                <span>&bull;</span>
+                <span>6 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=sound-bath-meditation">What Is Sound Bath Meditation? Benefits &amp; Beginner Guide</a></h2>
+              <p>Learn what happens before, during, and after a sound bath when you simply lie back, listen, and let acoustic layers settle.</p>
+              <a href="blog-detail.html?post=sound-bath-meditation" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 6 -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Seated meditation beside nature">
+              <span class="blog-cat-tag">Meditation &amp; Mind</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Meditation</span>
+                <span>&bull;</span>
+                <span>5 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=sound-healing-vs-meditation">Sound Healing vs. Meditation: What&rsquo;s the Difference?</a></h2>
+              <p>Compare seated silent meditation with acoustic anchor sessions so you can choose what supports your attention today.</p>
+              <a href="blog-detail.html?post=sound-healing-vs-meditation" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 7 (Added #1 of 6 more) -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Morning yoga and breathwork practice">
+              <span class="blog-cat-tag">Yoga &amp; Pranayama</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Pranayama</span>
+                <span>&bull;</span>
+                <span>6 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=daily-breath-awareness">How to Build a Calm Daily Breath Awareness Practice</a></h2>
+              <p>Simple, unforced breathing habits you can practice each morning without strain or complicated breath retention.</p>
+              <a href="blog-detail.html?post=daily-breath-awareness" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 8 (Added #2 of 6 more) -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Mindful chakra and mantra meditation">
+              <span class="blog-cat-tag">Yoga &amp; Pranayama</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Nada Yoga</span>
+                <span>&bull;</span>
+                <span>6 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=chakras-and-sound-healing">Chakras and Sound Healing: Exploring the Traditional Connection</a></h2>
+              <p>Discover how sound, mantra, and mindful focus relate to traditional yogic energy centers in a grounded, practical way.</p>
+              <a href="blog-detail.html?post=chakras-and-sound-healing" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 9 (Added #3 of 6 more) -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Yoga training in Rishikesh foothills">
+              <span class="blog-cat-tag">Rishikesh &amp; TTC</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Tapovan, Rishikesh</span>
+                <span>&bull;</span>
+                <span>7 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=train-in-tapovan-rishikesh">Why Train in Tapovan, Rishikesh? Rhythm, Food &amp; Stay</a></h2>
+              <p>What a residential day looks like in Rishikesh&mdash;sattvic meals, small batches, morning sadhana, and quiet river walks.</p>
+              <a href="blog-detail.html?post=train-in-tapovan-rishikesh" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 10 (Added #4 of 6 more) -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Classical hatha yoga posture in serene studio">
+              <span class="blog-cat-tag">Yoga &amp; Pranayama</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Hatha Yoga</span>
+                <span>&bull;</span>
+                <span>6 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=hatha-yoga-foundations">Hatha Yoga Foundations: Alignment, Stillness &amp; Breath</a></h2>
+              <p>Learn how steady postures, unhurried transitions, and breath awareness build strength and mental clarity without rush.</p>
+              <a href="blog-detail.html?post=hatha-yoga-foundations" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 11 (Added #5 of 6 more) -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Wholesome sattvic meal bowl for yogic living">
+              <span class="blog-cat-tag">Rishikesh &amp; TTC</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Sattvic Living</span>
+                <span>&bull;</span>
+                <span>5 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=sattvic-diet-for-yoga">Sattvic Diet During Yoga Training: Simple &amp; Nourishing</a></h2>
+              <p>How light, freshly prepared vegetarian meals support steady energy, clear digestion, and comfortable evening rest.</p>
+              <a href="blog-detail.html?post=sattvic-diet-for-yoga" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blog 12 (Added #6 of 6 more) -->
+        <div class="col-md-6 col-lg-4 blog-col">
+          <article class="blog-card">
+            <div class="blog-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1528319725582-ddc096101511?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Evening rest and mindful relaxation routine">
+              <span class="blog-cat-tag">Meditation &amp; Mind</span>
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span>Evening Routine</span>
+                <span>&bull;</span>
+                <span>5 min read</span>
+              </div>
+              <h2><a href="blog-detail.html?post=yoga-nidra-and-deep-rest">Yoga Nidra &amp; Deep Rest: Unwinding After Long Days</a></h2>
+              <p>A guided look at conscious rest practices that help quiet racing thoughts and prepare the body for restorative sleep.</p>
+              <a href="blog-detail.html?post=yoga-nidra-and-deep-rest" class="blog-read-link">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+
+      <!-- Pagination Controls (6 cards per page = 2 pages for 12 blogs) -->
+      <nav id="blogPagination" class="blog-pagination" aria-label="Blog pages"></nav>
+    </div>
+  </section>
+
+  <!-- ========== 3. CALL TO ACTION ========== -->
+  <section id="cta">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h3>Want help choosing a course or retreat?</h3>
+          <p>Our team in Tapovan, Rishikesh replies within 24 hours with batch dates and room details.</p>
+        </div>
+        <div class="d-flex flex-wrap gap-3">
+          <button type="button" class="btn btn-theme btn-lg" data-bs-toggle="modal" data-bs-target="#enquiryModal">Send Enquiry</button>
+          <a href="contact.html" class="btn btn-outline-theme btn-lg">Contact Us</a>
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ========== 2. FILTER & SEARCH BAR ========== -->
-<section class="blog-controls-bar">
-  <div class="container">
-    <div class="blog-controls-inner">
-      <div class="blog-cats" role="group" aria-label="Filter articles by topic">
-        <button type="button" class="blog-cat-btn is-active" data-cat="all">All Articles</button>
-        <button type="button" class="blog-cat-btn" data-cat="sound-healing">Sound Healing</button>
-        <button type="button" class="blog-cat-btn" data-cat="yoga-practice">Yoga &amp; Pranayama</button>
-        <button type="button" class="blog-cat-btn" data-cat="meditation">Meditation &amp; Mind</button>
-        <button type="button" class="blog-cat-btn" data-cat="rishikesh-guide">Rishikesh &amp; TTC</button>
-      </div>
-
-      <div class="blog-search-box">
-        <label for="blogSearchInput" class="visually-hidden">Search blog articles</label>
-        <input type="search" id="blogSearchInput" class="form-control blog-search-input" placeholder="Search topics, bowls, pranayama, sleep...">
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== 3. BLOG LISTING GRID + SIDEBAR ========== -->
-<section id="blog-listing" class="section">
-  <div class="container">
-    <div class="row g-5">
-      <div class="col-lg-8">
-        <div class="row g-4" id="blogGrid">
-
-          <!-- Post 1 -->
-          <div class="col-md-6 blog-col" data-cat="sound-healing" data-title="what is sound healing a beginner complete guide singing bowls vibrations">
-            <article class="blog-card">
-              <div class="blog-card-img-wrap">
-                <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sound healing singing bowl session in Rishikesh">
-                <span class="blog-cat-tag">Sound Healing</span>
-              </div>
-              <div class="blog-card-body">
-                <div class="blog-meta">
-                  <span>Beginner Guide</span>
-                  <span>&bull;</span>
-                  <span>6 min read</span>
-                </div>
-                <h2><a href="blog-detail.html?post=what-is-sound-healing">What Is Sound Healing? A Beginner&rsquo;s Complete Guide</a></h2>
-                <p>Explore how singing bowls, gongs, chimes, and mindful listening support calm focus, unhurried breath, and nervous-system relaxation.</p>
-                <a href="blog-detail.html?post=what-is-sound-healing" class="blog-read-link">Read Full Guide &rarr;</a>
-              </div>
-            </article>
-          </div>
-
-          <!-- Post 2 -->
-          <div class="col-md-6 blog-col" data-cat="sound-healing" data-title="15 benefits of sound healing for mind and body stress sleep">
-            <article class="blog-card">
-              <div class="blog-card-img-wrap">
-                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Peaceful yoga and sound relaxation practice">
-                <span class="blog-cat-tag">Sound Healing</span>
-              </div>
-              <div class="blog-card-body">
-                <div class="blog-meta">
-                  <span>Wellness</span>
-                  <span>&bull;</span>
-                  <span>5 min read</span>
-                </div>
-                <h2><a href="blog-detail.html?post=benefits-of-sound-healing">15 Benefits of Sound Healing for Mind and Body</a></h2>
-                <p>See how sound baths and gentle resonance pair with daily yoga to ease mental clutter, support rest, and create quiet space.</p>
-                <a href="blog-detail.html?post=benefits-of-sound-healing" class="blog-read-link">Read Full Guide &rarr;</a>
-              </div>
-            </article>
-          </div>
-
-          <!-- Post 3 -->
-          <div class="col-md-6 blog-col" data-cat="sound-healing" data-title="tibetan vs crystal singing bowls how they differ resonance">
-            <article class="blog-card">
-              <div class="blog-card-img-wrap">
-                <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Handcrafted singing bowls for sound meditation">
-                <span class="blog-cat-tag">Sound Healing</span>
-              </div>
-              <div class="blog-card-body">
-                <div class="blog-meta">
-                  <span>Instruments</span>
-                  <span>&bull;</span>
-                  <span>5 min read</span>
-                </div>
-                <h2><a href="blog-detail.html?post=tibetan-vs-crystal-bowls">Tibetan vs. Crystal Singing Bowls: Key Differences</a></h2>
-                <p>Understand overtone-rich metal bowls versus clear, sustained quartz crystal bowls and when each suits a meditation circle.</p>
-                <a href="blog-detail.html?post=tibetan-vs-crystal-bowls" class="blog-read-link">Read Full Guide &rarr;</a>
-              </div>
-            </article>
-          </div>
-
-          <!-- Post 4 -->
-          <div class="col-md-6 blog-col" data-cat="yoga-practice" data-title="daily breath awareness pranayama practice for beginners">
-            <article class="blog-card">
-              <div class="blog-card-img-wrap">
-                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Morning yoga and breathwork practice">
-                <span class="blog-cat-tag">Yoga &amp; Pranayama</span>
-              </div>
-              <div class="blog-card-body">
-                <div class="blog-meta">
-                  <span>Pranayama</span>
-                  <span>&bull;</span>
-                  <span>6 min read</span>
-                </div>
-                <h2><a href="blog-detail.html?post=daily-breath-awareness">How to Build a Calm Daily Breath Awareness Practice</a></h2>
-                <p>Simple, unforced breathing habits you can practice each morning without strain or complicated breath retention.</p>
-                <a href="blog-detail.html?post=daily-breath-awareness" class="blog-read-link">Read Full Guide &rarr;</a>
-              </div>
-            </article>
-          </div>
-
-          <!-- Post 5 -->
-          <div class="col-md-6 blog-col" data-cat="meditation" data-title="sound healing vs meditation what is the difference mind silence">
-            <article class="blog-card">
-              <div class="blog-card-img-wrap">
-                <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Seated meditation beside nature">
-                <span class="blog-cat-tag">Meditation &amp; Mind</span>
-              </div>
-              <div class="blog-card-body">
-                <div class="blog-meta">
-                  <span>Meditation</span>
-                  <span>&bull;</span>
-                  <span>5 min read</span>
-                </div>
-                <h2><a href="blog-detail.html?post=sound-healing-vs-meditation">Sound Healing vs. Meditation: What&rsquo;s the Difference?</a></h2>
-                <p>Compare seated silent meditation with acoustic anchor sessions so you can choose what supports your attention today.</p>
-                <a href="blog-detail.html?post=sound-healing-vs-meditation" class="blog-read-link">Read Full Guide &rarr;</a>
-              </div>
-            </article>
-          </div>
-
-          <!-- Post 6 -->
-          <div class="col-md-6 blog-col" data-cat="rishikesh-guide" data-title="why learn sound healing and yoga in tapovan rishikesh">
-            <article class="blog-card">
-              <div class="blog-card-img-wrap">
-                <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Yoga training in Rishikesh foothills">
-                <span class="blog-cat-tag">Rishikesh &amp; TTC</span>
-              </div>
-              <div class="blog-card-body">
-                <div class="blog-meta">
-                  <span>Tapovan, Rishikesh</span>
-                  <span>&bull;</span>
-                  <span>7 min read</span>
-                </div>
-                <h2><a href="blog-detail.html?post=train-in-tapovan-rishikesh">Why Train in Tapovan, Rishikesh? Rhythm, Food &amp; Stay</a></h2>
-                <p>What a residential day looks like in Rishikesh—sattvic meals, small batches, morning sadhana, and quiet river walks.</p>
-                <a href="blog-detail.html?post=train-in-tapovan-rishikesh" class="blog-read-link">Read Full Guide &rarr;</a>
-              </div>
-            </article>
-          </div>
-
-        </div>
-
-        <p id="blogEmptyState" class="blog-empty-note" role="status" hidden>No articles match your current filter or search. Try clearing the search box or selecting All Articles.</p>
-
-        <!-- Pagination -->
-        <nav class="blog-pagination" aria-label="Blog pages">
-          <span class="page-chip is-current" aria-current="page">1</span>
-          <a href="#blog-listing" class="page-chip">2</a>
-          <a href="#blog-listing" class="page-chip">3</a>
-          <a href="#blog-listing" class="page-chip">Next &rarr;</a>
-        </nav>
-      </div>
-
-      <!-- Sidebar -->
-      <div class="col-lg-4">
-        <aside class="blog-sidebar">
-          <div class="sidebar-box">
-            <h3>Popular Topics</h3>
-            <ul class="sidebar-topic-list">
-              <li><a href="blog-detail.html?post=what-is-sound-healing">What Is Sound Healing?</a><span>Guide</span></li>
-              <li><a href="blog-detail.html?post=benefits-of-sound-healing">15 Benefits for Mind &amp; Body</a><span>Wellness</span></li>
-              <li><a href="blog-detail.html?post=tibetan-vs-crystal-bowls">Tibetan vs. Crystal Bowls</a><span>Instruments</span></li>
-              <li><a href="blog-detail.html?post=daily-breath-awareness">Daily Breath Awareness</a><span>Pranayama</span></li>
-              <li><a href="blog-detail.html?post=sound-healing-vs-meditation">Sound Healing vs. Meditation</a><span>Meditation</span></li>
-            </ul>
-          </div>
-
-          <div class="sidebar-cta-box">
-            <span class="sidebar-kicker">Tapovan, Rishikesh</span>
-            <h3>Train With Us in Person</h3>
-            <p>Join small-batch teacher training, sound healing immersion, or a 5, 7, or 10 day retreat with sattvic meals.</p>
-            <button type="button" class="btn btn-theme w-100 mb-2" data-bs-toggle="modal" data-bs-target="#enquiryModal">Enquiry Now</button>
-            <a href="sound-healing-course.html" class="btn btn-outline-theme w-100">Explore Sound Healing Course</a>
-          </div>
-        </aside>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== 4. CALL TO ACTION ========== -->
-<section id="cta">
-  <div class="container">
-    <div class="cta-box">
-      <div>
-        <h3>Want help choosing a course or retreat?</h3>
-        <p>Our team in Tapovan, Rishikesh replies within 24 hours with batch dates and room details.</p>
-      </div>
-      <div class="d-flex flex-wrap gap-3">
-        <button type="button" class="btn btn-theme btn-lg" data-bs-toggle="modal" data-bs-target="#enquiryModal">Send Enquiry</button>
-        <a href="contact.html" class="btn btn-outline-theme btn-lg">Contact Us</a>
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
 
 </main>
 
@@ -256,43 +316,90 @@
 <script src="js/main.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  var catButtons = document.querySelectorAll(".blog-cat-btn");
-  var cols = document.querySelectorAll(".blog-col");
-  var searchInput = document.getElementById("blogSearchInput");
-  var emptyState = document.getElementById("blogEmptyState");
-  var activeCat = "all";
+  var POSTS_PER_PAGE = 6;
+  var cols = Array.prototype.slice.call(document.querySelectorAll(".blog-col"));
+  var paginationNav = document.getElementById("blogPagination");
+  var blogSection = document.getElementById("blog-listing");
+  var currentPage = 1;
 
-  function filterPosts() {
-    var q = (searchInput ? searchInput.value : "").trim().toLowerCase();
-    var visibleCount = 0;
+  function renderPagination(totalPages) {
+    if (!paginationNav) return;
+    paginationNav.innerHTML = "";
 
-    cols.forEach(function (col) {
-      var cat = col.getAttribute("data-cat") || "";
-      var haystack = (col.getAttribute("data-title") || "") + " " + col.textContent.toLowerCase();
-      var matchesCat = activeCat === "all" || cat === activeCat;
-      var matchesSearch = !q || haystack.indexOf(q) !== -1;
-      var show = matchesCat && matchesSearch;
+    if (totalPages <= 1) {
+      paginationNav.hidden = true;
+      return;
+    }
 
-      col.style.display = show ? "" : "none";
-      if (show) visibleCount++;
-    });
+    paginationNav.hidden = false;
 
-    if (emptyState) {
-      emptyState.hidden = visibleCount > 0;
+    if (currentPage > 1) {
+      var prevBtn = document.createElement("button");
+      prevBtn.type = "button";
+      prevBtn.className = "page-chip";
+      prevBtn.innerHTML = "&larr; Prev";
+      prevBtn.setAttribute("aria-label", "Previous page");
+      prevBtn.addEventListener("click", function () {
+        goToPage(currentPage - 1);
+      });
+      paginationNav.appendChild(prevBtn);
+    }
+
+    for (var p = 1; p <= totalPages; p++) {
+      (function (pageNum) {
+        var pageBtn = document.createElement("button");
+        pageBtn.type = "button";
+        pageBtn.className = "page-chip" + (pageNum === currentPage ? " is-current" : "");
+        pageBtn.textContent = String(pageNum);
+        pageBtn.setAttribute("aria-label", "Page " + pageNum);
+        if (pageNum === currentPage) {
+          pageBtn.setAttribute("aria-current", "page");
+        }
+        pageBtn.addEventListener("click", function () {
+          goToPage(pageNum);
+        });
+        paginationNav.appendChild(pageBtn);
+      })(p);
+    }
+
+    if (currentPage < totalPages) {
+      var nextBtn = document.createElement("button");
+      nextBtn.type = "button";
+      nextBtn.className = "page-chip";
+      nextBtn.innerHTML = "Next &rarr;";
+      nextBtn.setAttribute("aria-label", "Next page");
+      nextBtn.addEventListener("click", function () {
+        goToPage(currentPage + 1);
+      });
+      paginationNav.appendChild(nextBtn);
     }
   }
 
-  catButtons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      activeCat = btn.getAttribute("data-cat") || "all";
-      catButtons.forEach(function (b) { b.classList.toggle("is-active", b === btn); });
-      filterPosts();
-    });
-  });
+  function updatePageView(shouldScroll) {
+    var totalPages = Math.max(1, Math.ceil(cols.length / POSTS_PER_PAGE));
+    if (currentPage > totalPages) currentPage = 1;
 
-  if (searchInput) {
-    searchInput.addEventListener("input", filterPosts);
+    var startIdx = (currentPage - 1) * POSTS_PER_PAGE;
+    var endIdx = startIdx + POSTS_PER_PAGE;
+
+    cols.forEach(function (col, idx) {
+      col.style.display = (idx >= startIdx && idx < endIdx) ? "" : "none";
+    });
+
+    renderPagination(totalPages);
+
+    if (shouldScroll && blogSection) {
+      var top = blogSection.getBoundingClientRect().top + window.pageYOffset - 16;
+      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    }
   }
+
+  function goToPage(pageNum) {
+    currentPage = pageNum;
+    updatePageView(true);
+  }
+
+  updatePageView(false);
 });
 </script>
 </body>

@@ -11,83 +11,165 @@
 <link href="css/blog-detail.css" rel="stylesheet">
 </head>
 <body>
+<!--
+  Satyam Yoga School — Blog Article Detail Page
+  2-column editorial layout (Main Article + Sticky Sidebar with Recent Posts, Categories & Course CTA).
+  Header, footer, and shared modals (#enquiryModal) are injected/handled by js/main.js.
+-->
 
 <!-- ========== HEADER (injected by js/main.js) ========== -->
 <div id="site-header"></div>
 
 <main>
 
-<!-- ========== 1. ARTICLE BANNER ========== -->
-<section id="article-banner">
-  <div class="container">
-    <nav aria-label="breadcrumb" class="blog-crumb">
-      <ol class="breadcrumb mb-0">
-        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-        <li class="breadcrumb-item"><a href="blog.html">Blog</a></li>
-        <li class="breadcrumb-item active" aria-current="page" id="crumbCurrent">What Is Sound Healing?</li>
-      </ol>
-    </nav>
+  <!-- ========== 1. ARTICLE BANNER & BREADCRUMB ========== -->
+  <section id="article-banner">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="blog-crumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="blog.html">Blogs</a></li>
+          <li class="breadcrumb-item active" aria-current="page" id="crumbCurrent">What Is Sound Healing? A Beginner&rsquo;s Complete Guide</li>
+        </ol>
+      </nav>
 
-    <span class="blog-cat-tag mb-3 d-inline-block" id="articleCategory">Sound Healing &bull; Beginner Guide</span>
-    <h1 id="articleTitle">What Is Sound Healing? A Beginner&rsquo;s Complete Guide</h1>
-    <div class="article-meta-bar">
-      <span id="articleAuthor">By Satyam Yoga School Faculty</span>
-      <span>&bull;</span>
-      <span>Tapovan, Rishikesh</span>
-      <span>&bull;</span>
-      <span id="articleReadTime">6 min read</span>
-    </div>
-  </div>
-</section>
+      <div class="article-header-copy">
+        <span class="blog-cat-tag" id="articleCategory">Sound Healing &bull; Beginner Guide</span>
+        <h1 id="articleTitle">What Is Sound Healing? A Beginner&rsquo;s Complete Guide</h1>
 
-<!-- ========== 2. ARTICLE CONTENT + SIDEBAR ========== -->
-<section id="article-content" class="section">
-  <div class="container">
-    <div class="row g-5">
-      <div class="col-lg-8">
-        <article class="article-body-card">
-          <div class="article-cover-wrap">
-            <img id="articleCover" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Sound healing practice with singing bowls in a calm hall">
-          </div>
-
-          <p class="article-intro" id="articleIntro"></p>
-
-          <div class="article-toc">
-            <strong>In This Guide</strong>
-            <ul id="articleTocList"></ul>
-          </div>
-
-          <div id="articleSections"></div>
-
-          <blockquote id="articleCallout" class="article-callout"></blockquote>
-
-          <div class="article-nav-footer">
-            <a href="blog.html" class="btn btn-outline-theme">&larr; Back to All Articles</a>
-            <button type="button" class="btn btn-theme" id="articleEnquiryBtn" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-course="Sound Healing Course">Enquire About This Topic</button>
-          </div>
-        </article>
+        <div class="article-meta-bar">
+          <span class="meta-pill">
+            <span class="meta-avatar" aria-hidden="true">ॐ</span>
+            <span id="articleAuthor">Satyam Yoga School Faculty</span>
+          </span>
+          <span class="meta-sep">&bull;</span>
+          <span id="articleLocation">Tapovan, Rishikesh</span>
+          <span class="meta-sep">&bull;</span>
+          <span id="articleDate">Updated Dec 2026</span>
+          <span class="meta-sep">&bull;</span>
+          <span id="articleReadTime">6 min read</span>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Sidebar -->
-      <div class="col-lg-4">
-        <aside class="blog-sidebar">
-          <div class="sidebar-box">
-            <h3>More Guides to Read</h3>
-            <ul class="sidebar-topic-list" id="relatedArticlesList"></ul>
-          </div>
+  <!-- ========== 2. MAIN EDITORIAL COLUMN + STICKY SIDEBAR ========== -->
+  <section id="article-content" class="section">
+    <div class="container">
+      <div class="row g-4 g-xl-5 align-items-start">
 
-          <div class="sidebar-cta-box">
-            <span class="sidebar-kicker">Rishikesh Immersion</span>
-            <h3>Train With Us in Tapovan</h3>
-            <p>Join small-batch teacher training, sound healing immersion, or a 5, 7, or 10 day retreat with sattvic meals.</p>
-            <a href="sound-healing-course.html" class="btn btn-theme w-100 mb-2">View Sound Healing Course</a>
-            <button type="button" class="btn btn-outline-theme w-100" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-course="Sound Healing Course">Reserve a Seat</button>
+        <!-- LEFT: MAIN ARTICLE BODY -->
+        <div class="col-lg-8">
+          <article class="article-body-card">
+            <figure class="article-cover-wrap">
+              <img id="articleCover" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Sound healing practice with singing bowls in a calm hall">
+            </figure>
+
+            <!-- Auto-populated Table of Contents -->
+            <nav class="article-toc" id="articleTocWrap" aria-label="Table of contents">
+              <div class="toc-head">
+                <strong>In This Article</strong>
+                <span>Quick Navigation</span>
+              </div>
+              <ol id="articleToc"></ol>
+            </nav>
+
+            <!-- Intro Lead -->
+            <p class="article-intro" id="articleIntro"></p>
+
+            <!-- Dynamic Article Sections -->
+            <div id="articleSections"></div>
+
+            <!-- Mindful Callout -->
+            <blockquote id="articleCallout" class="article-callout"></blockquote>
+
+            <!-- Article FAQ Section -->
+            <div class="article-faq-wrap" id="articleFaqWrap">
+              <h2>Frequently Asked Questions</h2>
+              <div class="accordion" id="articleFaqAccordion"></div>
+            </div>
+
+            <!-- Inline Course CTA Banner inside Article -->
+            <div class="article-inline-cta">
+              <div>
+                <span class="inline-cta-kicker">Study in Tapovan, Rishikesh</span>
+                <h3 id="inlineCtaTitle">Deepen Your Practice at Satyam Yoga School</h3>
+                <p>Small residential batches, traditional guidance, sattvic meals, and peaceful mountain surroundings.</p>
+              </div>
+              <button type="button" class="btn btn-theme" id="inlineEnquiryBtn" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-course="Sound Healing Course">Enquire Now</button>
+            </div>
+
+            <!-- Previous / Next Article Navigation -->
+            <div class="article-prev-next" id="articlePrevNext"></div>
+          </article>
+        </div>
+
+      <!-- RIGHT: STICKY SIDEBAR -->
+        <aside class="col-lg-4">
+          <div class="blog-sidebar">
+
+            <!-- Widget 1: Course Enquiry Card -->
+            <div class="sidebar-widget sidebar-cta-widget">
+              <span class="sidebar-om" aria-hidden="true">ॐ</span>
+              <span class="sidebar-kicker">Upcoming Batches · Rishikesh</span>
+              <h3 id="sidebarCourseTitle">Join Our Next Residential Training</h3>
+              <p>Learn authentic Hatha, Ashtanga, Pranayama, Meditation &amp; Sound Healing in Tapovan.</p>
+              <ul class="sidebar-ticks">
+                <li>Small groups (Max 15 students)</li>
+                <li>Sattvic vegetarian meals &amp; stay</li>
+                <li>Beginner-friendly &amp; certified</li>
+              </ul>
+              <button type="button" class="btn btn-theme w-100" id="sidebarEnquiryBtn" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-course="Sound Healing Course">Request Course Details</button>
+              <a href="blog.html" class="sidebar-back-link">&larr; View All Articles</a>
+            </div>
+
+            <!-- Widget 2: Recent Posts -->
+            <div class="sidebar-widget">
+              <h3 class="sidebar-heading">Recent Posts</h3>
+              <ul class="recent-posts-list" id="sidebarRecentPosts"></ul>
+            </div>
+
+            <!-- Widget 3: Our Available Courses (Placed before Explore Topics) -->
+            <div class="sidebar-widget">
+              <h3 class="sidebar-heading">Our Available Courses</h3>
+              <ul class="sidebar-course-list" id="sidebarCoursesList">
+                <li><a href="sound-healing-50-hour.html">50 Hour Sound Healing Teacher Training Course in Rishikesh</a></li>
+                <li><a href="sound-healing-26-hour.html">26 Hour Sound Healing Course in Rishikesh</a></li>
+                <li><a href="meditation-100-hour.html">100 Hour Meditation Teacher Training Course in Rishikesh</a></li>
+                <li><a href="meditation-200-hour.html">200 Hour Meditation Teacher Training Course in Rishikesh</a></li>
+                <li><a href="100-hour-yoga-teacher-training.html">100 Hour Yoga Teacher Training Course in Rishikesh</a></li>
+                <li><a href="200-hour-yoga-teacher-training.html">200 Hour Yoga Teacher Training Course in Rishikesh</a></li>
+                <li><a href="7-days-meditation-course.html">7 Days Meditation Course in Rishikesh</a></li>
+                <li><a href="7-days-pranayama-course.html">7 Days Pranayama Course in Rishikesh</a></li>
+                <li><a href="10-days-pranayama-course.html">10 Days Pranayama Course in Rishikesh</a></li>
+              </ul>
+            </div>
+
+            <!-- Widget 4: Explore Topics -->
+            <div class="sidebar-widget">
+              <h3 class="sidebar-heading">Explore Topics</h3>
+              <ul class="sidebar-cat-list" id="sidebarCategories"></ul>
+            </div>
+
           </div>
         </aside>
+
       </div>
+
+      <!-- ========== 3. RELATED BLOGS (FULL-WIDTH 3-COLUMN GRID) ========== -->
+      <div class="related-blogs-section">
+        <div class="related-head">
+          <div>
+            <span class="related-kicker">Continue Reading</span>
+            <h2 class="related-blogs-heading">Related Articles</h2>
+          </div>
+          <a href="blog.html" class="btn btn-outline-theme btn-sm">All Blogs &rarr;</a>
+        </div>
+        <div class="row g-4" id="relatedBlogsGrid"></div>
+      </div>
+
     </div>
-  </div>
-</section>
+  </section>
 
 </main>
 
@@ -101,315 +183,431 @@
   var POSTS = {
     "what-is-sound-healing": {
       title: "What Is Sound Healing? A Beginner’s Complete Guide",
-      crumb: "What Is Sound Healing?",
+      crumb: "What Is Sound Healing? A Beginner’s Complete Guide",
+      topic: "Sound Healing",
       category: "Sound Healing • Beginner Guide",
+      date: "Dec 12, 2026",
       readTime: "6 min read",
       course: "Sound Healing Course",
-      image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1100&q=80",
       alt: "Sound healing practice with singing bowls in a calm hall",
-      intro: "Sound healing is a contemplative wellness practice that uses resonant tones, rhythmic patterns, and intentional silence to help listeners slow down, notice their breathing, and settle into quiet rest. Across yoga traditions and modern mindfulness rooms alike, sound acts as a steady focal point for attention.",
-      toc: [
-        { id: "sec-meaning", label: "What Sound Healing Means in Practice" },
-        { id: "sec-instruments", label: "Common Instruments Used" },
-        { id: "sec-session", label: "What Happens During a Session" },
-        { id: "sec-yoga", label: "How It Connects With Yoga & Breath" }
-      ],
+      excerpt: "Sound healing uses singing bowls, gongs, chimes, and mindful listening to support calm relaxation and quiet focus.",
+      intro: "Sound healing is one of the oldest holistic wellness practices, using singing bowls, gongs, chimes, and mindful listening to support calm relaxation, unhurried breath, and nervous-system ease. In a contemplative setting, sound gives your awareness a steady anchor so you can settle out of mental rush without force.",
       sections: [
         {
-          id: "sec-meaning",
           heading: "What Sound Healing Means in Practice",
           paragraphs: [
-            "When life feels rushed or noisy, forcing the mind to go completely blank on command can feel frustrating. Gentle sound gives your awareness something concrete and soothing to rest on—much like watching ripples on still water rather than fighting every passing thought.",
-            "In a residential setting like Rishikesh, sound sessions are typically unhurried. Participants either sit comfortably or lie down on a mat, close their eyes, and follow the natural rise and fade of each tone."
+            "When daily life feels busy or overstimulating, trying to force the mind to become completely silent on command can feel difficult. Gentle acoustic tones give your attention something calm and tangible to follow as each note rises and fades.",
+            "In Rishikesh, sound sessions are typically unhurried. Students sit comfortably or lie down on a mat, close their eyes, and listen with relaxed awareness."
           ]
         },
         {
-          id: "sec-instruments",
           heading: "Common Instruments Used",
           paragraphs: [
-            "Different instruments produce distinct textures and overtones, and a thoughtful facilitator chooses them with intention rather than playing everything at once:"
+            "A well-paced sound session uses instruments intentionally rather than playing everything at once:"
           ],
           list: [
-            "<strong>Tibetan / Himalayan Singing Bowls:</strong> Hand-hammered metal bowls that produce layered overtones and warm, lingering resonance.",
-            "<strong>Crystal Singing Bowls:</strong> Quartz bowls tuned to clear, sustained notes that fill a room evenly.",
-            "<strong>Tingsha Bells & Chimes:</strong> Bright, crisp accents often used to open or close a meditation or transition gently between phases.",
-            "<strong>Gongs & Drums:</strong> Deeper, broader waves of sound that encourage grounding and body awareness when played gently."
+            "<strong>Tibetan / Himalayan Singing Bowls:</strong> Hand-hammered metal bowls that create layered overtones and warm, lingering resonance.",
+            "<strong>Crystal Singing Bowls:</strong> Quartz bowls tuned to clear, sustained tones that fill a room evenly.",
+            "<strong>Tingsha Bells & Chimes:</strong> Bright, crisp accents often used to open or close a session or mark gentle transitions.",
+            "<strong>Gongs & Drums:</strong> Broader, grounding waves of sound that support body awareness when played with control."
           ]
         },
         {
-          id: "sec-session",
           heading: "What Happens During a Session",
           paragraphs: [
-            "If you are attending your first sound bath or sound meditation, the flow is usually straightforward and welcoming:"
+            "If you are joining a sound session for the first time, the flow is calm and easy to follow:"
           ],
           steps: [
-            "<strong>Arrival & Settling:</strong> You get comfortable on a mat with a blanket or cushion, loosen tight posture, and take a few slow breaths.",
-            "<strong>Opening Quiet:</strong> A brief moment of silence or soft chimes helps the group transition away from the outside day.",
-            "<strong>Layered Sound & Pauses:</strong> Tones are introduced softly and allowed to fade naturally, with quiet pauses in between so your nervous system can absorb the stillness.",
-            "<strong>Gentle Return:</strong> The session winds down gradually with soft sounds and simple grounding cues before you sit up or step outside."
+            "<strong>Arrival & Settling:</strong> Get comfortable on a mat with a blanket or cushion and take a few easy breaths.",
+            "<strong>Opening Quiet:</strong> A brief pause or soft chime helps set aside distractions from the day.",
+            "<strong>Layered Sound & Pauses:</strong> Tones are played gently and allowed to fade naturally, with quiet space between sounds.",
+            "<strong>Gentle Return:</strong> Soft cues bring awareness back to the room before you sit up slowly."
           ]
         },
         {
-          id: "sec-yoga",
           heading: "How It Connects With Yoga & Breath",
           paragraphs: [
-            "In traditional yoga, sound (<em>nada</em>) and breath (<em>prana</em>) naturally support inner quiet. Pairing gentle breath awareness or restorative Yin/Hatha yoga with sound meditation helps release physical tension before longer seated stillness or Yoga Nidra."
+            "In yogic tradition, sound (<em>nada</em>) and breath (<em>prana</em>) work hand in hand. Combining calm breath awareness or gentle Hatha/Yin yoga with sound meditation helps soften physical tension before deep rest."
           ]
         }
       ],
-      callout: "<strong>Mindful Note:</strong> Sound healing is a supportive relaxation and mindfulness practice—not a substitute for medical diagnosis or clinical treatment. Always move at a comfortable pace and share any sound sensitivities or health concerns with your teacher beforehand."
+      faqs: [
+        {
+          q: "Do I need prior yoga or meditation experience for sound healing?",
+          a: "No prior experience is needed. You simply rest comfortably on a mat with cushions or a blanket and listen at your own pace."
+        },
+        {
+          q: "How long does a typical sound healing session last?",
+          a: "Most group sound bath or sound relaxation sessions last between 45 and 60 minutes, including gentle arrival and quiet closing."
+        },
+        {
+          q: "Can I study sound healing professionally in Rishikesh?",
+          a: "Yes. At Satyam Yoga School in Tapovan, we offer structured sound healing training covering bowl handling, pacing, acoustics, and session ethics."
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> Sound healing supports relaxation and mindfulness as a complementary wellness practice—it is not a substitute for medical advice or clinical care. Share any sound sensitivities or health concerns with your facilitator beforehand."
+    },
+
+    "how-sound-healing-works": {
+      title: "How Does Sound Healing Work? Science, Frequencies & Calm",
+      crumb: "How Does Sound Healing Work?",
+      topic: "Sound Healing",
+      category: "Sound Healing • Science & Sound",
+      date: "Dec 08, 2026",
+      readTime: "5 min read",
+      course: "Sound Healing Course",
+      image: "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=1100&q=80",
+      alt: "Himalayan singing bowl vibration and resonance",
+      excerpt: "Explore how steady acoustic rhythm and overtone resonance help the breath slow down and guide the nervous system toward rest.",
+      intro: "When you listen to a singing bowl or chime, your ears and body receive layered vibrations and gradually fading overtones. Combined with a quiet room and slower breathing, this sensory rhythm helps shift attention away from racing thoughts.",
+      sections: [
+        {
+          heading: "Auditory Attention & Mental Settling",
+          paragraphs: [
+            "The human mind naturally wanders when left without a gentle focal point. Following a slow, changing sound from its strike to its quiet fade gives attention a low-effort place to rest."
+          ]
+        },
+        {
+          heading: "Breath Pace & Nervous-System Ease",
+          paragraphs: [
+            "Quiet, unhurried environments naturally encourage longer, softer exhales. Slowing the breath and stepping out of constant screen input helps many people feel more grounded after a session."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "Why do singing bowls feel so calming?",
+          a: "Their long, decaying overtones and slow tempo give busy thoughts a single focus while encouraging slower, deeper breathing."
+        },
+        {
+          q: "Is louder sound better during a session?",
+          a: "No. Gentle dynamics and generous pauses between tones allow the nervous system to soften without sensory overwhelm."
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> Keep expectations grounded—sound sessions work best when approached with curiosity, comfortable posture, and unforced breathing."
     },
 
     "benefits-of-sound-healing": {
       title: "15 Benefits of Sound Healing for Mind and Body",
       crumb: "15 Benefits of Sound Healing",
+      topic: "Sound Healing",
       category: "Sound Healing • Wellness",
+      date: "Dec 03, 2026",
       readTime: "5 min read",
       course: "Sound Healing Course",
-      image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1100&q=80",
       alt: "Peaceful yoga and sound relaxation practice",
-      intro: "Many students first experience singing bowls or chimes during a retreat or evening wind-down and notice a shift in how their body holds stress. Below are 15 everyday ways mindful sound sessions support calm, clarity, and rest.",
-      toc: [
-        { id: "sec-mental", label: "Mental Calm & Focus (1–5)" },
-        { id: "sec-physical", label: "Physical Ease & Rest (6–10)" },
-        { id: "sec-routine", label: "Daily Rhythm & Practice (11–15)" }
-      ],
+      excerpt: "See how sound baths and gentle resonance pair with daily yoga to ease mental clutter, support better sleep, and create quiet space.",
+      intro: "Pairing mindful sound sessions with yoga and rest helps create space to unwind from daily stress. Here are 15 practical ways students often benefit from regular sound relaxation.",
       sections: [
         {
-          id: "sec-mental",
-          heading: "Mental Calm & Focus (1–5)",
+          heading: "Mind, Body & Daily Rhythm Benefits",
           list: [
-            "<strong>1. Gives Busy Thoughts an Anchor:</strong> Listening to a steady tone offers a gentle focal point without forcing mental effort.",
-            "<strong>2. Eases Transition From Work to Rest:</strong> Helps signal the shift from screen time and deadlines into quiet evening recovery.",
-            "<strong>3. Encourages Slower Breathing:</strong> Calm acoustic pacing naturally invites longer, softer exhales.",
-            "<strong>4. Supports Emotional Settling:</strong> Quiet space allows everyday tension to surface and soften without judgment.",
-            "<strong>5. Refreshes Attention:</strong> Short pauses in sound create clean mental breathing room."
-          ]
-        },
-        {
-          id: "sec-physical",
-          heading: "Physical Ease & Rest (6–10)",
-          list: [
-            "<strong>6. Releases Jaw & Shoulder Tension:</strong> Lying down in a warm room helps unclench common stress spots.",
-            "<strong>7. Complements Evening Wind-Down:</strong> Pairs well with dim lighting and slower evenings ahead of sleep.",
-            "<strong>8. Pairs Naturally With Yoga Nidra:</strong> Deepens guided relaxation after gentle Hatha or Yin postures.",
-            "<strong>9. Builds Body Awareness:</strong> Noticing how sound feels around the room brings attention back into the body.",
-            "<strong>10. Low Physical Barrier:</strong> Accessible whether you are flexible, stiff, tired, or new to yoga."
-          ]
-        },
-        {
-          id: "sec-routine",
-          heading: "Daily Rhythm & Practice (11–15)",
-          list: [
-            "<strong>11. Creates a Sacred Pause:</strong> Marks dedicated time away from notifications and hurry.",
-            "<strong>12. Supports Group Connection:</strong> Shared quiet in a small circle fosters calm presence.",
-            "<strong>13. Bridges Movement and Stillness:</strong> Smooths the step from active asana into meditation.",
-            "<strong>14. Cultivates Patient Listening:</strong> Teaches you to stay with a sound until it fades completely.",
-            "<strong>15. Travels Well Into Home Practice:</strong> Even a single chime or few minutes of mindful listening can reset your day."
+            "<strong>1. Anchor for Busy Thoughts:</strong> Gives restless attention a calm, steady sound to follow.",
+            "<strong>2. Smooth Transition After Work:</strong> Helps wind down after demanding schedules or screens.",
+            "<strong>3. Slower, Easier Breathing:</strong> Supports calm pacing and softer exhales.",
+            "<strong>4. Emotional Settling:</strong> Offers quiet room to notice feelings without judgment.",
+            "<strong>5. Refreshed Focus:</strong> Pauses between tones create clear mental breathing space.",
+            "<strong>6. Jaw & Shoulder Release:</strong> Resting on a mat encourages physical unclenching.",
+            "<strong>7. Evening Wind-Down:</strong> Pairs naturally with calm evenings before sleep.",
+            "<strong>8. Complements Yoga Nidra:</strong> Deepens guided rest after gentle postures.",
+            "<strong>9. Body Awareness:</strong> Encourages noticing posture and physical comfort.",
+            "<strong>10. Beginner-Friendly:</strong> Requires no prior yoga flexibility or meditation skill.",
+            "<strong>11. Dedicated Pause:</strong> Sets aside uninterrupted time away from notifications.",
+            "<strong>12. Shared Stillness:</strong> Small-group quiet feels supportive and grounding.",
+            "<strong>13. Bridges Movement & Stillness:</strong> Smooths the shift from asana to quiet sitting.",
+            "<strong>14. Patient Listening:</strong> Teaches following a tone until it disappears completely.",
+            "<strong>15. Easy to Carry Home:</strong> A single chime or quiet listening moment can reset your routine."
           ]
         }
       ],
-      callout: "<strong>Mindful Note:</strong> Experiences vary from person to person. Treat sound sessions as a gentle space for rest and self-observation rather than chasing a specific dramatic sensation."
+      faqs: [
+        {
+          q: "How often should I attend a sound healing session?",
+          a: "Even once a week supports calm recovery, while daily 5–10 minute home listening with a single bowl or chime helps maintain steady focus."
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> Everyone responds differently. View each session as a calm space to rest and observe rather than forcing a specific outcome."
     },
 
     "tibetan-vs-crystal-bowls": {
       title: "Tibetan vs. Crystal Singing Bowls: Key Differences",
       crumb: "Tibetan vs. Crystal Singing Bowls",
+      topic: "Sound Healing",
       category: "Sound Healing • Instruments",
+      date: "Nov 28, 2026",
       readTime: "5 min read",
       course: "Sound Healing Course",
-      image: "https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=1100&q=80",
       alt: "Handcrafted singing bowls for sound meditation",
-      intro: "Both Tibetan (Himalayan) singing bowls and crystal singing bowls are popular in sound meditation, yet they sound, feel, and behave quite differently in a room. Knowing how they compare helps you choose what fits your practice.",
-      toc: [
-        { id: "sec-tibetan", label: "Tibetan Singing Bowls" },
-        { id: "sec-crystal", label: "Crystal Singing Bowls" },
-        { id: "sec-choosing", label: "Which One Should You Choose?" }
-      ],
+      excerpt: "Understand overtone-rich metal bowls versus clear, sustained quartz crystal bowls and when each suits a meditation session.",
+      intro: "Tibetan (Himalayan) singing bowls and crystal singing bowls both support sound meditation, yet their timbre, projection, and feel are distinct.",
       sections: [
         {
-          id: "sec-tibetan",
-          heading: "Tibetan Singing Bowls",
+          heading: "Tibetan Metal Bowls",
           paragraphs: [
-            "Traditional Tibetan bowls are crafted from metal alloys (often bronze/bell metal) and are either hand-hammered or spun. Rather than producing a single pure pitch, they generate rich harmonic overtones and subtle beating patterns.",
-            "They are compact, durable for travel, and well suited to intimate sessions, pranayama transitions, and traditional yoga-school settings."
+            "Crafted from metal alloys, Tibetan bowls produce complex harmonic overtones and warm, textured resonance. They are compact, durable, and well suited to intimate rooms and yoga trainings."
           ]
         },
         {
-          id: "sec-crystal",
-          heading: "Crystal Singing Bowls",
+          heading: "Crystal Quartz Bowls",
           paragraphs: [
-            "Crystal bowls are typically made from high-purity quartz crystal. When struck or rimmed with a mallet, they produce a clear, luminous tone with long sustain that fills larger spaces easily.",
-            "Because their volume and resonance travel far, they are often played gently with plenty of silence between notes so listeners do not feel overwhelmed."
-          ]
-        },
-        {
-          id: "sec-choosing",
-          heading: "Which One Should You Choose?",
-          list: [
-            "<strong>Choose Tibetan bowls</strong> if you want rich overtones, portability, and a grounded, classic sound.",
-            "<strong>Choose crystal bowls</strong> if you enjoy bright, sustained clarity in a spacious or quiet room.",
-            "<strong>Use restraint with either:</strong> Soft playing and generous silence matter far more than owning many instruments."
+            "Made from quartz crystal, these bowls produce clear, sustained notes that carry easily across a space. Gentle playing and generous silence help keep the experience soothing."
           ]
         }
       ],
-      callout: "<strong>Mindful Note:</strong> If you are sensitive to high frequencies or loud projection, sit a little further back during crystal bowl sessions and let your teacher know before class begins."
+      faqs: [
+        {
+          q: "Which bowl is better for beginners to learn on?",
+          a: "A medium-sized hand-hammered Tibetan bowl is forgiving, durable, and easy to control in both personal and small-group settings."
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> Soft dynamics and spacious silences matter far more than the number of instruments in the room."
     },
 
-    "daily-breath-awareness": {
-      title: "How to Build a Calm Daily Breath Awareness Practice",
-      crumb: "Daily Breath Awareness Practice",
-      category: "Yoga & Pranayama • Pranayama",
+    "sound-bath-meditation": {
+      title: "What Is Sound Bath Meditation? Benefits & Beginner Guide",
+      crumb: "What Is Sound Bath Meditation?",
+      topic: "Meditation & Mind",
+      category: "Meditation & Mind • Sound Bath",
+      date: "Nov 21, 2026",
       readTime: "6 min read",
-      course: "200 Hour Teacher Training",
-      image: "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80",
-      alt: "Morning yoga and breathwork practice",
-      intro: "You do not need an hour of intense breathwork to benefit from pranayama. Starting with five to ten minutes of calm, natural breath awareness each morning builds a steady foundation you can keep every single day.",
-      toc: [
-        { id: "sec-start-gentle", label: "Start With Unforced Observation" },
-        { id: "sec-simple-steps", label: "A Simple 7-Minute Morning Routine" },
-        { id: "sec-avoid-strain", label: "Common Mistakes to Avoid" }
-      ],
+      course: "5, 7 and 10 Day Retreat",
+      image: "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1100&q=80",
+      alt: "Calm sound bath meditation room",
+      excerpt: "Learn what happens before, during, and after a sound bath when you simply lie back, listen, and let acoustic layers settle.",
+      intro: "A sound bath is a guided listening and relaxation session where you rest comfortably while instruments like singing bowls, chimes, and gongs are played softly.",
       sections: [
         {
-          id: "sec-start-gentle",
-          heading: "Start With Unforced Observation",
-          paragraphs: [
-            "Before trying complex breathing ratios or breath holds, simply notice how you breathe right now. Is your breath shallow in the chest or moving smoothly? Are your shoulders lifted or jaw tight?",
-            "Observing without immediately judging or forcing your breath keeps the nervous system calm and makes later pranayama techniques much safer and clearer."
-          ]
-        },
-        {
-          id: "sec-simple-steps",
-          heading: "A Simple 7-Minute Morning Routine",
-          steps: [
-            "<strong>Sit Tall & Comfortable (1 min):</strong> Sit on a cushion or chair with a long, relaxed spine and soft facial muscles.",
-            "<strong>Notice Natural Flow (2 min):</strong> Feel cool air entering the nostrils and slightly warmer air leaving, without changing the pace.",
-            "<strong>Soften the Exhale (2 min):</strong> Let each out-breath release gently without pushing the lungs empty.",
-            "<strong>Settle Into Stillness (2 min):</strong> Rest attention at the heart or breath point and transition slowly into your day."
-          ]
-        },
-        {
-          id: "sec-avoid-strain",
-          heading: "Common Mistakes to Avoid",
+          heading: "Preparing for Your First Sound Bath",
           list: [
-            "<strong>Forcing deep breaths too fast:</strong> Over-breathing can cause lightheadedness or tension.",
-            "<strong>Holding breath prematurely:</strong> Beginners benefit most from smooth inhales and exhales before adding retention.",
-            "<strong>Skipping consistency for long sessions:</strong> Seven calm minutes daily beats a single long session once a month."
+            "<strong>Wear comfortable, loose clothing</strong> that lets you lie down or sit without restriction.",
+            "<strong>Keep meals light</strong> beforehand so your body feels comfortable while resting.",
+            "<strong>Arrive a few minutes early</strong> to pick a comfortable spot and settle in."
+          ]
+        },
+        {
+          heading: "During & After the Session",
+          paragraphs: [
+            "There is nothing you need to perform. Simply listen as sounds appear and fade, stay with your breath, and take a few quiet moments at the end before getting up."
           ]
         }
       ],
-      callout: "<strong>Mindful Note:</strong> If you ever feel dizzy, short of breath, or anxious during a breathing exercise, return immediately to normal, easy breathing and sit quietly."
+      faqs: [
+        {
+          q: "What if I fall asleep during a sound bath?",
+          a: "Falling asleep is completely fine—it simply means your body needed deep rest."
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> A sound bath is a supportive relaxation practice and does not replace medical care."
     },
 
     "sound-healing-vs-meditation": {
       title: "Sound Healing vs. Meditation: What’s the Difference?",
       crumb: "Sound Healing vs. Meditation",
+      topic: "Meditation & Mind",
       category: "Meditation & Mind • Meditation",
+      date: "Nov 15, 2026",
       readTime: "5 min read",
       course: "5, 7 and 10 Day Retreat",
-      image: "https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=1100&q=80",
       alt: "Seated meditation beside nature",
-      intro: "People often wonder whether sound healing and meditation are two competing practices or two ways of training attention. In reality, they complement each other well—especially when your mind feels restless.",
-      toc: [
-        { id: "sec-core-difference", label: "The Core Difference in Focus" },
-        { id: "sec-when-each-helps", label: "When Each Practice Helps Most" },
-        { id: "sec-together", label: "Using Them Together" }
-      ],
+      excerpt: "Compare seated silent meditation with acoustic anchor sessions so you can choose what supports your attention today.",
+      intro: "Sound healing and seated meditation work together naturally. One uses gentle external sound as an anchor for listening, while silent meditation trains steady inner awareness.",
       sections: [
         {
-          id: "sec-core-difference",
-          heading: "The Core Difference in Focus",
+          heading: "Choosing What Fits Today",
           paragraphs: [
-            "In many seated meditation practices, you direct attention inward toward the breath, a mantra, or silent awareness while letting thoughts pass without chasing them.",
-            "In a sound healing session, external acoustic resonance—such as singing bowls, chimes, or gongs—gives the senses a soothing focal point so the mind settles more easily into rest."
-          ]
-        },
-        {
-          id: "sec-when-each-helps",
-          heading: "When Each Practice Helps Most",
-          list: [
-            "<strong>Sound sessions</strong> feel especially helpful when you are tired, overstimulated, or new to sitting still.",
-            "<strong>Seated meditation</strong> helps build steady inner concentration, clarity, and self-observation over time."
-          ]
-        },
-        {
-          id: "sec-together",
-          heading: "Using Them Together",
-          paragraphs: [
-            "Many practitioners use a few minutes of singing bowl sound at the start or end of meditation to mark a quiet boundary. Once the noise of the day settles, a few minutes of silent sitting often feels far more natural."
+            "When your mind feels scattered or tired, a sound session can help you unwind first. As attention grows steadier, quiet seated meditation becomes easier and more natural."
           ]
         }
       ],
-      callout: "<strong>Mindful Note:</strong> Neither practice requires perfection. Notice which approach helps you feel steadier and kinder toward yourself on a given day."
+      callout: "<strong>Mindful Note:</strong> Neither approach is superior—use whichever helps you practice with calm consistency."
+    },
+
+    "daily-breath-awareness": {
+      title: "How to Build a Calm Daily Breath Awareness Practice",
+      crumb: "How to Build a Calm Daily Breath Awareness Practice",
+      topic: "Yoga & Pranayama",
+      category: "Yoga & Pranayama • Pranayama",
+      date: "Nov 09, 2026",
+      readTime: "6 min read",
+      course: "200 Hour Teacher Training",
+      image: "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1100&q=80",
+      alt: "Morning yoga and breathwork practice",
+      excerpt: "Simple, unforced breathing habits you can practice each morning without strain or complicated breath retention.",
+      intro: "A steady morning breath practice starts with simple, unforced awareness. Five to ten calm minutes each day builds a reliable habit without strain.",
+      sections: [
+        {
+          heading: "Simple Morning Steps",
+          steps: [
+            "<strong>Sit comfortably</strong> with an upright, relaxed spine and soft shoulders.",
+            "<strong>Observe natural breathing</strong> at the nostrils without forcing depth or speed.",
+            "<strong>Soften the exhale</strong> gently and finish with a brief moment of quiet sitting."
+          ]
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> If you ever feel lightheaded or strained during breathing practice, return to normal, relaxed breathing right away."
+    },
+
+    "chakras-and-sound-healing": {
+      title: "Chakras and Sound Healing: Exploring the Traditional Connection",
+      crumb: "Chakras and Sound Healing",
+      topic: "Yoga & Pranayama",
+      category: "Yoga & Pranayama • Nada Yoga",
+      date: "Nov 02, 2026",
+      readTime: "6 min read",
+      course: "Sound Healing Course",
+      image: "https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?auto=format&fit=crop&w=1100&q=80",
+      alt: "Mindful chakra and mantra meditation",
+      excerpt: "Discover how sound, mantra, and mindful focus relate to traditional yogic energy centers in a grounded, practical way.",
+      intro: "In yogic philosophy, subtle energy centers (chakras) are approached through awareness, breath, posture, and sacred sound rather than guesswork.",
+      sections: [
+        {
+          heading: "A Grounded Approach to Subtle Awareness",
+          paragraphs: [
+            "Rather than chasing dramatic sensations, students in yoga and sound study use gentle attention, steady posture, and mindful listening to cultivate balance and self-awareness."
+          ]
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> Keep practices steady, comfortable, and grounded in everyday mindfulness."
     },
 
     "train-in-tapovan-rishikesh": {
       title: "Why Train in Tapovan, Rishikesh? Rhythm, Food & Stay",
       crumb: "Why Train in Tapovan, Rishikesh?",
+      topic: "Rishikesh & TTC",
       category: "Rishikesh & TTC • Tapovan, Rishikesh",
+      date: "Oct 26, 2026",
       readTime: "7 min read",
       course: "200 Hour Teacher Training",
-      image: "https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=1100&q=80",
       alt: "Yoga training in Rishikesh foothills",
-      intro: "Stepping away from daily errands into a dedicated residential rhythm is one of the biggest gifts of studying or retreating in Tapovan, Rishikesh. Surrounded by green hills and the flow of the Ganga, daily life naturally slows down.",
-      toc: [
-        { id: "sec-daily-rhythm", label: "A Grounded Daily Rhythm" },
-        { id: "sec-food-stay", label: "Sattvic Food & Restful Stay" },
-        { id: "sec-small-batches", label: "Small Batches & Personal Care" }
-      ],
+      excerpt: "What a residential day looks like in Rishikesh—sattvic meals, small batches, morning sadhana, and quiet river walks.",
+      intro: "Studying or retreating in Tapovan, Rishikesh offers a structured daily rhythm surrounded by Himalayan foothills, fresh air, and unhurried yogic routine.",
       sections: [
         {
-          id: "sec-daily-rhythm",
-          heading: "A Grounded Daily Rhythm",
+          heading: "Rhythm, Sattvic Meals & Small Batches",
           paragraphs: [
-            "Mornings begin early with fresh air, breathwork, and movement before the heat or bustle of the day builds. Afternoons and evenings leave room for study, quiet walks, or rest.",
-            "Having a clear weekly flow removes decision fatigue so you can focus on learning and recovery."
-          ]
-        },
-        {
-          id: "sec-food-stay",
-          heading: "Sattvic Food & Restful Stay",
-          paragraphs: [
-            "Simple, freshly cooked vegetarian meals keep digestion light and energy steady throughout practice. Clean, quiet rooms and herbal teas support good sleep between sessions."
-          ]
-        },
-        {
-          id: "sec-small-batches",
-          heading: "Small Batches & Personal Care",
-          list: [
-            "<strong>Personal guidance:</strong> Smaller groups allow teachers to answer questions and support alignment safely.",
-            "<strong>Welcoming environment:</strong> Whether you join for a 5–10 day retreat, sound healing course, or teacher training, you are supported step by step."
+            "Early morning sessions, simple vegetarian sattvic meals, quiet rest periods, and small-group guidance create a calm environment for focused learning."
           ]
         }
       ],
-      callout: "<strong>Mindful Note:</strong> Every season in Rishikesh brings its own feel—from crisp mornings to warm Himalayan days. Pack comfortable, breathable layers and check batch dates in advance."
+      callout: "<strong>Mindful Note:</strong> Check seasonal weather and batch schedules ahead of travel so your stay feels smooth and unhurried."
+    },
+
+    "hatha-yoga-foundations": {
+      title: "Hatha Yoga Foundations: Alignment, Stillness & Breath",
+      crumb: "Hatha Yoga Foundations",
+      topic: "Yoga & Pranayama",
+      category: "Yoga & Pranayama • Hatha Yoga",
+      date: "Oct 19, 2026",
+      readTime: "6 min read",
+      course: "200 Hour Teacher Training",
+      image: "https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=1100&q=80",
+      alt: "Classical hatha yoga posture in serene studio",
+      excerpt: "Learn how steady postures, unhurried transitions, and breath awareness build strength and mental clarity without rush.",
+      intro: "Classical Hatha yoga balances steady physical postures with conscious breathing and unhurried transitions, building strength, mobility, and calm focus.",
+      sections: [
+        {
+          heading: "Posture With Breath & Ease",
+          paragraphs: [
+            "Moving smoothly and breathing evenly in each posture helps you stay present with body signals rather than pushing past comfortable limits."
+          ]
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> Honour your body’s range on each day and use props or modifications whenever helpful."
+    },
+
+    "sattvic-diet-for-yoga": {
+      title: "Sattvic Diet During Yoga Training: Simple & Nourishing",
+      crumb: "Sattvic Diet During Yoga Training",
+      topic: "Rishikesh & TTC",
+      category: "Rishikesh & TTC • Sattvic Living",
+      date: "Oct 12, 2026",
+      readTime: "5 min read",
+      course: "5, 7 and 10 Day Retreat",
+      image: "https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&w=1100&q=80",
+      alt: "Wholesome sattvic meal bowl for yogic living",
+      excerpt: "How light, freshly prepared vegetarian meals support steady energy, clear digestion, and comfortable evening rest.",
+      intro: "During yoga or sound training, simple, freshly cooked vegetarian meals help keep energy steady and digestion comfortable from morning practice through evening rest.",
+      sections: [
+        {
+          heading: "Light, Fresh & Mindful Eating",
+          paragraphs: [
+            "Warm grains, seasonal vegetables, lentils, fruit, and adequate hydration support clarity without feeling overly heavy before class or sleep."
+          ]
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> Always share food allergies or dietary needs with your host or kitchen team in advance."
+    },
+
+    "yoga-nidra-and-deep-rest": {
+      title: "Yoga Nidra & Deep Rest: Unwinding After Long Days",
+      crumb: "Yoga Nidra & Deep Rest",
+      topic: "Meditation & Mind",
+      category: "Meditation & Mind • Evening Routine",
+      date: "Oct 05, 2026",
+      readTime: "5 min read",
+      course: "5, 7 and 10 Day Retreat",
+      image: "https://images.unsplash.com/photo-1528319725582-ddc096101511?auto=format&fit=crop&w=1100&q=80",
+      alt: "Evening rest and mindful relaxation routine",
+      excerpt: "A guided look at conscious rest practices that help quiet racing thoughts and prepare the body for restorative sleep.",
+      intro: "Yoga Nidra offers a structured, guided way to rest the body while keeping gentle awareness—making it a soothing companion after busy days or travel.",
+      sections: [
+        {
+          heading: "Conscious Rest Without Effort",
+          paragraphs: [
+            "Lying comfortably with warmth and support, you follow calm voice guidance through body awareness and breath before easing into quiet rest."
+          ]
+        }
+      ],
+      callout: "<strong>Mindful Note:</strong> Practice in a quiet, warm space where you will not be disturbed."
     }
   };
 
+  var keys = Object.keys(POSTS);
   var params = new URLSearchParams(window.location.search);
-  var slug = params.get("post") || "what-is-sound-healing";
-  var post = POSTS[slug] || POSTS["what-is-sound-healing"];
+  var slug = params.get("post");
+  if (!slug || !POSTS[slug]) {
+    slug = "what-is-sound-healing";
+  }
+  var post = POSTS[slug];
+  var currentIndex = keys.indexOf(slug);
 
+  /* Page Title & Meta */
   document.title = post.title + " | Satyam Yoga School";
   var metaDesc = document.getElementById("pageDesc");
-  if (metaDesc) metaDesc.setAttribute("content", post.intro);
+  if (metaDesc) metaDesc.setAttribute("content", post.excerpt);
 
+  /* Header & Cover Elements */
   var crumbEl = document.getElementById("crumbCurrent");
   var catEl = document.getElementById("articleCategory");
   var titleEl = document.getElementById("articleTitle");
+  var dateEl = document.getElementById("articleDate");
   var readEl = document.getElementById("articleReadTime");
   var coverEl = document.getElementById("articleCover");
   var introEl = document.getElementById("articleIntro");
-  var tocEl = document.getElementById("articleTocList");
+  var tocWrap = document.getElementById("articleTocWrap");
+  var tocList = document.getElementById("articleToc");
   var sectionsEl = document.getElementById("articleSections");
   var calloutEl = document.getElementById("articleCallout");
-  var enqBtn = document.getElementById("articleEnquiryBtn");
-  var relatedEl = document.getElementById("relatedArticlesList");
+  var faqWrap = document.getElementById("articleFaqWrap");
+  var faqAcc = document.getElementById("articleFaqAccordion");
+  var inlineCtaTitle = document.getElementById("inlineCtaTitle");
+  var inlineEnqBtn = document.getElementById("inlineEnquiryBtn");
+  var sidebarCourseTitle = document.getElementById("sidebarCourseTitle");
+  var sidebarEnqBtn = document.getElementById("sidebarEnquiryBtn");
+  var prevNextEl = document.getElementById("articlePrevNext");
+  var recentListEl = document.getElementById("sidebarRecentPosts");
+  var catListEl = document.getElementById("sidebarCategories");
+  var relatedGrid = document.getElementById("relatedBlogsGrid");
 
   if (crumbEl) crumbEl.textContent = post.crumb;
   if (catEl) catEl.innerHTML = post.category;
   if (titleEl) titleEl.textContent = post.title;
+  if (dateEl) dateEl.textContent = post.date || "Dec 2026";
   if (readEl) readEl.textContent = post.readTime;
   if (coverEl) {
     coverEl.src = post.image;
@@ -417,45 +615,167 @@
   }
   if (introEl) introEl.innerHTML = post.intro;
   if (calloutEl) calloutEl.innerHTML = post.callout;
-  if (enqBtn && post.course) enqBtn.setAttribute("data-course", post.course);
 
-  if (tocEl && Array.isArray(post.toc)) {
-    tocEl.innerHTML = post.toc.map(function (item) {
-      return '<li><a href="#' + item.id + '">' + item.label + '</a></li>';
-    }).join("");
+  /* Bind Enquiry Course Name */
+  if (post.course) {
+    if (inlineEnqBtn) inlineEnqBtn.setAttribute("data-course", post.course);
+    if (sidebarEnqBtn) sidebarEnqBtn.setAttribute("data-course", post.course);
+    if (inlineCtaTitle) inlineCtaTitle.textContent = "Explore Our " + post.course + " in Rishikesh";
+    if (sidebarCourseTitle) sidebarCourseTitle.textContent = post.course + " · Rishikesh";
   }
 
+  /* Render Sections + Auto-Generate Table of Contents */
   if (sectionsEl && Array.isArray(post.sections)) {
-    sectionsEl.innerHTML = post.sections.map(function (sec) {
-      var html = '<h2 id="' + sec.id + '">' + sec.heading + '</h2>';
+    var tocItems = [];
+    sectionsEl.innerHTML = post.sections.map(function (sec, idx) {
+      var secId = "sec-" + (idx + 1);
+      tocItems.push('<li><a href="#' + secId + '">' + sec.heading + "</a></li>");
+
+      var html = '<section class="article-sec" id="' + secId + '"><h2>' + sec.heading + "</h2>";
       if (Array.isArray(sec.paragraphs)) {
         sec.paragraphs.forEach(function (p) {
-          html += '<p>' + p + '</p>';
+          html += "<p>" + p + "</p>";
         });
       }
       if (Array.isArray(sec.list)) {
         html += '<ul class="article-list">' + sec.list.map(function (li) {
-          return '<li>' + li + '</li>';
-        }).join("") + '</ul>';
+          return "<li>" + li + "</li>";
+        }).join("") + "</ul>";
       }
       if (Array.isArray(sec.steps)) {
         html += '<ol class="article-steps">' + sec.steps.map(function (st) {
-          return '<li>' + st + '</li>';
-        }).join("") + '</ol>';
+          return "<li>" + st + "</li>";
+        }).join("") + "</ol>";
       }
+      html += "</section>";
       return html;
+    }).join("");
+
+    if (tocList && tocItems.length) {
+      tocList.innerHTML = tocItems.join("");
+    } else if (tocWrap) {
+      tocWrap.hidden = true;
+    }
+  }
+
+  /* Render Article FAQs (if present on post) */
+  if (faqWrap && faqAcc) {
+    if (Array.isArray(post.faqs) && post.faqs.length) {
+      faqAcc.innerHTML = post.faqs.map(function (item, i) {
+        var collapseId = "artFaq" + i;
+        var isFirst = i === 0;
+        return (
+          '<div class="accordion-item">' +
+            '<h3 class="accordion-header">' +
+              '<button class="accordion-button' + (isFirst ? "" : " collapsed") + '" type="button" data-bs-toggle="collapse" data-bs-target="#' + collapseId + '">' +
+                item.q +
+              '</button>' +
+            '</h3>' +
+            '<div id="' + collapseId + '" class="accordion-collapse collapse' + (isFirst ? " show" : "") + '" data-bs-parent="#articleFaqAccordion">' +
+              '<div class="accordion-body">' + item.a + '</div>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join("");
+    } else {
+      faqWrap.hidden = true;
+    }
+  }
+
+  /* Previous & Next Article Bar */
+  if (prevNextEl) {
+    var prevKey = currentIndex > 0 ? keys[currentIndex - 1] : null;
+    var nextKey = currentIndex < keys.length - 1 ? keys[currentIndex + 1] : null;
+    var navHtml = "";
+
+    if (prevKey) {
+      navHtml +=
+        '<a href="blog-detail.html?post=' + prevKey + '" class="prev-next-card">' +
+          '<span>&larr; Previous Article</span>' +
+          '<strong>' + POSTS[prevKey].title + '</strong>' +
+        '</a>';
+    } else {
+      navHtml +=
+        '<a href="blog.html" class="prev-next-card">' +
+          '<span>&larr; Back to Archive</span>' +
+          '<strong>Browse All Yoga &amp; Sound Blogs</strong>' +
+        '</a>';
+    }
+
+    if (nextKey) {
+      navHtml +=
+        '<a href="blog-detail.html?post=' + nextKey + '" class="prev-next-card text-md-end">' +
+          '<span>Next Article &rarr;</span>' +
+          '<strong>' + POSTS[nextKey].title + '</strong>' +
+        '</a>';
+    }
+    prevNextEl.innerHTML = navHtml;
+  }
+
+  /* Sidebar: Recent Posts (4 latest excluding current) */
+  if (recentListEl) {
+    var recentKeys = keys.filter(function (k) { return k !== slug; }).slice(0, 4);
+    recentListEl.innerHTML = recentKeys.map(function (rk) {
+      var rp = POSTS[rk];
+      return (
+        '<li>' +
+          '<a href="blog-detail.html?post=' + rk + '" class="recent-post-item">' +
+            '<img src="' + rp.image + '" alt="' + rp.alt + '">' +
+            '<div>' +
+              '<span class="recent-post-date">' + (rp.date || "Dec 2026") + ' &bull; ' + rp.readTime + '</span>' +
+              '<strong>' + rp.title + '</strong>' +
+            '</div>' +
+          '</a>' +
+        '</li>'
+      );
     }).join("");
   }
 
-  if (relatedEl) {
-    var relHtml = "";
-    Object.keys(POSTS).forEach(function (key) {
-      if (key === slug) return;
-      var item = POSTS[key];
-      var shortTag = item.category.split("•")[1] ? item.category.split("•")[1].trim() : "Guide";
-      relHtml += '<li><a href="blog-detail.html?post=' + key + '">' + item.crumb + '</a><span>' + shortTag + '</span></li>';
+  /* Sidebar: Categories with Live Counts */
+  if (catListEl) {
+    var counts = {};
+    keys.forEach(function (k) {
+      var t = POSTS[k].topic || "Wellness";
+      counts[t] = (counts[t] || 0) + 1;
     });
-    relatedEl.innerHTML = relHtml;
+    catListEl.innerHTML = Object.keys(counts).map(function (topicName) {
+      var isActive = post.topic === topicName;
+      return (
+        '<li>' +
+          '<a href="blog.html" class="sidebar-cat-item' + (isActive ? " is-active" : "") + '">' +
+            '<span>' + topicName + '</span>' +
+            '<span class="cat-count">' + counts[topicName] + '</span>' +
+          '</a>' +
+        '</li>'
+      );
+    }).join("");
+  }
+
+  /* Bottom Related Articles (prioritize same topic, then fill to 3 cards) */
+  if (relatedGrid) {
+    var sameTopic = keys.filter(function (k) { return k !== slug && POSTS[k].topic === post.topic; });
+    var otherTopics = keys.filter(function (k) { return k !== slug && POSTS[k].topic !== post.topic; });
+    var relatedKeys = sameTopic.concat(otherTopics).slice(0, 3);
+
+    relatedGrid.innerHTML = relatedKeys.map(function (relKey) {
+      var rel = POSTS[relKey];
+      return (
+        '<div class="col-md-6 col-lg-4">' +
+          '<article class="blog-card">' +
+            '<div class="blog-card-img-wrap">' +
+              '<img src="' + rel.image + '" alt="' + rel.alt + '">' +
+              '<span class="blog-card-tag">' + (rel.topic || "Guide") + '</span>' +
+            '</div>' +
+            '<div class="blog-card-body">' +
+              '<div class="blog-meta"><span>' + (rel.date || "Dec 2026") + '</span><span>&bull;</span><span>' + rel.readTime + '</span></div>' +
+              '<h3><a href="blog-detail.html?post=' + relKey + '">' + rel.title + '</a></h3>' +
+              '<p>' + rel.excerpt + '</p>' +
+              '<a href="blog-detail.html?post=' + relKey + '" class="blog-read-link">Read More &rarr;</a>' +
+            '</div>' +
+          '</article>' +
+        '</div>'
+      );
+    }).join("");
   }
 })();
 </script>

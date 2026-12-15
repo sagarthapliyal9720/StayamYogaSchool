@@ -337,7 +337,7 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .step b{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--theme);color:#fff;align-items:center;justify-content:center;margin-bottom:.7rem}
 .step p{margin:0;font-size:.95rem}
 
-/* ===== 7. GOOGLE REVIEWS ===== */
+
 .g-widget-head {
   display: flex;
   align-items: center;
@@ -398,48 +398,38 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
   letter-spacing: .08rem;
   line-height: 1.2;
 }
-.g-reviewer-cluster {
-  display: flex;
+.g-verified-pill {
+  display: inline-flex;
   align-items: center;
+  gap: .55rem;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: 50px;
-  padding: .35rem .6rem .35rem .4rem;
+  padding: .5rem 1.05rem;
+  font-size: .84rem;
+  color: var(--text);
   box-shadow: 0 8px 22px rgba(42, 26, 23, .06);
 }
-.g-avatar-circle {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 34px !important;
-  height: 34px !important;
-  min-width: 34px !important;
-  border-radius: 50% !important;
-  color: #ffffff !important;
+.g-verified-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--blush);
+  color: var(--theme);
+  font-size: .75rem;
   font-weight: 700;
-  font-size: .82rem;
-  line-height: 1 !important;
-  padding: 0 !important;
-  text-indent: 0 !important;
-  overflow: hidden;
-  border: 2px solid #fff;
-  margin-left: -8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
 }
-.g-avatar-circle:first-child { margin-left: 0; }
+.g-verified-pill strong {
+  color: var(--ink);
+}
 .g-av-1 { background: var(--theme) !important; }
 .g-av-2 { background: #2f6f5e !important; }
 .g-av-3 { background: #7b4b8a !important; }
 .g-av-4 { background: #345c8a !important; }
-.g-count-pill {
-  margin-left: .45rem;
-  background: var(--blush);
-  color: var(--theme);
-  font-size: .8rem;
-  font-weight: 700;
-  border-radius: 50px;
-  padding: .2rem .65rem;
-}
 
 #googleReviewsCarousel {
   position: relative;
@@ -573,6 +563,14 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
   width: 22px;
   border-radius: 10px;
 }
+
+/* Separated FAQ Section */
+#faq .accordion-item { border: 1px solid var(--line); border-radius: 14px !important; margin-bottom: .8rem; overflow: hidden; }
+#faq .accordion-header { font-size: 1rem; }
+#faq .accordion-button { font-family: var(--font); font-weight: 700; color: var(--theme); font-size: 1.08rem; background: #fff; }
+#faq .accordion-button:not(.collapsed) { background: var(--blush); color: var(--theme); box-shadow: none; }
+#faq .accordion-button:focus { box-shadow: 0 0 0 .2rem rgba(182, 72, 61, .25); }
+
 /* ===== 9. RULES & REFUND POLICY ===== */
 .policy-block{background:#fff;border:1px solid var(--line);border-left:5px solid var(--theme);border-radius:22px;padding:1.85rem;box-shadow:0 10px 26px rgba(42,26,23,.05)}
 .policy-block h3{font-size:1.45rem;margin-bottom:.75rem}
@@ -722,4 +720,202 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
   font-weight: 600;
   color: var(--text);
   margin-top: .28rem;
+}
+/* ===== 200 HOUR TTC 4-CARD VERTICAL PRICING (USD & INR) ===== */
+.ttc200-pricing-block {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  padding: 2.2rem 1.75rem;
+  box-shadow: 0 14px 34px rgba(42, 26, 23, .06);
+}
+
+.ttc200-pill {
+  display: inline-block;
+  background: var(--blush);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .28rem .95rem;
+  font-size: .78rem;
+  font-weight: 700;
+  margin-bottom: .65rem;
+}
+
+.ttc200-pricing-head h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  margin-bottom: .35rem;
+}
+
+.ttc200-pricing-head p {
+  max-width: 42rem;
+  margin: 0 auto;
+  font-size: .95rem;
+  color: var(--text);
+}
+
+.ttc200-v-card {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--theme);
+  border-radius: 22px;
+  padding: 1.5rem 1.25rem;
+  box-shadow: 0 10px 26px rgba(42, 26, 23, .06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.ttc200-v-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 36px rgba(182, 72, 61, .15);
+}
+
+.ttc200-v-card.is-popular {
+  border: 2px solid var(--theme);
+  box-shadow: 0 16px 36px rgba(182, 72, 61, .18);
+}
+
+.ttc200-ribbon {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--theme);
+  color: #fff;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  border-radius: 50px;
+  padding: .2rem .9rem;
+  white-space: nowrap;
+  box-shadow: 0 6px 14px rgba(182, 72, 61, .25);
+}
+
+.ttc200-v-top {
+  text-align: center;
+  padding-bottom: .9rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px dashed var(--line);
+}
+
+.ttc200-tag {
+  display: inline-block;
+  background: var(--paper);
+  color: var(--theme);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .18rem .75rem;
+  font-size: .72rem;
+  font-weight: 700;
+  margin-bottom: .45rem;
+}
+
+.ttc200-tag.is-accent {
+  background: var(--blush);
+  border-color: rgba(182, 72, 61, .35);
+}
+
+.ttc200-v-top h4 {
+  font-size: 1.22rem;
+  margin: 0 0 .35rem;
+  color: var(--ink);
+}
+
+.ttc200-info {
+  margin: 0;
+  font-size: .8rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.ttc200-v-prices {
+  display: grid;
+  gap: .6rem;
+  margin-bottom: 1rem;
+}
+
+.ttc200-rate-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .65rem .8rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+
+.ttc200-rate-row.is-usd {
+  background: var(--paper);
+}
+
+.ttc200-rate-row.is-inr {
+  background: var(--blush);
+  border-color: rgba(182, 72, 61, .28);
+}
+
+.ttc200-who {
+  display: block;
+  font-size: .76rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.ttc200-rate-row small {
+  display: block;
+  font-size: .68rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.ttc200-usd {
+  font-family: var(--font), Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.ttc200-inr {
+  font-family: var(--font), Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--theme);
+  line-height: 1;
+}
+
+.ttc200-v-details {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.2rem;
+  display: grid;
+  gap: .45rem;
+}
+
+.ttc200-v-details li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: .82rem;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.ttc200-v-details li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--theme);
+  font-weight: 700;
+}
+
+@media (max-width: 575.98px) {
+  .ttc200-pricing-block {
+    padding: 1.5rem 1rem;
+    border-radius: 20px;
+  }
 }

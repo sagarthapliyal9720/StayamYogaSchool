@@ -27,7 +27,7 @@
 <!-- ========== 1. RESONANCE HERO ========== -->
 <section id="sound-hero">
   <div class="container">
-    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item">Short Courses</li><li class="breadcrumb-item active" aria-current="page">Sound Healing Course</li></ol></nav>
+
 
     <div class="bowl-stage" aria-hidden="true">
       <span class="ripple"></span><span class="ripple"></span><span class="ripple"></span><span class="ripple"></span>
@@ -483,130 +483,110 @@
   </div>
 </section>
 
-<!-- ========== 6. GOOGLE REVIEWS & FAQ ========== -->
-<!-- ========== 6. GOOGLE REVIEWS & FAQ ========== -->
-<section id="faq-reviews" class="section section-soft">
-  <div class="container">
-    <div class="section-head">
-      <h2>Student Voices and FAQs</h2>
-      <p>What past students felt, and answers to the questions we hear most.</p>
-    </div>
 
-    <!-- Google Rating Summary + Reviewer Cluster -->
-    <div class="sh-google-top mb-4">
-      <div class="sh-google-rating">
-        <span class="sh-g-circle-lg" aria-label="Google">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-            <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+<!-- ========== 6. GOOGLE REVIEWS & FAQ ========== -->
+<!-- ========== GOOGLE REVIEWS SECTION (REUSABLE ACROSS PAGES) ========== -->
+<section id="reviews" class="section">
+  <div class="container">
+    <!-- Google Reviews Widget Header + Carousel Cards (WITH ORIGINAL GOOGLE LOGO) -->
+    <div class="g-widget-head mb-4">
+      <div class="g-rating-box">
+        <span class="g-mark-lg" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
           </svg>
         </span>
         <div>
-          <span class="sh-google-label">google rating</span>
-          <div class="sh-google-score-line">
-            <strong>4.9</strong>
-            <span class="sh-stars" aria-label="4.9 out of 5 stars">★★★★★</span>
-          </div>
+          <span class="g-rating-label">google rating</span>
+          <div class="g-rating-score"><strong>4.9</strong><span class="g-stars">★★★★★</span></div>
         </div>
       </div>
 
-      <div class="sh-reviewer-stack" aria-label="200 plus student reviews">
-        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Graduate portrait">
-        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Graduate portrait">
-        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80" alt="Graduate portrait">
-        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Graduate portrait">
-        <span class="sh-review-count">200+</span>
+      <div class="g-verified-pill">
+        <span class="g-verified-dot" aria-hidden="true">✓</span>
+        <span>Verified Student Reviews · <strong>Tapovan, Rishikesh</strong></span>
       </div>
     </div>
 
-    <!-- Google Review Cards Carousel -->
-    <div id="shGoogleCarousel" class="carousel slide sh-review-carousel" data-bs-ride="false">
+    <div id="googleReviewsCarousel" class="carousel slide" data-bs-ride="false">
       <div class="carousel-inner">
         <div class="carousel-item active">
           <div class="row g-4">
             <div class="col-md-4">
-              <article class="sh-g-card">
-                <div class="sh-g-card-top">
-                  <div class="sh-g-author">
-                    <span class="sh-g-avatar av-a">H</span>
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-1">L</span>
                     <div>
-                      <strong>Hanna Lindqvist</strong>
-                      <span>SOUND HEALING · SWEDEN</span>
+                      <strong>Louise Sorensen</strong>
+                      <span>200 Hour TTC • Denmark</span>
                     </div>
                   </div>
-                  <span class="sh-g-badge-sm" aria-label="Google Review">
-                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
                     </svg>
                   </span>
                 </div>
-                <div class="sh-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                <p class="sh-g-quote">
-                  <span class="sh-quote-mark" aria-hidden="true">“</span>
-                  I had never touched a singing bowl, yet by day three I was leading a short session. Meera made everything feel simple and safe.<span class="sh-review-extra"> Working with bowls, gongs and Nada Yoga in Tapovan gave me calm focus I still use every week.</span>
-                </p>
-                <button type="button" class="sh-read-more-btn" aria-expanded="false">Read more</button>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"I arrived with very little experience and left with real confidence. The teachers were patient and the sattvic food was wonderful."<span class="g-review-extra"> Every morning started with pranayama and chanting that helped me settle into a calm rhythm in Tapovan.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
               </article>
             </div>
 
             <div class="col-md-4">
-              <article class="sh-g-card">
-                <div class="sh-g-card-top">
-                  <div class="sh-g-author">
-                    <span class="sh-g-avatar av-b">R</span>
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-2">N</span>
                     <div>
-                      <strong>Rahul Nair</strong>
-                      <span>SOUND HEALING · INDIA</span>
+                      <strong>Nupur Sharma</strong>
+                      <span>200 Hour TTC • India</span>
                     </div>
                   </div>
-                  <span class="sh-g-badge-sm" aria-label="Google Review">
-                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
                     </svg>
                   </span>
                 </div>
-                <div class="sh-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                <p class="sh-g-quote">
-                  <span class="sh-quote-mark" aria-hidden="true">“</span>
-                  The evening sound baths and Nada Yoga sessions in Rishikesh were unforgettable. I slept deeper that week than I had in years.<span class="sh-review-extra"> Simple sattvic meals, unhurried teaching and hands-on instrument practice made the whole week restorative.</span>
-                </p>
-                <button type="button" class="sh-read-more-btn" aria-expanded="false">Read more</button>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"Every day was thoughtfully planned. Early morning practice, clear alignment cues and quiet evenings in Tapovan made all the difference."<span class="g-review-extra"> Philosophy and anatomy classes were easy to follow and directly useful when we started our teaching practice.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
               </article>
             </div>
 
             <div class="col-md-4">
-              <article class="sh-g-card">
-                <div class="sh-g-card-top">
-                  <div class="sh-g-author">
-                    <span class="sh-g-avatar av-c">C</span>
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-3">A</span>
                     <div>
-                      <strong>Camille Laurent</strong>
-                      <span>SOUND HEALING · FRANCE</span>
+                      <strong>Anett Kovacs</strong>
+                      <span>200 Hour TTC • Hungary</span>
                     </div>
                   </div>
-                  <span class="sh-g-badge-sm" aria-label="Google Review">
-                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
                     </svg>
                   </span>
                 </div>
-                <div class="sh-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                <p class="sh-g-quote">
-                  <span class="sh-quote-mark" aria-hidden="true">“</span>
-                  A calm, professional course with real hands-on practice on bowls, gongs and chimes. I now offer weekly sound baths in my studio.<span class="sh-review-extra"> Every level built step by step with practical feedback on pacing, chakra balance and session flow.</span>
-                </p>
-                <button type="button" class="sh-read-more-btn" aria-expanded="false">Read more</button>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"Training here felt warm, grounded and personal. Clean rooms, caring teachers and a supportive group from around the world."<span class="g-review-extra"> I felt looked after from arrival to graduation and made lifelong friends along the way.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
               </article>
             </div>
           </div>
@@ -615,119 +595,115 @@
         <div class="carousel-item">
           <div class="row g-4">
             <div class="col-md-4">
-              <article class="sh-g-card">
-                <div class="sh-g-card-top">
-                  <div class="sh-g-author">
-                    <span class="sh-g-avatar av-d">A</span>
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-4">S</span>
                     <div>
-                      <strong>Ananya Verma</strong>
-                      <span>NADA YOGA · INDIA</span>
+                      <strong>Sofia Martinez</strong>
+                      <span>200 Hour TTC • Spain</span>
                     </div>
                   </div>
-                  <span class="sh-g-badge-sm" aria-label="Google Review">
-                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
                     </svg>
                   </span>
                 </div>
-                <div class="sh-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                <p class="sh-g-quote">
-                  <span class="sh-quote-mark" aria-hidden="true">“</span>
-                  Swami Dev and Meera explained mantra, chakras and bowl resonance with warmth and clarity. Simple food and peaceful rooms too.<span class="sh-review-extra"> It felt like learning in a true ashram-style setting surrounded by the calm energy of Rishikesh.</span>
-                </p>
-                <button type="button" class="sh-read-more-btn" aria-expanded="false">Read more</button>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"The syllabus was well organised and the teachers never rushed us. Practice teaching gave me genuine confidence to guide classes."<span class="g-review-extra"> Every feedback session was encouraging, constructive and focused on safe alignment.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
               </article>
             </div>
 
             <div class="col-md-4">
-              <article class="sh-g-card">
-                <div class="sh-g-card-top">
-                  <div class="sh-g-author">
-                    <span class="sh-g-avatar av-a">M</span>
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-1">K</span>
                     <div>
-                      <strong>Mateo Silva</strong>
-                      <span>SOUND HEALING · SPAIN</span>
+                      <strong>Karan Mehta</strong>
+                      <span>200 Hour TTC • India</span>
                     </div>
                   </div>
-                  <span class="sh-g-badge-sm" aria-label="Google Review">
-                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
                     </svg>
                   </span>
                 </div>
-                <div class="sh-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                <p class="sh-g-quote">
-                  <span class="sh-quote-mark" aria-hidden="true">“</span>
-                  Every level built naturally on the last. Leading a full group sound bath by day six felt empowering and well supported.<span class="sh-review-extra"> We learned both individual bowl placement and full sound bath structure with plenty of practice time.</span>
-                </p>
-                <button type="button" class="sh-read-more-btn" aria-expanded="false">Read more</button>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"Clear philosophy classes, supportive hands-on adjustments and calm mornings near the river made this an unforgettable month."<span class="g-review-extra"> The teachers treat every student with respect and explain traditional concepts without dogma.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
               </article>
             </div>
 
             <div class="col-md-4">
-              <article class="sh-g-card">
-                <div class="sh-g-card-top">
-                  <div class="sh-g-author">
-                    <span class="sh-g-avatar av-b">T</span>
+              <article class="g-card-v2">
+                <div class="g-card-v2-head">
+                  <div class="g-user-meta">
+                    <span class="g-initial g-av-2">E</span>
                     <div>
-                      <strong>Tessa Brooks</strong>
-                      <span>SOUND HEALING · UK</span>
+                      <strong>Emily Clarke</strong>
+                      <span>200 Hour TTC • Australia</span>
                     </div>
                   </div>
-                  <span class="sh-g-badge-sm" aria-label="Google Review">
-                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.94-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.06 1.16-3.12 0-5.77-2.11-6.72-4.96H1.21v3.1C3.19 21.3 7.26 24 12 24z"/>
-                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.21A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.21 5.38l4.07-3.1z"/>
-                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.26 0 3.19 2.7 1.21 6.62l4.07 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                  <span class="g-mark-sm" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16">
+                      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.85z"/>
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.25v3.1C3.22 21.3 7.31 24 12 24z"/>
+                      <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.62H1.25C.45 8.22 0 10.05 0 12s.45 3.78 1.25 5.38l4.03-3.1z"/>
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.22 2.7 1.25 6.62l4.03 3.1c.95-2.85 3.6-4.97 6.72-4.97z"/>
                     </svg>
                   </span>
                 </div>
-                <div class="sh-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                <p class="sh-g-quote">
-                  <span class="sh-quote-mark" aria-hidden="true">“</span>
-                  Such a restorative week in Tapovan. Gentle teachers, clean rooms, and practical guidance on how to run safe sessions at home.<span class="sh-review-extra"> I came for rest and left with a clear routine, new friends and genuine confidence with sound.</span>
-                </p>
-                <button type="button" class="sh-read-more-btn" aria-expanded="false">Read more</button>
+                <div class="g-stars">★★★★★</div>
+                <p class="g-review-text">"Coming solo felt safe and welcoming from day one. Warm teachers, clean rooms and nourishing meals throughout the entire course."<span class="g-review-extra"> Evening meditation and chanting helped me unwind completely from busy city life back home.</span></p>
+                <button type="button" class="g-read-more-btn" aria-expanded="false">Read more</button>
               </article>
             </div>
           </div>
         </div>
       </div>
 
-      <button class="carousel-control-prev sh-g-arrow" type="button" data-bs-target="#shGoogleCarousel" data-bs-slide="prev" aria-label="Previous student reviews">‹</button>
-      <button class="carousel-control-next sh-g-arrow" type="button" data-bs-target="#shGoogleCarousel" data-bs-slide="next" aria-label="Next student reviews">›</button>
+      <button class="carousel-control-prev g-nav-btn" type="button" data-bs-target="#googleReviewsCarousel" data-bs-slide="prev" aria-label="Previous Google reviews">‹</button>
+      <button class="carousel-control-next g-nav-btn" type="button" data-bs-target="#googleReviewsCarousel" data-bs-slide="next" aria-label="Next Google reviews">›</button>
 
-      <div class="carousel-indicators sh-g-dots">
-        <button type="button" data-bs-target="#shGoogleCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Reviews page 1"></button>
-        <button type="button" data-bs-target="#shGoogleCarousel" data-bs-slide-to="1" aria-label="Reviews page 2"></button>
+      <div class="carousel-indicators g-dots">
+        <button type="button" data-bs-target="#googleReviewsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Google reviews page 1"></button>
+        <button type="button" data-bs-target="#googleReviewsCarousel" data-bs-slide-to="1" aria-label="Google reviews page 2"></button>
       </div>
     </div>
 
-    <div class="text-center mt-3 mb-5">
+    <div class="text-center mt-3">
       <a class="btn btn-theme" href="https://www.google.com/maps/search/?api=1&query=Satyam+Yoga+School+Tapovan+Rishikesh" target="_blank" rel="noopener">See All Google Reviews</a>
-    </div>
-
-    <!-- FAQs Accordion -->
-    <div class="accordion" id="faq">
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Do I need any musical or yoga experience?</button></h3><div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">No. The course starts from the very beginning and welcomes everyone, whatever their musical, yoga or fitness background.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Will I be able to run my own sessions afterwards?</button></h3><div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Yes. By the end of Level 3 you will have practised leading complete sound sessions with feedback, so you can begin with friends, classes or studio groups.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Is sound healing a medical treatment?</button></h3><div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">No. It is a complementary, relaxation-based practice and does not replace medical care. We teach you to work safely and to respect these limits.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Who should check with a doctor first?</button></h3><div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">If you are pregnant, have epilepsy, a pacemaker, a hearing condition or any serious health issue, please consult your doctor and tell us when you enquire.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5">Can I combine this with a yoga teacher training?</button></h3><div id="q5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Yes. Many students take it after the 200 hour course, or add it to a retreat. Ask us and we will help plan the dates.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q6">Do I need to bring my own instruments?</button></h3><div id="q6" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">No. All instruments are provided for class. If you wish to buy your own, our teachers will gladly guide you toward good, honest choices.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q7">What certificate will I receive?</button></h3><div id="q7" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">After the final practical review you receive the Satyam Yoga School Sound Healing Course certificate.</div></div></div>
-      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q8">How do I reserve my place?</button></h3><div id="q8" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Press Reserve Your Seat or Book Now, share your details, and we will reply with availability and payment steps within 24 hours.</div></div></div>
     </div>
   </div>
 </section>
 
+<!-- ========== SEPARATED FAQ SECTION ========== -->
+<section id="faq" class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+      <p>Quick answers about our location in Tapovan, course selection, inclusions, and seat booking.</p>
+    </div>
+
+    <div class="accordion" id="faq">
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1">Where is Satyam Yoga School located?</button></h3><div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">We are in Tapovan, Rishikesh, close to Laxman Jhula, in a calm green area near the Ganga.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">Which course should a beginner choose?</button></h3><div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Start with the 100 hour course. If your goal is to teach, the 200 hour course is the best first step.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">What is included in the course fee?</button></h3><div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Tuition, accommodation, three vegetarian meals a day, study material and your certificate.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4">How can I reserve my seat?</button></h3><div id="f4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Press Enquiry Now and share your details. We will reply on WhatsApp or email with the next steps.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5">Is there an age limit?</button></h3><div id="f5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Students must be 18 or older. There is no upper limit, and all fitness levels are welcome.</div></div></div>
+    </div>
+  </div>
+</section>
 <!-- ========== 7b. PAYMENT POLICY ========== -->
 <section id="policy" class="section">
   <div class="container">

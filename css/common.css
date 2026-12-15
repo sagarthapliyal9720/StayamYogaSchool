@@ -85,6 +85,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 #toTop:hover{background:var(--blush)}
 @media(max-width:991px){.f-trust{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:575px){.f-cta{padding:1.3rem;text-align:center;justify-content:center}.f-cta-btns{justify-content:center}.f-trust{grid-template-columns:1fr}}
+
+
 /* ===== EMBEDDED YOUTUBE CARDS ===== */
 .yt-embed-card {
   background: #fff;
