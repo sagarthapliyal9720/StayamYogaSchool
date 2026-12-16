@@ -209,3 +209,106 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
   transition: background .25s, transform .25s;
 }
 .f-social a:hover { background: var(--theme-dark); transform: translateY(-3px); }
+
+/* ===== THEMED DROPDOWN LISTS (enquiry popup + contact form) - paste at the END of css/common.css =====
+   The open list of a normal <select> is drawn by the browser, so its blue highlight cannot be changed with ordinary CSS.
+   1) Chrome / Edge 135+ : "customizable select" is switched on below, so the hover row and selected row use the theme colour.
+   2) Firefox            : the selected row uses the theme colour (its hover row stays the system colour).
+   3) Safari and phones  : keep their native menu (no CSS can recolour it).
+   To remove this feature later, simply delete this whole block. */
+
+:is(#enquiryModal, #contactForm) { accent-color: var(--theme); }
+:is(#enquiryModal, #contactForm) .form-select { color-scheme: light; }
+
+/* --- Firefox and older browsers: style the options themselves --- */
+:is(#enquiryModal, #contactForm) .form-select option { background: #fff; color: var(--ink); }
+:is(#enquiryModal, #contactForm) .form-select option:checked {
+  background: var(--theme) linear-gradient(var(--theme), var(--theme));
+  color: #fff;
+}
+:is(#enquiryModal, #contactForm) .form-select optgroup { color: var(--theme); font-style: normal; font-weight: 700; }
+
+/* --- Chrome / Edge 135+ : fully themed select and list --- */
+@supports (appearance: base-select) {
+
+  /* closed select: same look as before, arrow drawn in the theme colour */
+  :is(#enquiryModal, #contactForm) .form-select {
+    appearance: base-select;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    width: 100%;
+    background-image: none;
+    background-color: #fff;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  :is(#enquiryModal, #contactForm) .form-select::picker-icon {
+    content: "\25BE";
+    color: var(--theme);
+    font-size: 1rem;
+    transition: transform .2s;
+  }
+  :is(#enquiryModal, #contactForm) .form-select:open::picker-icon { transform: rotate(180deg); }
+
+  /* the open list */
+  :is(#enquiryModal, #contactForm) .form-select::picker(select) {
+    appearance: base-select;
+    min-width: anchor-size(width);
+    max-height: min(320px, 50vh);
+    margin-top: 4px;
+    padding: .35rem;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 16px 36px rgba(42, 26, 23, .18);
+    scrollbar-width: thin;
+    scrollbar-color: var(--theme) var(--blush);
+  }
+
+  /* group titles: "Popular", "All Countries" */
+  :is(#enquiryModal, #contactForm) .form-select optgroup { color: var(--theme); font-weight: 700; }
+
+  /* rows */
+  :is(#enquiryModal, #contactForm) .form-select option {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .5rem .8rem;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--ink);
+    font-size: .95rem;
+    cursor: pointer;
+    transition: background .15s, color .15s;
+  }
+  :is(#enquiryModal, #contactForm) .form-select option:checked {
+    background: var(--blush);
+    color: var(--theme);
+    font-weight: 700;
+  }
+  :is(#enquiryModal, #contactForm) .form-select option:hover,
+  :is(#enquiryModal, #contactForm) .form-select option:focus-visible {
+    background: var(--theme);
+    color: #fff;
+  }
+  :is(#enquiryModal, #contactForm) .form-select option::checkmark { color: currentColor; margin-left: auto; order: 2; }
+
+  /* the grey "Select Country" placeholder row is not a real choice */
+  :is(#enquiryModal, #contactForm) .form-select option:disabled,
+  :is(#enquiryModal, #contactForm) .form-select option:disabled:hover {
+    background: transparent;
+    color: #9a8a86;
+    font-weight: 400;
+    cursor: default;
+  }
+}
+/* ===== REQUIRED FIELD MARKER (enquiry popup) - paste at the END of css/common.css ===== */
+.req { color: var(--theme); font-weight: 700; margin-left: .2rem; }
+.req-note { margin: .2rem 0 .7rem; text-align: center; font-size: .82rem; color: var(--text); }
+#enquiryModal .form-control.is-invalid,
+#enquiryModal .form-select.is-invalid {
+  border-color: #c0392b;
+  box-shadow: 0 0 0 .15rem rgba(192, 57, 43, .15);
+}

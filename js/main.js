@@ -277,15 +277,16 @@ var EXTRAS_HTML =
   '<div class="modal-header enroll-modal-header"><p class="modal-title h3" id="enquiryTitle">Satyam Yoga School \u2013 Enrollment Form</p><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button></div>' +
   '<div class="modal-body enroll-modal-body"><form id="enquiryForm" novalidate>' +
     '<div class="row g-3">' +
-      '<div class="col-md-6"><label for="eName" class="form-label"><span class="f-field-ico" aria-hidden="true">👤</span>Full Name</label><input type="text" class="form-control" id="eName" placeholder="Your Name" required></div>' +
-      '<div class="col-md-6"><label for="eEmail" class="form-label"><span class="f-field-ico" aria-hidden="true">✉</span>Email</label><input type="email" class="form-control" id="eEmail" placeholder="Email Address" required></div>' +
-      '<div class="col-md-6"><label for="eCourse" class="form-label"><span class="f-field-ico" aria-hidden="true">📚</span>Select Course</label><select class="form-select" id="eCourse"><option value="" selected disabled>Select Course</option><option>100 Hour Teacher Training</option><option>200 Hour Teacher Training</option><option>300 Hour Teacher Training</option><option>500 Hour Teacher Training</option><option>Sound Healing Course</option><option>Aerial Yoga Teacher Training</option><option>5, 7 and 10 Day Retreat</option></select></div>' +
-      '<div class="col-md-6"><label for="eCountry" class="form-label"><span class="f-field-ico" aria-hidden="true">🌏</span>Country</label><select class="form-select" id="eCountry"><option value="" selected disabled>Select Country</option></select></div>' +
-      '<div class="col-md-6"><label for="ePhone" class="form-label"><span class="f-field-ico" aria-hidden="true">☎</span>Mobile Number</label><input type="tel" class="form-control" id="ePhone" placeholder="Mobile Number" required></div>' +
-      '<div class="col-md-6"><label for="eWhatsapp" class="form-label"><span class="f-field-ico" aria-hidden="true">💬</span>WhatsApp Number</label><input type="tel" class="form-control" id="eWhatsapp" placeholder="WhatsApp Number"></div>' +
-      '<div class="col-12"><label for="eMsg" class="form-label"><span class="f-field-ico" aria-hidden="true">✎</span>Remark Message</label><textarea class="form-control" id="eMsg" rows="3" placeholder="Your Message"></textarea></div>' +
-      '<div class="col-12"><label for="eSource" class="form-label"><span class="f-field-ico" aria-hidden="true">📣</span>Where did you hear about us?</label><select class="form-select" id="eSource"><option value="Google Search" selected>Google Search</option><option>Instagram</option><option>YouTube</option><option>Facebook</option><option>Friend / Alumni Referral</option><option>Other</option></select></div>' +
+      '<div class="col-md-6"><label for="eName" class="form-label"><span class="f-field-ico" aria-hidden="true">👤</span>Full Name<span class="req" aria-hidden="true">*</span></label><input type="text" class="form-control" id="eName" placeholder="Your Name" required></div>' +
+      '<div class="col-md-6"><label for="eEmail" class="form-label"><span class="f-field-ico" aria-hidden="true">✉</span>Email<span class="req" aria-hidden="true">*</span></label><input type="email" class="form-control" id="eEmail" placeholder="Email Address" required></div>' +
+      '<div class="col-md-6"><label for="eCourse" class="form-label"><span class="f-field-ico" aria-hidden="true">📚</span>Select Course<span class="req" aria-hidden="true">*</span></label><select class="form-select" id="eCourse" required><option value="" selected disabled>Select Course</option><option>100 Hour Teacher Training</option><option>200 Hour Teacher Training</option><option>300 Hour Teacher Training</option><option>500 Hour Teacher Training</option><option>Sound Healing Course</option><option>Aerial Yoga Teacher Training</option><option>5, 7 and 10 Day Retreat</option></select></div>' +
+      '<div class="col-md-6"><label for="eCountry" class="form-label"><span class="f-field-ico" aria-hidden="true">🌏</span>Country<span class="req" aria-hidden="true">*</span></label><select class="form-select" id="eCountry" required><option value="" selected disabled>Select Country</option></select></div>' +
+      '<div class="col-md-6"><label for="ePhone" class="form-label"><span class="f-field-ico" aria-hidden="true">☎</span>Mobile Number<span class="req" aria-hidden="true">*</span></label><input type="tel" class="form-control" id="ePhone" placeholder="Mobile Number" required></div>' +
+      '<div class="col-md-6"><label for="eWhatsapp" class="form-label"><span class="f-field-ico" aria-hidden="true">💬</span>WhatsApp Number<span class="req" aria-hidden="true">*</span></label><input type="tel" class="form-control" id="eWhatsapp" placeholder="WhatsApp Number" required></div>' +
+      '<div class="col-12"><label for="eMsg" class="form-label"><span class="f-field-ico" aria-hidden="true">✎</span>Remark Message<span class="req" aria-hidden="true">*</span></label><textarea class="form-control" id="eMsg" rows="3" placeholder="Your Message" required></textarea></div>' +
+      '<div class="col-12"><label for="eSource" class="form-label"><span class="f-field-ico" aria-hidden="true">📣</span>Where did you hear about us?<span class="req" aria-hidden="true">*</span></label><select class="form-select" id="eSource" required><option value="Google Search" selected>Google Search</option><option>Instagram</option><option>YouTube</option><option>Facebook</option><option>Friend / Alumni Referral</option><option>Other</option></select></div>' +
     '</div>' +
+    '<p class="req-note"><span class="req" aria-hidden="true">*</span> All fields are required.</p>' +
     '<div class="enroll-actions"><button type="submit" class="btn btn-theme enroll-btn-primary">➤ Enroll Now</button><a href="' + pageLink("payment.html") + '" class="enroll-btn-pay">💳 Pay Now</a></div>' +
     '<p class="form-note" id="formNote" role="status"></p>' +
   '</form></div></div></div></div>' +
@@ -550,12 +551,33 @@ document.addEventListener("DOMContentLoaded", function () {
           note = document.getElementById("formNote"),
           ok = true;
 
-      [n, em, co, ph].forEach(function (f) { if (f) f.classList.remove("is-invalid"); });
-      if (n.value.trim().length < 2) { n.classList.add("is-invalid"); ok = false; }
-      if (!/^\S+@\S+\.\S+$/.test(em.value.trim())) { em.classList.add("is-invalid"); ok = false; }
-      if (!co.value) { co.classList.add("is-invalid"); ok = false; }
-      if (!/^[0-9+\-\s]{8,15}$/.test(ph.value.trim())) { ph.classList.add("is-invalid"); ok = false; }
-      if (!ok) { note.textContent = "Please fill in the required fields properly."; return; }
+      /* every field is required */
+      var phoneOk = /^[0-9+\-\s]{8,15}$/;
+      var fields = [
+        { el: n,      label: "Full Name",        ok: n.value.trim().length >= 2 },
+        { el: em,     label: "Email",            ok: /^\S+@\S+\.\S+$/.test(em.value.trim()) },
+        { el: co,     label: "Course",           ok: !!co.value },
+        { el: ct,     label: "Country",          ok: !!(ct && ct.value) },
+        { el: ph,     label: "Mobile Number",    ok: phoneOk.test(ph.value.trim()) },
+        { el: wa,     label: "WhatsApp Number",  ok: !!wa && phoneOk.test(wa.value.trim()) },
+        { el: msgBox, label: "Remark Message",   ok: !!msgBox && msgBox.value.trim().length >= 3 },
+        { el: src,    label: "Where you heard about us", ok: !!(src && src.value) }
+      ];
+      var missing = [], firstBad = null;
+      fields.forEach(function (f) {
+        if (!f.el) return;
+        f.el.classList.remove("is-invalid");
+        if (!f.ok) {
+          f.el.classList.add("is-invalid");
+          missing.push(f.label);
+          if (!firstBad) firstBad = f.el;
+        }
+      });
+      if (missing.length) {
+        note.textContent = "Please complete: " + missing.join(", ") + ".";
+        if (firstBad && firstBad.focus) firstBad.focus();
+        return;
+      }
 
       var msg = "Hello Satyam Yoga School,\n" +
         "Name: " + n.value.trim() + "\n" +
@@ -563,22 +585,37 @@ document.addEventListener("DOMContentLoaded", function () {
         "Course: " + co.value + "\n" +
         "Country: " + (ct && ct.value.trim() ? ct.value.trim() : "-") + "\n" +
         "Mobile: " + ph.value.trim() + "\n" +
-        "WhatsApp: " + (wa && wa.value.trim() ? wa.value.trim() : ph.value.trim()) + "\n" +
+        "WhatsApp: " + wa.value.trim() + "\n" +
         "Heard via: " + (src ? src.value : "-") + "\n" +
-        "Remark: " + (msgBox && msgBox.value.trim() ? msgBox.value.trim() : "-");
+        "Remark: " + msgBox.value.trim();
 
       window.open("https://wa.me/" + SITE.phoneLink + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
       note.textContent = "Thank you! Opening WhatsApp with your enrollment details.";
       form.reset();
     });
+
+    /* remove the red mark as soon as the field is corrected */
+    function clearMark(ev) { if (ev.target && ev.target.classList) ev.target.classList.remove("is-invalid"); }
+    form.addEventListener("input", clearMark);
+    form.addEventListener("change", clearMark);
+
+    /* start clean every time the popup is closed */
+    var enqModal = document.getElementById("enquiryModal");
+    if (enqModal) {
+      enqModal.addEventListener("hidden.bs.modal", function () {
+        form.querySelectorAll(".is-invalid").forEach(function (el) { el.classList.remove("is-invalid"); });
+        var fn = document.getElementById("formNote");
+        if (fn) fn.textContent = "";
+      });
+    }
   }
 });
 
 /* Read more / Read less toggle across review cards */
 document.addEventListener("click", function (e) {
-  var btn = e.target.closest(".g-read-more-btn, .ay-read-more-btn, .ab-read-more-btn, .rt-read-more-btn");
+  var btn = e.target.closest(".g-read-more-btn, .ay-read-more-btn, .ab-read-more-btn, .rt-read-more-btn, .sh-read-more-btn");
   if (!btn) return;
-  var card = btn.closest(".g-card-v2, .ay-g-card, .ab-g-card, .rt-g-card");
+  var card = btn.closest(".g-card-v2, .ay-g-card, .ab-g-card, .rt-g-card, .sh-g-card");
   if (!card) return;
   var expanded = card.classList.toggle("is-expanded");
   btn.setAttribute("aria-expanded", expanded ? "true" : "false");
