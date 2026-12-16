@@ -86,19 +86,102 @@ h4{font-family:var(--font);color:var(--theme);font-weight:700;font-size:1.1rem;l
 .outcome p{margin:0;font-size:.95rem}
 
 /* Auto-scrolling Faculty Marquee */
-.marquee-wrap{overflow:hidden;position:relative;padding:.5rem 0 1rem}
-.marquee-track{display:flex;gap:1.25rem;width:max-content;animation:faculty-scroll 30s linear infinite}
-.marquee-wrap:hover .marquee-track{animation-play-state:paused}
-@keyframes faculty-scroll{
-  0%{transform:translateX(0)}
-  100%{transform:translateX(-50%)}
+.marquee-wrap {
+  overflow: hidden;
+  position: relative;
+  padding: .5rem 0 1rem;
 }
-.marquee-card{flex:0 0 250px;text-align:center;background:var(--blush);border:1px solid var(--line);border-top:4px solid var(--theme);border-radius:22px;padding:1.45rem 1.15rem;box-shadow:0 10px 24px rgba(42,26,23,.06);transition:transform .25s,box-shadow .25s}
-.marquee-card:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(182,72,61,.15)}
-.marquee-card img{width:104px;height:104px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:4px solid #fff;outline:2px solid var(--theme)}
-.faculty-badge{display:inline-block;background:#fff;color:var(--theme);border:1px solid var(--line);border-radius:50px;padding:.15rem .75rem;font-size:.76rem;font-weight:700;margin-bottom:.55rem}
-.marquee-card h4{margin:0 0 .25rem;font-size:1.12rem}
-.marquee-card p{margin:0;font-size:.9rem;color:var(--text)}
+
+.marquee-track {
+  display: flex;
+  gap: 1.25rem;
+  width: max-content;
+  animation: faculty-scroll 30s linear infinite;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes faculty-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-card {
+  flex: 0 0 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: var(--blush);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--theme);
+  border-radius: 22px;
+  padding: 1.45rem 1.15rem 1.25rem;
+  box-shadow: 0 10px 24px rgba(42, 26, 23, .06);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.marquee-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 30px rgba(182, 72, 61, .15);
+}
+
+.marquee-card img {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto .8rem;
+  border: 4px solid #fff;
+  outline: 2px solid var(--theme);
+}
+
+.faculty-badge {
+  display: inline-block;
+  background: #fff;
+  color: var(--theme);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .15rem .75rem;
+  font-size: .76rem;
+  font-weight: 700;
+  margin-bottom: .55rem;
+}
+
+.marquee-card h4 {
+  margin: 0 0 .25rem;
+  font-size: 1.12rem;
+}
+
+.marquee-card p {
+  margin: 0 0 1rem;
+  font-size: .9rem;
+  color: var(--text);
+}
+
+.marquee-read-more {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .42rem .95rem;
+  border-radius: 50px;
+  background: #fff;
+  color: var(--theme);
+  border: 1px solid var(--theme);
+  font-size: .82rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.marquee-read-more:hover {
+  background: var(--theme);
+  color: #fff;
+  transform: translateY(-1px);
+}
 
 /* ===== 4. SYLLABUS (tabs, no progress bars) ===== */
 .c-a{--c:#b6483d}.c-b{--c:#e0907f}.c-c{--c:#8f352c}.c-d{--c:#efc3b9}.c-e{--c:#2a1a17}
