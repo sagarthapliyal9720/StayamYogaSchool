@@ -312,3 +312,334 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
   border-color: #c0392b;
   box-shadow: 0 0 0 .15rem rgba(192, 57, 43, .15);
 }
+/* ===== PURE CSS MARQUEE (TEACHERS + GOOGLE REVIEWS) ===== */
+@keyframes sysMarqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.css-marquee-viewport {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  padding: .35rem 0 1rem;
+}
+
+.css-marquee-track {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  width: max-content;
+  will-change: transform;
+  animation: sysMarqueeScroll var(--marquee-duration, 40s) linear infinite;
+}
+
+.css-marquee-viewport:hover .css-marquee-track,
+.css-marquee-viewport:focus-within .css-marquee-track {
+  animation-play-state: paused;
+}
+
+.g-marquee-track {
+  --marquee-duration: 44s;
+}
+
+.g-marquee-item {
+  flex: 0 0 350px;
+  display: flex;
+}
+
+.g-marquee-item .g-card-v2 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 575px) {
+  .g-marquee-item {
+    flex: 0 0 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .css-marquee-track {
+    animation: none !important;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}
+
+/* ===== GOOGLE REVIEWS SECTION (SHARED ACROSS ALL PAGES) ===== */
+.g-widget-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1rem 1.35rem;
+  box-shadow: 0 10px 24px rgba(42, 26, 23, .06);
+}
+
+.g-rating-box {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+}
+
+.g-mark-lg {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.g-rating-label {
+  display: block;
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.g-rating-score {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  line-height: 1.1;
+}
+
+.g-rating-score strong {
+  font-family: var(--font);
+  font-size: 1.45rem;
+  color: var(--ink);
+}
+
+.g-stars {
+  color: #f4b400;
+  font-size: .95rem;
+  letter-spacing: .08em;
+  line-height: 1.2;
+}
+
+.g-verified-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  background: var(--blush);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: .42rem .9rem;
+  font-size: .86rem;
+}
+
+.g-verified-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--theme);
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.g-card-v2 {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 24px rgba(42, 26, 23, .06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.g-card-v2:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(182, 72, 61, .13);
+}
+
+.g-card-v2-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-bottom: .65rem;
+}
+
+.g-user-meta {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+}
+
+.g-user-meta strong {
+  display: block;
+  font-size: .95rem;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.g-user-meta span {
+  display: block;
+  font-size: .8rem;
+  color: var(--text);
+}
+
+.g-initial {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+  font-size: .95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.g-av-1 { background: #b6483d; }
+.g-av-2 { background: #8f352c; }
+.g-av-3 { background: #5a4743; }
+.g-av-4 { background: #c46257; }
+
+.g-mark-sm {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Traditional 3-line clamp by default -> full review when Read more is checked */
+.g-review-text {
+  font-size: .92rem;
+  color: var(--text);
+  margin: .55rem 0 .45rem;
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.g-expand-check:checked ~ .g-review-text {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+
+.g-read-toggle {
+  cursor: pointer;
+  display: inline-block;
+  font-size: .84rem;
+  font-weight: 600;
+  color: var(--theme);
+  user-select: none;
+}
+
+.g-read-toggle::after {
+  content: "Read more";
+}
+
+.g-expand-check:checked ~ .g-read-toggle::after {
+  content: "Read less";
+}
+
+.g-read-toggle:hover {
+  text-decoration: underline;
+}
+
+/* ===== PURE CSS FAQ ACCORDION (SHARED ACROSS PAGES) ===== */
+#faq-section.section.section-soft {
+  width: 100%;
+  max-width: 100%;
+  background: var(--blush);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-list {
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin-bottom: .8rem;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(42, 26, 23, .04);
+}
+
+.faq-item:last-child {
+  margin-bottom: 0;
+}
+
+.faq-question {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--font);
+  font-weight: 700;
+  color: var(--theme);
+  font-size: 1.08rem;
+  line-height: 1.35;
+  background: #fff;
+  padding: 1.05rem 1.35rem;
+  user-select: none;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question::after {
+  content: "+";
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--theme);
+  flex: 0 0 auto;
+  transition: transform .2s ease;
+}
+
+.faq-item[open] > .faq-question {
+  background: var(--blush);
+  color: var(--theme);
+}
+
+.faq-item[open] > .faq-question::after {
+  content: "−";
+}
+
+.faq-question:hover {
+  background: var(--blush);
+}
+
+.faq-answer {
+  padding: 1rem 1.35rem 1.15rem;
+  color: var(--text);
+  line-height: 1.65;
+  background: #fff;
+  border-top: 1px solid var(--line);
+}

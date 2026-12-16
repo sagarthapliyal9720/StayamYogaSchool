@@ -475,7 +475,16 @@ section.section {
   margin-top: 1.75rem;
 }
 
-/* ===== 9. GALLERY MARQUEE ===== */
+/* ===== 9. GALLERY MARQUEE (PURE CSS) ===== */
+@keyframes galleryMarqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
 .gallery-marquee-viewport {
   position: relative;
   width: 100%;
@@ -486,11 +495,19 @@ section.section {
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
   mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
 }
+
 .gallery-marquee-track {
   display: flex;
   gap: 1.15rem;
+  width: max-content;
   will-change: transform;
+  animation: galleryMarqueeScroll 35s linear infinite;
 }
+
+.gallery-marquee-viewport:hover .gallery-marquee-track {
+  animation-play-state: paused;
+}
+
 .gallery-marquee-card {
   flex: 0 0 265px;
   height: 205px;
@@ -500,10 +517,12 @@ section.section {
   box-shadow: 0 12px 28px rgba(42, 26, 23, .1);
   transition: transform .3s ease, box-shadow .3s ease;
 }
+
 .gallery-marquee-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 16px 34px rgba(182, 72, 61, .2);
 }
+
 .gallery-marquee-card img {
   width: 100%;
   height: 100%;
@@ -513,6 +532,20 @@ section.section {
   user-select: none;
 }
 
+@media (max-width: 575px) {
+  .gallery-marquee-card {
+    flex: 0 0 220px;
+    height: 170px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-marquee-track {
+    animation: none !important;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}
 /* ===== 11. REVIEWS: GOOGLE CARDS + FAQ (YouTube embeds use common.css .yt-embed-card) ===== */
 .yt-ref-head {
   max-width: 44rem;
